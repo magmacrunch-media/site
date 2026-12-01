@@ -8,6 +8,13 @@
       "cards": 52,
       "extras": 0,
       "updated": "2026-09-14"
+    },
+    {
+      "file": "pixel.deck.json",
+      "name": "Pixel",
+      "cards": 52,
+      "extras": 0,
+      "updated": "2026-12-01"
     }
   ]
 }
