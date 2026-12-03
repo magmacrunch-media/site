@@ -32,18 +32,19 @@ html{touch-action:manipulation}
     <link rel="stylesheet" href="css/loading.css?v=b27ac097">
     <link rel="stylesheet" href="css/stars.css?v=2b9dbc9d">
     <link rel="stylesheet" href="css/game-container.css?v=2987a5c5">
-    <link rel="stylesheet" href="css/overlays.css?v=2c1bc8f7">
+    <link rel="stylesheet" href="css/overlays.css?v=cc6276a3">
     <link rel="stylesheet" href="css/animations.css?v=16db2c0c">
     <link rel="stylesheet" href="css/scoreboard.css?v=05fec111">
-    <link rel="stylesheet" href="css/mobile.css?v=e2e98b4f">
+    <link rel="stylesheet" href="css/mobile.css?v=2dbbf391">
     <link rel="stylesheet" href="css/character-selector.css?v=8b1c3509">
-    <link rel="stylesheet" href="css/buttons-retro.css?v=7c8ff69c">
-    <link rel="stylesheet" href="css/fonts-retro.css?v=e4cf103e">
-    <link rel="stylesheet" href="css/modals-retro.css?v=6ddd7d6e">
-    <link rel="stylesheet" href="css/night.css?v=590e193a">
+    <link rel="stylesheet" href="css/buttons-retro.css?v=fc536bef">
+    <link rel="stylesheet" href="css/fonts-retro.css?v=7797eaf7">
+    <link rel="stylesheet" href="css/modals-retro.css?v=4770a0d6">
+    <link rel="stylesheet" href="css/night.css?v=e522f859">
+    <link rel="stylesheet" href="css/flight-plan.css?v=ef682acd">
     <link rel="stylesheet" href="css/insert.css?v=56b50b12">
     <style>
-:root{--mc-back-color: rgba(0, 212, 255, 0.5);--mc-back-glow: 0 0 8px rgba(0, 212, 255, 0.95)}body.game-active .mc-back,body.game-active #characterSelector{display:none!important}#titleOverlay{background:#000000!important;width:auto!important;max-width:90vw!important;padding:30px 40px!important;border:3px solid #00d4ff!important;box-shadow:0 0 30px rgba(0,212,255,0.6)!important}#asciiTitle{color:#00d4ff!important;text-shadow:0 0 10px rgba(0,212,255,0.8)!important;background:none!important;padding:0!important}#titleMessage{background:none!important;padding:0!important}#readyOverlay{background:rgba(0,0,0,0.85)!important;width:fit-content!important;max-width:90vw!important}#readyContent h2{color:#00d4ff!important;background:transparent!important;text-shadow:0 0 10px rgba(0,212,255,0.8)!important;box-shadow:none!important}#readyContent p{color:#ffffff!important}#readyMessage{color:#00d4ff!important}#gameOver{text-transform:none!important}@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:0.9}}#achievementMessage{text-align:center;margin-bottom:20px}#gameOverAchievement{text-align:center;margin:10px 0}@media(max-width:768px){#characterModal .modal-content{max-width:95vw!important;max-height:85vh!important}#characterGrid{max-height:60vh!important}}
+:root{--mc-back-color: rgba(0, 212, 255, 0.5);--mc-back-glow: 0 0 8px rgba(0, 212, 255, 0.95)}body.game-active .mc-back,body.game-active #characterSelector{display:none!important}#titleOverlay{background:#000000!important;width:auto!important;max-width:90vw!important;padding:30px 40px!important;border:3px solid #00d4ff!important;box-shadow:0 0 30px rgba(0,212,255,0.6)!important}#asciiTitle{color:#00d4ff!important;text-shadow:0 0 10px rgba(0,212,255,0.8)!important;background:none!important;padding:0!important}#titleMessage{background:none!important;padding:0!important}#gameOver{text-transform:none!important}@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:0.9}}#achievementMessage{text-align:center;margin-bottom:20px}#gameOverAchievement{text-align:center;margin:10px 0}@media(max-width:768px){#characterModal .modal-content{max-width:95vw!important;max-height:85vh!important}#characterGrid{max-height:60vh!important}}
 </style>
 </head>
 <body>
@@ -113,7 +114,7 @@ html{touch-action:manipulation}
             <span id="gameOverTitle" style="font-size: 1.5em; font-weight: bold;">DRIFT OVER!</span>
             <div id="gameOverAchievement"></div>
             <div id="unlockMessage"></div>
-            <span style="display: block; font-size: 1.3em; margin: 10px 0; color: #00d4ff; text-shadow: 0 0 10px rgba(0, 212, 255, 0.8);"><span id="finalScoreLabel">drifted</span>: <span id="finalScore">0</span></span>
+            <span style="display: block; font-size: 1.3em; margin: 10px 0; color: var(--moon-cream, #f1e6c6);"><span id="finalScoreLabel">drifted</span>: <span id="finalScore">0</span></span>
             <span style="display: block; font-style: italic; opacity: 0.8; margin-top: 10px;">too cheap for ya?!</span>
             <span class="on-touch">tap to drift again</span><span class="on-pointer">press [space] or click to drift again</span>
         </div>
@@ -196,7 +197,7 @@ html{touch-action:manipulation}
                 </div>
                 <div class="mode-briefs">
                 <div class="mode-brief shown" id="briefEndless" data-brief="endless">
-                    <p><strong><span class="on-touch">hold</span><span class="on-pointer">hold [space] or click</span></strong> to rise, <strong>let go</strong> to fall</p>
+                    <p><span class="clause"><strong><span class="on-touch">hold</span><span class="on-pointer">hold [space] or click</span></strong> to rise,</span> <span class="clause"><strong>let go</strong> to fall</span></p>
                     <p>dodge the pillars and the edges!</p>
                 </div>
                 </div>
@@ -267,16 +268,16 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/player.js?v=c3be28d1"></script>
     <script src="js/obstacles.js?v=4cd5f432"></script>
     <script src="js/stars.js?v=1c116135"></script>
-    <script src="js/scoring.js?v=6a872892"></script>
+    <script src="js/scoring.js?v=01ca7415"></script>
     <script src="js/renderer.js?v=eb09794e"></script>
     <script src="js/input.js?v=42b8f248"></script>
     <script src="js/unlocks.js?v=d92bfe7e"></script>
     <script src="js/character-balance.js?v=941f8beb"></script>
-    <script src="js/character-selector-modal.js?v=64504bbe"></script>
+    <script src="js/character-selector-modal.js?v=9252787c"></script>
     <script src="js/moon.js?v=5f19ce7d"></script>
     <script src="js/beat.js?v=4653b6de"></script>
     <script src="js/touchdown.js?v=88ab1ce8"></script>
-    <script src="js/main.js?v=838c18da"></script>
+    <script src="js/main.js?v=45913121"></script>
     <script src="js/scoreboard-modal.js?v=07f0039a"></script>
 </body>
 </html>
