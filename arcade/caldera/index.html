@@ -24,7 +24,7 @@ html{touch-action:manipulation}
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../shared/arcade-base.css?v=de5e0d7b">
-<link rel="stylesheet" href="css/game.css?v=fba7b631">
+<link rel="stylesheet" href="css/game.css?v=005a2888">
 </head>
 <body>
 <a href="../action/" class="mc-back">action games</a>
@@ -38,6 +38,7 @@ html{touch-action:manipulation}
       <span class="keys-only">PRESS ENTER</span><span class="touch-only">TAP TO CLIMB</span>
     </button>
     <button id="btnSound" class="sound-toggle" aria-pressed="false">SOUND: ON</button>
+    <button id="btnScores" class="sound-toggle">SCORES</button>
     <button id="btnCredits" class="sound-toggle">CREDITS</button>
     <a class="title-publisher" href="https://magmacrunch.com">
       <img class="title-publisher-mark" src="img/mc-logo.png" alt="" width="26" height="32">
@@ -51,11 +52,22 @@ html{touch-action:manipulation}
     <button id="initialsSave" class="btn">SAVE</button>
   </div>
 
-  <div id="over" class="panel panel-over" hidden>
+  <div id="over" class="panel panel-over panel-menu" hidden>
     <button id="btnAgain" class="btn">
       <span class="keys-only">ENTER: </span>CLIMB AGAIN
     </button>
-    <button id="btnChange" class="btn btn-ghost">CHANGE CLIMBER</button>
+    <div class="menu-row">
+      <button id="btnChange" class="btn btn-ghost">CHANGE CLIMBER</button>
+      <button id="btnTitle" class="btn btn-ghost"><span class="keys-only">ESC: </span>TITLE</button>
+    </div>
+  </div>
+
+  <div id="pauseMenu" class="panel panel-pause panel-menu" hidden>
+    <button id="btnResume" class="btn">RESUME</button>
+    <div class="menu-row">
+      <button id="btnPauseSound" class="btn btn-ghost" aria-pressed="false">SOUND: ON</button>
+    </div>
+    <button id="btnQuit" class="btn btn-ghost">QUIT TO TITLE</button>
   </div>
 
   <div id="charModal" class="char-modal" hidden>
@@ -84,6 +96,18 @@ html{touch-action:manipulation}
     </div>
   </div>
 
+  <div id="scoresModal" class="char-modal" role="dialog" aria-modal="true" aria-labelledby="scoresTitle" hidden>
+    <div class="char-modal-content scores-content">
+      <h2 id="scoresTitle">high scores</h2>
+      <ol id="scoresList" class="scores-list"></ol>
+      <p id="scoresEmpty" class="scores-empty" hidden>NO CLIMBS YET</p>
+      <div class="menu-row">
+        <button id="scoresClose" class="btn">CLOSE</button>
+      </div>
+      <p class="char-keys keys-only">ESC: CLOSE</p>
+    </div>
+  </div>
+
   <button id="btnPause" class="btn-pause" aria-label="Pause" hidden>II</button>
 </div>
 
@@ -102,7 +126,7 @@ html{touch-action:manipulation}
 <script src="js/player.js?v=2965ad15"></script>
 <script src="js/score.js?v=537a3804"></script>
 <script src="js/game.js?v=3b87d441"></script>
-<script src="js/render.js?v=07072de5"></script>
+<script src="js/render.js?v=d5c4aae9"></script>
 <script src="js/cast/dag-pixel.js?v=c9c82828"></script>
 <script src="js/cast/fire-toad.js?v=27fa07b4"></script>
 <script src="js/cast/f-joel-young-king.js?v=14d28443"></script>
@@ -117,6 +141,6 @@ html{touch-action:manipulation}
 <script src="js/sfx.js?v=a752445e"></script>
 <script src="js/music.js?v=9e95d058"></script>
 <script src="js/scores.js?v=46e26590"></script>
-<script src="js/main.js?v=bf156bc4"></script>
+<script src="js/main.js?v=f2e308e2"></script>
 </body>
 </html>
