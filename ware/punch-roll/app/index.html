@@ -7,9 +7,9 @@
     <link rel="stylesheet" href="../../shell/fonts.css?v=08818834">
     <link rel="stylesheet" href="../../shell/app-shell.css?v=12781ff7">
     <link rel="stylesheet" href="../../shell/toast.css?v=2c51118f">
-    <link rel="stylesheet" href="kit/magma-themes.css?v=129c139e">
+    <link rel="stylesheet" href="kit/magma-themes.css?v=a6542bb9">
     <link rel="stylesheet" href="kit/themes.css?v=38d89cb1">
-    <link rel="stylesheet" href="style.css?v=b33ebd6c">
+    <link rel="stylesheet" href="style.css?v=ef3e6e3f">
 </head>
 <body>
     <header class="app-header">
@@ -133,6 +133,7 @@
                 </span>
             </span>
             <button id="btn-theme-mode" class="theme-mode" title="Light or dark themes">Dark</button>
+            <button id="btn-update" class="theme-mode" type="button" hidden></button>
             <span id="app-version"></span>
         </span>
     </footer>
@@ -179,6 +180,7 @@
             <div class="tempo-actions">
                 <button type="button" id="btn-chain-add">Add song&hellip;</button>
                 <button type="button" id="btn-chain-save">Save chain&hellip;</button>
+                <button type="button" id="btn-chain-save-as" hidden>Save as&hellip;</button>
                 <span class="spacer"></span>
                 <button type="button" id="btn-chain-close">Close</button>
                 <button type="button" id="btn-chain-join" class="primary" title="Lay the songs end to end in the roll, as a new song">Join</button>
@@ -307,10 +309,11 @@
     <script src="kit/modal.js?v=0549bda4"></script>
     <script src="kit/dom.js?v=1d063261"></script>
     <script src="kit/themes.js?v=4355e8bc"></script>
-    <script src="kit/magma-themes-index.js?v=bdc60689"></script>
+    <script src="kit/magma-themes-index.js?v=01617137"></script>
     <script src="kit/scope-window.js?v=f47adede"></script>
+    <script src="kit/update.js?v=68cc4efa"></script>
     <script src="../../shell/toast.js?v=d87a2776"></script>
-    <script src="vendor/adenosine-synth.js?v=d6c10f2a"></script>
+    <script src="vendor/adenosine-synth.js?v=4dd6766e"></script>
     <script src="vendor/adenosine-scope.js?v=f0f22ae8"></script>
     <script src="vendor/wasm-media-encoders.js?v=dd4e17ab"></script>
     <script src="core/roll.js?v=b3dcc52c"></script>
@@ -318,31 +321,33 @@
     <script src="core/songfile.js?v=a3fe7b56"></script>
     <script src="core/midi.js?v=b4db0caf"></script>
     <script src="core/flac.js?v=67c1a8ac"></script>
-    <script src="core/steps.js?v=806d3d53"></script>
-    <script src="core/wavescope.js?v=cff4a912"></script>
+    <script src="core/steps.js?v=cd6d4d8e"></script>
+    <script src="core/wavescope.js?v=64ad7362"></script>
     <script src="core/samples.js?v=ae2ef0d5"></script>
     <script src="core/join.js?v=4e36c532"></script>
     <script src="core/section.js?v=a7d7fec6"></script>
     <script src="core/chainfile.js?v=e8a12c21"></script>
-    <script src="bridge.js?v=610c9e51"></script>
+    <script src="bridge.js?v=e90174cc"></script>
     <script src="faust-voice.js?v=3275a6f2"></script>
     <script src="sample-voice.js?v=f500bb71"></script>
-    <script src="sample-panel.js?v=4bbfeed8"></script>
+    <script src="menu-picker.js?v=8bfe35e6"></script>
+    <script src="sample-panel.js?v=65c759d7"></script>
     <script src="scope-panel.js?v=2b528997"></script>
-    <script src="track-panel.js?v=31aa2035"></script>
+    <script src="wave-picker.js?v=dffd5c6d"></script>
+    <script src="track-panel.js?v=d8936890"></script>
     <script src="selection-edits.js?v=393891a4"></script>
     <script src="section-edits.js?v=2641b75f"></script>
     <script src="step-entry.js?v=3f7e2a5b"></script>
     <script src="export.js?v=4a6b1c2d"></script>
     <script src="theme.js?v=bf2baf47"></script>
-    <script src="wave-glyph.js?v=f27c9f17"></script>
+    <script src="wave-glyph.js?v=78492968"></script>
     <script src="roll-view.js?v=00bc0cf1"></script>
-    <script src="step-view.js?v=7dd5a17e"></script>
+    <script src="step-view.js?v=66288211"></script>
     <script src="midi.js?v=b33fdd11"></script>
     <script src="dialogs.js?v=9e098128"></script>
     <script src="timing.js?v=554ac023"></script>
     <script src="append.js?v=6ea3efe1"></script>
-    <script src="chain.js?v=c3b820f5"></script>
-    <script src="main.js?v=4eddc186"></script>
+    <script src="chain.js?v=d474d49d"></script>
+    <script src="main.js?v=235403ee"></script>
 </body>
 </html>

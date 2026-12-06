@@ -1,0 +1,1 @@
+(function(){"use strict";const App=window.PunchRoll=window.PunchRoll||{};function create({items,value,color,glyph,label,onPick}){const m=App.menuPicker.create({items,value,color,label,onPick,glyph:glyph||(()=>null),className:"wave-pick",minWidth:240});return{el:m.el,setValue:m.setValue,open:m.open,close:m.close}}App.wavePicker={create}})();
