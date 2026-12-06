@@ -2033,8 +2033,8 @@
     "t": "hypnopompia · magmacrunch media",
     "c": "tool",
     "u": "/ware/hypnopompia/",
-    "d": "the iOS shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling",
-    "b": "hypnopompia · magmacrunch media home › ware › developer tools › hypnopompia hypnopompia the iOS shell for magmacrunch arcade games The shared parts that turn a magmacrunch web game into an App Store app: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own. the technical version Everything an App Store build of a magmacrunch game needs that has nothing to do with the game: the Capacitor and Xcode project, a native Game Center plugin, the pipeline that turns a web page into a..."
+    "d": "the iOS and Android shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling",
+    "b": "hypnopompia · magmacrunch media home › ware › developer tools › hypnopompia hypnopompia the iOS and Android shell for magmacrunch arcade games The shared parts that turn a magmacrunch web game into an App Store app, and into an Android one: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own. the technical version Everything an App Store build of a magmacrunch game needs that has nothing to do with the game: the Capacitor and Xcode project, a native Game Center plugin, the ..."
   },
   {
     "t": "the jovian humanitarian conflict · magmacrunch media",
