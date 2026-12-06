@@ -6,8 +6,8 @@
   <title>hypnopompia · magmacrunch media</title>
   <link rel="canonical" href="https://magmacrunch.com/ware/hypnopompia/">
   <meta property="og:title" content="hypnopompia · magmacrunch media">
-  <meta name="description" content="the iOS shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling">
-  <meta property="og:description" content="the iOS shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling">
+  <meta name="description" content="the iOS and Android shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling">
+  <meta property="og:description" content="the iOS and Android shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling">
   <meta property="og:image" content="https://magmacrunch.com/og/ware.png?v=1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,16 +41,16 @@
 
   <div class="hero">
     <h1>hypnopompia</h1>
-    <p class="tagline">the iOS shell for magmacrunch arcade games</p>
+    <p class="tagline">the iOS and Android shell for magmacrunch arcade games</p>
   </div>
 
   <div class="lead">
-    <p>The shared parts that turn a magmacrunch web game into an App Store app: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own.</p>
+    <p>The shared parts that turn a magmacrunch web game into an App Store app, and into an Android one: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own.</p>
 
     <details class="tech">
     <summary>the technical version</summary>
     <p>Everything an App Store build of a magmacrunch game needs that has nothing to do with the
-      game: the Capacitor and Xcode project, a native Game Center plugin, the pipeline that turns a
+      game: the Capacitor and Xcode project, a native Game Center plugin, the Android back button and launcher art, the pipeline that turns a
       web page into an app bundle, and the tooling for the store and for testers.
       <a href="../magma-kit/">magma-kit</a> does the same job for the desktop apps.</p>
 
@@ -68,7 +68,8 @@
   <div class="features">
     <h2>built on it</h2>
     <p class="section-blurb">Every App Store build that goes through here. None has been
-      submitted yet.</p>
+      submitted yet. makemecookies!x4 and moonlight drift have Android
+      builds too, not yet on Google Play.</p>
     <ul class="apps">
       <li><strong><a href="../george-boole/">george boole</a></strong> the first port</li>
       <li><strong><a href="../makemecookies/">makemecookies!x4</a></strong> complete port</li>
@@ -84,7 +85,7 @@
     <div class="feat-grid">
       <div class="feat-item">
         <strong>native/</strong>
-        <span>The Game Center plugin and view controller, Swift, copied byte for byte into each game&rsquo;s app</span>
+        <span>The Game Center plugin and view controller in Swift, and the Android back button in Java, copied byte for byte into each game&rsquo;s app</span>
       </div>
       <div class="feat-item">
         <strong>pipeline/</strong>
@@ -92,7 +93,7 @@
       </div>
       <div class="feat-item">
         <strong>sync.mjs</strong>
-        <span>Copies <code>native/</code> into a game; <code>--check</code> compares hashes across every game that uses it</span>
+        <span>Copies <code>native/</code> into a game, and the Android files only into a game with an Android project; <code>--check</code> compares hashes across every game that uses it</span>
       </div>
       <div class="feat-item">
         <strong>fastlane/</strong>
@@ -107,12 +108,20 @@
         <span>Leaderboard and achievement ids and their art, before any of them are created</span>
       </div>
       <div class="feat-item">
+        <strong>android_art.py</strong>
+        <span>The adaptive icon and splash geometry. A game draws three pictures and this writes every density and the 512px store icon; <code>--check</code> says whether they are current</span>
+      </div>
+      <div class="feat-item">
+        <strong>check-android.mjs</strong>
+        <span>The Android settings each game keeps for itself, against each other and the iOS half: one background color in three places, the Capacitor version, orientation, the back button wired in</span>
+      </div>
+      <div class="feat-item">
         <strong>deploy-sim.mjs</strong>
         <span>Puts each app&rsquo;s Simulator build on a private page for testers with a Mac</span>
       </div>
       <div class="feat-item">
         <strong>tests/</strong>
-        <span>84 checks on node&rsquo;s own test runner, and both ends of the copy check run in CI</span>
+        <span>148 checks on node&rsquo;s own test runner, and both ends of the copy check run in CI</span>
       </div>
     </div>
   </div>
@@ -160,8 +169,9 @@
       Edit it here, never in a game, then copy it out. Node 22 or newer, and nothing else:</p>
     <pre><code>node tools/sync.mjs ../../games/&lt;game&gt;
 node tools/sync.mjs --check
-node tools/check-metadata.mjs ../../games/&lt;game&gt;/ios
-node tools/check-game-center.mjs ../../games/&lt;game&gt;/ios</code></pre>
+node tools/check-metadata.mjs ../../games/&lt;game&gt;/mobile
+node tools/check-game-center.mjs ../../games/&lt;game&gt;/mobile
+node tools/check-android.mjs</code></pre>
     </details>
   </div>
 
@@ -184,7 +194,7 @@ node tools/check-game-center.mjs ../../games/&lt;game&gt;/ios</code></pre>
     <div class="src-note-box">
       <div class="src-note-label">// source access //</div>
       <p>hypnopompia is developed in-house and is not publicly distributed.
-        It ships inside the App Store builds it exists for, rather than on
+        It ships inside the app builds it exists for, rather than on
         its own.</p>
       <p>For source access, licensing, or anything else, email
         <a href="mailto:info@magmacrunch.com?subject=hypnopompia">info@magmacrunch.com</a>.</p>
