@@ -27,7 +27,7 @@
         .release-info h3 a:hover { color: var(--yellow); }
         .disambiguation { font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--dim); font-style: italic; }
         .release-info p { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
-        .release-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); letter-spacing: 0.08em; margin-right: 6px; }
+        .release-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
         .release-info a { color: ${accentVar}; text-decoration: none; }
         .release-info a:hover { color: var(--white); }
 

@@ -14,7 +14,7 @@
         .event-type { font-family: 'Courier Prime', monospace; font-size: 11px; color: ${backColorVar}; font-style: italic; margin-left: 6px; }
         .cancelled-label { font-family: 'Press Start 2P', monospace; font-size: 5px; color: var(--rose); letter-spacing: 0.06em; margin-left: 8px; }
         .event-info p { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
-        .event-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); letter-spacing: 0.08em; margin-right: 6px; }
+        .event-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
         .event-info a { color: ${accentVar}; text-decoration: none; }
         .event-info a:hover { color: var(--white); }
         .performer-cancelled { color: var(--rose); font-style: italic; font-size: 10px; }

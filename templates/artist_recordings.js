@@ -21,7 +21,7 @@
         .disambiguation { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--dim); font-style: italic; }
 
         .recording-card p { font-family: 'Courier Prime', monospace; font-size: 14px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
-        .recording-card p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); letter-spacing: 0.08em; margin-right: 6px; }
+        .recording-card p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
         .recording-card a { color: ${accentVar}; text-decoration: none; }
         .recording-card a:hover { color: var(--white); }
 
