@@ -2,15 +2,15 @@
         .artist-card { border:1px solid #1e1e2e; background:var(--deep); padding:18px 20px; margin-bottom:12px; transition:border-color 0.15s; }
         .artist-card:hover { border-color:${accentVar}; }
         .artist-card h3 { font-family:'Press Start 2P',monospace; font-size:12px; color:${accentVar}; letter-spacing:0.05em; margin-bottom:12px; line-height:1.7; }
-        .artist-card h3 a { color:${accentVar}; text-decoration:none; }
+        .artist-card h3 a { color:${accentVar}; text-decoration:none; } :where(body.tm-page) .artist-card h3 a { color: oklch(from ${accentVar} max(l, 0.60) c h); } :where(body.tc-page) .artist-card h3 a { color: oklch(from ${accentVar} max(l, 0.60) c h); } :where(body.mg-page) .artist-card h3 a { color: oklch(from ${accentVar} max(l, 0.63) c h); } :where(body.fm-page) .artist-card h3 a { color: oklch(from ${accentVar} max(l, 0.63) c h); }
         .artist-card h3 a:hover { color:${accentVar}; }
         .artist-type { font-family:'Courier Prime',monospace; font-size:11px; color:${backColorVar}; font-style:italic; margin-left:6px; }
         .artist-card p { font-family:'Courier Prime',monospace; font-size:12px; color:var(--white); opacity:0.8; margin-bottom:5px; line-height:1.5; }
         .artist-card p strong { font-family:'Press Start 2P',monospace; font-size:8px; color:var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing:0.08em; margin-right:6px; }
-        .artist-card a { color:${accentVar}; text-decoration:none; }
+        .artist-card a { color:${accentVar}; text-decoration:none; } :where(body.tm-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.69) c h); } :where(body.tc-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.69) c h); } :where(body.mh-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.71) c h); } :where(body.mg-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.72) c h); } :where(body.gs-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.70) c h); } :where(body.fm-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.73) c h); } :where(body.cg-page) .artist-card a { color: oklch(from ${accentVar} max(l, 0.70) c h); }
         .artist-card a:hover { color:var(--white); }
 
-        .badge { display:inline-block; color:#000; padding:2px 8px; margin:2px; font-family:'Press Start 2P',monospace; font-size:8px; letter-spacing:0.06em; }
+        .badge { display:inline-block; color:#000; padding:2px 8px; margin:2px; font-family:'Press Start 2P',monospace; font-size:8px; letter-spacing:0.06em; } :where(body.mg-page) .badge { color: #9e9e9e; }
         .badge-founded  { background:var(--rose); }
         .badge-member   { background:var(--orange); }
         .badge-engineer { background:${accentVar}; }

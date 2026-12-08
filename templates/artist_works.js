@@ -14,14 +14,14 @@
         .work-card.linked { border-color: ${accentVar}; box-shadow: 0 0 0 1px ${accentVar}; }
 
         .work-card h3 { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--white); letter-spacing: 0.05em; margin-bottom: 12px; line-height: 1.7; }
-        .work-card h3 a { color: ${accentVar}; text-decoration: none; }
+        .work-card h3 a { color: ${accentVar}; text-decoration: none; } :where(body.thld-page) .work-card h3 a { color: oklch(from ${accentVar} min(l, 0.51) c h); } :where(body.ih-page) .work-card h3 a { color: oklch(from ${accentVar} max(l, 0.61) c h); } :where(body.gs-page) .work-card h3 a { color: oklch(from ${accentVar} max(l, 0.60) c h); } :where(body.cpr-page) .work-card h3 a { color: oklch(from ${accentVar} min(l, 0.50) c h); }
         .work-card h3 a:hover { color: var(--white); }
 
         .work-type { font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--rose); font-style: italic; margin-left: 6px; }
 
         .work-card p { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
         .work-card p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
-        .work-card a { color: ${accentVar}; text-decoration: none; }
+        .work-card a { color: ${accentVar}; text-decoration: none; } :where(body.svfp-page) .work-card a { color: oklch(from ${accentVar} max(l, 0.75) c h); } :where(body.jm-page) .work-card a { color: oklch(from ${accentVar} max(l, 0.69) c h); } :where(body.ih-page) .work-card a { color: oklch(from ${accentVar} max(l, 0.71) c h); } :where(body.gs-page) .work-card a { color: oklch(from ${accentVar} max(l, 0.69) c h); } :where(body.ds-page) .work-card a { color: oklch(from ${accentVar} max(l, 0.71) c h); }
         .work-card a:hover { color: var(--white); }
 
         .alternate-names { font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--dim); font-style: italic; }
@@ -29,7 +29,7 @@
         .rec-label { display: inline-block; padding: 1px 5px; margin-left: 4px; font-family: 'Press Start 2P', monospace; font-size: 8px; letter-spacing: 0.05em; }
         .rec-label.live    { background: var(--rose);   color: var(--black); }
         .rec-label.partial { background: var(--orange); color: var(--black); }
-        .rec-label.video   { background: ${accentVar};   color: var(--black); }
+        .rec-label.video   { background: ${accentVar};   color: var(--black); } :where(body.woah-page) .rec-label.video { color: oklch(from var(--black) max(l, 0.69) c h); }
 
         .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--dim); }
         .lyrics-link { font-family: 'Press Start 2P', monospace; font-size: 8px; background: var(--white); color: var(--black); padding: 2px 7px; margin-left: 8px; text-decoration: none; vertical-align: middle; letter-spacing: 0.05em; }

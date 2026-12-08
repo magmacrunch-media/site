@@ -16,7 +16,7 @@
         .recording-card a { color: ${accentVar}; text-decoration: none; }
         .recording-card a:hover { color: var(--white); }
 
-        .place-rel-badge { display: inline-block; padding: 2px 8px; margin: 2px; font-family: 'Press Start 2P', monospace; font-size: 8px; letter-spacing: 0.06em; background: ${accentVar}; color: #000; }
+        .place-rel-badge { display: inline-block; padding: 2px 8px; margin: 2px; font-family: 'Press Start 2P', monospace; font-size: 8px; letter-spacing: 0.06em; background: ${accentVar}; color: #000; } :where(body.mg-page) .place-rel-badge { color: #9e9e9e; }
 
         .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--dim); }
         .error-msg { color: var(--rose); opacity: 0.7; }
