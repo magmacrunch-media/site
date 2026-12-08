@@ -53,7 +53,7 @@
                             <p><strong>isrc</strong>${isrcs}</p>
                             ${window.mbLinks?window.mbLinks(d2.relations):""}
                             ${releases?`<p><strong>appears on</strong>${releases}</p>`:""}
-                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:8px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                         </div>
                     `);completed++}catch{list.insertAdjacentHTML("beforeend",`
                         <div class="recording-card${rec.id===linkedRec?" linked":""}" id="rec-${esc(rec.id)}">

@@ -39,7 +39,7 @@
                             ${otherPlaces?`<p><strong>other places</strong>${otherPlaces}</p>`:""}
                             ${a.disambiguation?`<p><strong>disambiguation</strong>${esc(a.disambiguation)}</p>`:""}
                             ${otherRels.length?`<p><strong>other</strong><br>${otherRels.join("<br>")}</p>`:""}
-                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:8px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                         </div>
                     `);await delay(500)}catch(e){list.insertAdjacentHTML("beforeend",`
                         <div class="artist-card">

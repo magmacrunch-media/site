@@ -26,8 +26,8 @@
         .event-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); letter-spacing: 0.08em; margin-right: 6px; }
         .event-info a { color: ${accentVar}; text-decoration: none; }
         .event-info a:hover { color: var(--white); }
-        .cancelled-tag { font-family: 'Press Start 2P', monospace; font-size: 6px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; }
-        .pullout-tag { font-family: 'Press Start 2P', monospace; font-size: 6px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; }
+        .cancelled-tag { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; }
+        .pullout-tag { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; }
         .error-msg { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--rose); opacity: 0.7; }
 
         @media (max-width: 500px) { .event-art { width: 72px; min-width: 72px; height: 72px; } }

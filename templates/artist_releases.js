@@ -60,7 +60,7 @@
                                 <p><strong>barcode</strong>${esc(d2.barcode||"n/a")}</p>
                                 <p><strong>status</strong>${esc(d2.status?.toLowerCase()||"n/a")}</p>
                                 ${window.mbLinks?window.mbLinks(d2.relations):""}
-                                ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                                ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:8px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                             </div>
                         </div>
                     `);completed++}catch{list.insertAdjacentHTML("beforeend",`
