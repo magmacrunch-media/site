@@ -1,0 +1,940 @@
+{
+ "format": "sprite-forge/1",
+ "palette": [
+  "#1b1a17",
+  "#3b2a1e",
+  "#1f4a2c",
+  "#2f6b3a",
+  "#4b8f45",
+  "#7bbf5a",
+  "#1e4d4a",
+  "#3b7d6a",
+  "#f2d14b",
+  "#f6f3ea",
+  "#e06a8a",
+  "#8a3f22",
+  "#b85a32",
+  "#d9824f",
+  "#3a64a8",
+  "#6e95d1",
+  "#c2362b",
+  "#8e2620",
+  "#5a3a22",
+  "#84573a",
+  "#a87a52",
+  "#8c9196",
+  "#cfc2a6",
+  "#d9cdb4",
+  "#a8977a",
+  "#8f8a7e",
+  "#a8a294",
+  "#6b6b6b",
+  "#9fd0e8",
+  "#4a4a4a"
+ ],
+ "slots": null,
+ "template": null,
+ "key": {
+  "a": "#1b1a17",
+  "b": "#3b2a1e",
+  "c": "#1f4a2c",
+  "d": "#2f6b3a",
+  "e": "#4b8f45",
+  "f": "#7bbf5a",
+  "g": "#1e4d4a",
+  "h": "#3b7d6a",
+  "i": "#f2d14b",
+  "j": "#f6f3ea",
+  "k": "#e06a8a",
+  "l": "#8a3f22",
+  "m": "#b85a32",
+  "n": "#d9824f",
+  "o": "#3a64a8",
+  "p": "#6e95d1",
+  "q": "#c2362b",
+  "r": "#8e2620",
+  "s": "#5a3a22",
+  "t": "#84573a",
+  "u": "#a87a52",
+  "v": "#8c9196",
+  "w": "#cfc2a6",
+  "x": "#d9cdb4",
+  "y": "#a8977a",
+  "z": "#8f8a7e",
+  "A": "#a8a294",
+  "B": "#6b6b6b",
+  "C": "#9fd0e8",
+  "D": "#4a4a4a"
+ },
+ "sprites": [
+  {
+   "name": "pot-terracotta",
+   "w": 16,
+   "h": 13,
+   "origin": [
+    8,
+    12
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaaaaaaaa",
+     "anbbbbbbbbbbbbna",
+     "alllllllllllllla",
+     ".anmmmmmmmmmmla.",
+     ".anmmmmmmmmmmla.",
+     ".anmmmmmmmmmmla.",
+     "..anmmmmmmmmla..",
+     "..anmmmmmmmmla..",
+     "..anmmmmmmmmla..",
+     "...anmmmmmmla...",
+     "...anmmmmmmla...",
+     "...anmmmmmmla...",
+     "....aaaaaaaa...."
+    ]
+   ]
+  },
+  {
+   "name": "pot-glazed",
+   "w": 14,
+   "h": 12,
+   "origin": [
+    7,
+    11
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaaaaaa",
+     "agggggggggggga",
+     ".apooooooooga.",
+     ".apooooooooga.",
+     ".apooooooooga.",
+     "..apooooooga..",
+     "..apooooooga..",
+     "..apooooooga..",
+     "...apooooga...",
+     "...apooooga...",
+     "...apooooga...",
+     "....aaaaaa...."
+    ]
+   ]
+  },
+  {
+   "name": "pot-brick",
+   "w": 16,
+   "h": 12,
+   "origin": [
+    8,
+    11
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..aaaa....aaaa..",
+     "..anna....anna..",
+     "aaqbbbaaaabbbqaa",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "anqqqqqqqqqqqqra",
+     "aaaaaaaaaaaaaaaa"
+    ]
+   ]
+  },
+  {
+   "name": "pot-basket",
+   "w": 18,
+   "h": 9,
+   "origin": [
+    9,
+    8
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaaaaaaaaaa",
+     "atbbbbbbbbbbbbbbta",
+     "auttuttuttuttuttua",
+     "attuttuttuttuttuta",
+     "atuttuttuttuttutta",
+     ".attuttuttuttutta.",
+     "..auttuttuttutta..",
+     "...atuttuttutta...",
+     "....aaaaaaaaaa...."
+    ]
+   ]
+  },
+  {
+   "name": "pot-tin",
+   "w": 10,
+   "h": 12,
+   "origin": [
+    5,
+    11
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaa",
+     "abbbbbbbba",
+     "awvvvvvvva",
+     "awvvvvvvva",
+     "awqqqqqqqa",
+     "awqqqqqqqa",
+     "awqqqqqqqa",
+     "awqqqqqqqa",
+     "awqqqqqqqa",
+     "awvvvvvvva",
+     "awvvvvvvva",
+     "aaaaaaaaaa"
+    ]
+   ]
+  },
+  {
+   "name": "moss-pole",
+   "w": 4,
+   "h": 30,
+   "origin": [
+    2,
+    29
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaa",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "atta",
+     "atta",
+     "auta",
+     "aaaa"
+    ]
+   ]
+  },
+  {
+   "name": "stake",
+   "w": 1,
+   "h": 18,
+   "origin": [
+    0,
+    17
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u",
+     "u"
+    ]
+   ]
+  },
+  {
+   "name": "stem",
+   "w": 2,
+   "h": 10,
+   "origin": [
+    1,
+    9
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd"
+    ]
+   ]
+  },
+  {
+   "name": "stem-short",
+   "w": 2,
+   "h": 6,
+   "origin": [
+    1,
+    5
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd",
+     "cd"
+    ]
+   ]
+  },
+  {
+   "name": "vine",
+   "w": 5,
+   "h": 26,
+   "origin": [
+    2,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..d..",
+     "..d..",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "...d.",
+     "..d..",
+     "..d..",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     ".d...",
+     "..d..",
+     "..d.."
+    ]
+   ]
+  },
+  {
+   "name": "leaf-heart",
+   "w": 7,
+   "h": 7,
+   "origin": [
+    3,
+    6
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     ".......",
+     ".aaaaa.",
+     "aeeeeea",
+     "aeefeea",
+     ".aedea.",
+     "..aea..",
+     "...a..."
+    ]
+   ]
+  },
+  {
+   "name": "leaf-split",
+   "w": 15,
+   "h": 13,
+   "origin": [
+    7,
+    12
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     ".......a.......",
+     "....aaaeaaa....",
+     "..aadddedddaa..",
+     ".addeddeddedda.",
+     "..aadddedddaa..",
+     ".a..addedda..a.",
+     "adaadddedddaada",
+     ".aaddddeddddaa.",
+     "...aaddeddaa...",
+     ".aa..adeda..aa.",
+     "..aaaddeddaaa..",
+     "....aaaeaaa....",
+     ".......a......."
+    ]
+   ]
+  },
+  {
+   "name": "blade",
+   "w": 5,
+   "h": 28,
+   "origin": [
+    2,
+    27
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..h..",
+     "..h..",
+     "..g..",
+     ".ggg.",
+     ".ggg.",
+     ".hhh.",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi"
+    ]
+   ]
+  },
+  {
+   "name": "blade-short",
+   "w": 5,
+   "h": 20,
+   "origin": [
+    2,
+    19
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..h..",
+     "..h..",
+     "..g..",
+     ".ggg.",
+     ".ggg.",
+     ".hhh.",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi",
+     "ihhhi",
+     "ihhhi",
+     "igggi",
+     "igggi",
+     "igggi"
+    ]
+   ]
+  },
+  {
+   "name": "frond",
+   "w": 19,
+   "h": 9,
+   "origin": [
+    0,
+    1
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..e.ee.e...........",
+     "dddddde.ee.........",
+     "..f.f.ddd.ee.......",
+     "...f..f.fdddee.....",
+     ".....f.f..f.dde....",
+     ".........f..f.dde..",
+     "...........f..f.dde",
+     ".............f..f.d",
+     "..................f"
+    ]
+   ]
+  },
+  {
+   "name": "paddle",
+   "w": 9,
+   "h": 12,
+   "origin": [
+    4,
+    11
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "....a....",
+     "..aaeaa..",
+     ".aefeeja.",
+     ".ajffeea.",
+     ".afffeea.",
+     ".affjeea.",
+     ".afffeea.",
+     ".aefejea.",
+     ".ajeeeea.",
+     ".aeeeeea.",
+     "..aaeaa..",
+     "....a...."
+    ]
+   ]
+  },
+  {
+   "name": "bloom",
+   "w": 5,
+   "h": 5,
+   "origin": [
+    2,
+    2
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..k..",
+     ".kjk.",
+     "k.i.k",
+     ".k.k.",
+     "..k.."
+    ]
+   ]
+  },
+  {
+   "name": "bloom-yellow",
+   "w": 5,
+   "h": 5,
+   "origin": [
+    2,
+    2
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..i..",
+     ".iji.",
+     "i.n.i",
+     ".i.i.",
+     "..i.."
+    ]
+   ]
+  },
+  {
+   "name": "leaf-coil",
+   "w": 9,
+   "h": 10,
+   "origin": [
+    4,
+    9
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "...a.aa..",
+     "..a......",
+     ".a.aaa...",
+     ".a.a..a..",
+     ".a.aaaa..",
+     ".a.aa.a..",
+     ".a...aa..",
+     "..aaa....",
+     "....a....",
+     "....a...."
+    ]
+   ]
+  },
+  {
+   "name": "spike",
+   "w": 3,
+   "h": 14,
+   "origin": [
+    1,
+    13
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "jij",
+     "jjj",
+     "jjj",
+     "jjj",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d.",
+     ".d."
+    ]
+   ]
+  },
+  {
+   "name": "sticker",
+   "w": 6,
+   "h": 4,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "jjjjjj",
+     "jjjjjj",
+     "jjjjjj",
+     "qqqqqq"
+    ]
+   ]
+  },
+  {
+   "name": "wall",
+   "w": 16,
+   "h": 16,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxwxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxwxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxwx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxwxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx",
+     "xxxxxxxxxxxxxxxx"
+    ]
+   ]
+  },
+  {
+   "name": "baseboard",
+   "w": 8,
+   "h": 4,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "wwwwwwww",
+     "yyyyyyyy",
+     "yyyyyyyy",
+     "yyyyyyyy"
+    ]
+   ]
+  },
+  {
+   "name": "floor-tile",
+   "w": 24,
+   "h": 12,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "zzzzzzzzzzzBAAAAAAAAAAAB",
+     "BBBBBBBBBBBBBBBBBBBBBBBB"
+    ]
+   ]
+  },
+  {
+   "name": "skylight",
+   "w": 43,
+   "h": 26,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+     "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+     "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+     "DDDCCCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDCjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDjjjjjCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+     "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+     "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+     "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+    ]
+   ]
+  },
+  {
+   "name": "skylight-end",
+   "w": 3,
+   "h": 26,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "BBB",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD",
+     "DDD"
+    ]
+   ]
+  },
+  {
+   "name": "shelf",
+   "w": 92,
+   "h": 10,
+   "origin": [
+    0,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+     "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+     "tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt",
+     "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+     "..........sssss...............................................................sssss.........",
+     "..........s..s................................................................s..s..........",
+     "..........s.s.................................................................s.s...........",
+     "..........s.s.................................................................s.s...........",
+     "..........ss..................................................................ss............",
+     "..........s...................................................................s............."
+    ]
+   ]
+  },
+  {
+   "name": "planter",
+   "w": 46,
+   "h": 16,
+   "origin": [
+    23,
+    15
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+     "aubbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbua",
+     "auuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuua",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "attttttttsttttttttsttttttttsttttttttstttttttta",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ]
+   ]
+  },
+  {
+   "name": "stool",
+   "w": 18,
+   "h": 16,
+   "origin": [
+    9,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "aaaaaaaaaaaaaaaaaa",
+     "auuuuuuuuuuuuuuuua",
+     "aassaaaaaaaaaassaa",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..asaaaaaaaaaasa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa..",
+     "..aa..........aa.."
+    ]
+   ]
+  },
+  {
+   "name": "chain",
+   "w": 3,
+   "h": 48,
+   "origin": [
+    1,
+    0
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B",
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B",
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B",
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B",
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B",
+     ".B.",
+     ".B.",
+     "B..",
+     "B..",
+     ".B.",
+     ".B.",
+     "..B",
+     "..B"
+    ]
+   ]
+  }
+ ]
+}
