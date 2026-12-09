@@ -935,6 +935,27 @@
      "..B"
     ]
    ]
+  },
+  {
+   "name": "moon",
+   "w": 7,
+   "h": 7,
+   "origin": [
+    3,
+    3
+   ],
+   "fps": 8,
+   "frames": [
+    [
+     "..jjj..",
+     ".jjjjj.",
+     "jjjwjjj",
+     "jjjjjwj",
+     "jwjjjjj",
+     ".jjjjw.",
+     "..jjj.."
+    ]
+   ]
   }
  ]
 }
