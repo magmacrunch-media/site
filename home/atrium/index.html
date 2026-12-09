@@ -10,7 +10,7 @@
     <link rel="preload" as="font" type="font/woff2" href="../../fonts/PressStart2P-Regular.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="../../fonts/CourierPrime-Regular.woff2" crossorigin>
     <link rel="stylesheet" href="../../style.css?v=fe63f2cc">
-    <link rel="stylesheet" href="atrium.css?v=a2e83792">
+    <link rel="stylesheet" href="atrium.css?v=ebc7a4f1">
 </head>
 <body>
 
@@ -25,6 +25,7 @@
     </div>
 
     <h1 class="page-title">// atrium //</h1>
+    <p class="page-subtitle">plants that never need watering</p>
 
     <div class="atrium-frame">
         <canvas id="atrium" width="320" height="180" role="img"
@@ -33,6 +34,31 @@
     <p class="atrium-hint">point at a plant, or tap it, to read its tag</p>
     <p id="atrium-error" class="atrium-error" hidden>the plants could not be loaded.</p>
 
+    <section id="bench-wrap" class="bench" aria-labelledby="bench-title">
+        <h2 id="bench-title" class="bench-title">// potting bench //</h2>
+        <p class="bench-how">pick a pot, pick a part, then click the bench to set it down. it joins the atrium as you build.</p>
+        <div class="bench-layout">
+            <div class="bench-frame">
+                <canvas id="bench" width="96" height="104" tabindex="0" role="img"
+                        aria-label="The potting bench. With a part picked, arrow keys move it and Enter sets it down; hold Shift to move faster."></canvas>
+            </div>
+            <div class="bench-tray">
+                <h3 class="bench-label">pots</h3>
+                <div class="bench-pots" role="group" aria-label="pots"></div>
+                <h3 class="bench-label">parts</h3>
+                <div class="bench-parts" role="group" aria-label="parts"></div>
+                <div class="bench-controls">
+                    <button type="button" data-bench="flip" aria-pressed="false">flip</button>
+                    <button type="button" data-bench="behind" aria-pressed="false">behind pot</button>
+                    <button type="button" data-bench="undo">undo</button>
+                    <button type="button" data-bench="clear">clear</button>
+                    <button type="button" data-bench="share">copy link</button>
+                </div>
+            </div>
+        </div>
+        <p class="bench-status" role="status" aria-live="polite">pick a pot to begin.</p>
+    </section>
+
 </main>
 
 <footer>
@@ -40,11 +66,12 @@
 </footer>
 
 <script src="../../nav.js?v=d745a61a"></script>
-<script src="plants.js?v=b31d4f66"></script>
-<script src="room.js?v=e7d62fbb"></script>
+<script src="plants.js?v=c20f585e"></script>
+<script src="room.js?v=0ed8e451"></script>
 <script src="light.js?v=60c615b3"></script>
-<script src="tags.js?v=0a7e84b9"></script>
-<script src="atrium.js?v=2aa94827"></script>
+<script src="tags.js?v=95f05cb2"></script>
+<script src="bench.js?v=012d4f2b"></script>
+<script src="atrium.js?v=025fcd77"></script>
 
 </body>
 </html>
