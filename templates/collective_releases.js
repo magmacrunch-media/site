@@ -23,15 +23,15 @@
 
         .release-info { padding: 16px 18px 16px 0; flex: 1; }
         .release-info h3 { font-family: 'Press Start 2P', monospace; font-size: 12px; color: var(--white); letter-spacing: 0.05em; margin-bottom: 12px; line-height: 1.7; }
-        .release-info h3 a { color: ${accentVar}; text-decoration: none; }
+        .release-info h3 a { color: ${accentVar}; text-decoration: none; } :where(body.thld-page) .release-info h3 a { color: oklch(from ${accentVar} max(l, 0.63) c h); } :where(body.fldc-page) .release-info h3 a { color: oklch(from ${accentVar} max(l, 0.63) c h); } :where(body.asp-page) .release-info h3 a { color: oklch(from ${accentVar} max(l, 0.63) c h); }
         .release-info h3 a:hover { color: var(--yellow); }
-        .disambiguation { font-family: 'Courier Prime', monospace; font-size: 11px; color: ${mutedVar}; font-style: italic; }
-        .release-info p { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
+        .disambiguation { font-family: 'Courier Prime', monospace; font-size: 11px; color: ${mutedVar}; font-style: italic; } :where(body.thld-page) .disambiguation { color: oklch(from ${mutedVar} max(l, 0.61) c h); }
+        .release-info p { font-family: 'Courier Prime', monospace; font-size: 12px; color: color-mix(in srgb, var(--white) 80%, transparent); margin-bottom: 5px; line-height: 1.5; }
         .release-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
-        .release-info a { color: ${accentVar}; text-decoration: none; }
+        .release-info a { color: ${accentVar}; text-decoration: none; } :where(body.thld-page) .release-info a { color: oklch(from ${accentVar} max(l, 0.63) c h); } :where(body.fldc-page) .release-info a { color: oklch(from ${accentVar} max(l, 0.63) c h); } :where(body.asp-page) .release-info a { color: oklch(from ${accentVar} max(l, 0.63) c h); }
         .release-info a:hover { color: var(--white); }
 
-        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: ${mutedVar}; }
+        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: oklch(from ${mutedVar} max(l, 0.63) c h); }
         .error-msg { color: var(--rose); opacity: 0.7; }
 
         @media (max-width: 500px) { .album-art { width: 72px; min-width: 72px; height: 72px; } }
@@ -60,7 +60,7 @@
                                 <p><strong>barcode</strong>${esc(det.barcode||"n/a")}</p>
                                 <p><strong>status</strong>${esc(det.status?.toLowerCase()||"n/a")}</p>
                                 ${window.mbLinks?window.mbLinks(det.relations):""}
-                                ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:${mutedVar};letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                                ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:oklch(from ${mutedVar} max(l, 0.63) c h);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                             </div>
                         </div>
                     `);completed++}catch{list.insertAdjacentHTML("beforeend",`

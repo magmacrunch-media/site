@@ -11,7 +11,7 @@
         .event-card { display: flex; gap: 18px; border: 1px solid #1e1e2e; background: var(--deep); padding: 0; margin-bottom: 14px; transition: border-color 0.15s; }
         .event-card:hover { border-color: var(--rose); }
         .event-card.linked { border-color: ${accentVar}; box-shadow: 0 0 0 1px ${accentVar}; }
-        .event-card.cancelled-event { opacity: 0.6; border-color: #2a1a2a; }
+        .event-card.cancelled-event { opacity: 0.8; border-color: #2a1a2a; }
         .event-card.no-art .event-art { display: none; }
 
         .event-art { width: 120px; min-width: 120px; height: 120px; background: #0d0d18; border-right: 1px solid #1e1e2e; display: flex; align-items: center; justify-content: center; font-family: 'Press Start 2P', monospace; font-size: 5px; color: var(--dim); overflow: hidden; flex-shrink: 0; }
@@ -22,11 +22,11 @@
         .event-info h3 a { color: ${accentVar}; text-decoration: none; } :where(body.fm-page) .event-info h3 a { color: oklch(from ${accentVar} max(l, 0.62) c h); }
         .event-info h3 a:hover { color: var(--yellow); }
         .event-type { font-family: 'Courier Prime', monospace; font-size: 12px; color: ${accentVar}; font-style: italic; margin-left: 6px; } :where(body.fm-page) .event-type { color: oklch(from ${accentVar} max(l, 0.62) c h); }
-        .event-info p { font-family: 'Courier Prime', monospace; font-size: 14px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
+        .event-info p { font-family: 'Courier Prime', monospace; font-size: 14px; color: color-mix(in srgb, var(--white) 80%, transparent); margin-bottom: 5px; line-height: 1.5; }
         .event-info p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
         .event-info a { color: ${accentVar}; text-decoration: none; } :where(body.thld-page) .event-info a { color: oklch(from ${accentVar} max(l, 0.70) c h); } :where(body.fm-page) .event-info a { color: oklch(from ${accentVar} max(l, 0.71) c h); } :where(body.ds-page) .event-info a { color: oklch(from ${accentVar} max(l, 0.69) c h); }
         .event-info a:hover { color: var(--white); }
-        .cancelled-tag { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; } :where(body.ds-page) .cancelled-tag { color: oklch(from var(--rose) max(l, 0.78) c h); } :where(body.thld-page) .cancelled-tag { color: oklch(from var(--rose) max(l, 0.78) c h); }
+        .cancelled-tag { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; } :where(body.svfp-page) .cancelled-tag { color: oklch(from var(--rose) max(l, 0.78) c h); } :where(body.ds-page) .cancelled-tag { color: oklch(from var(--rose) max(l, 0.78) c h); } :where(body.thld-page) .cancelled-tag { color: oklch(from var(--rose) max(l, 0.78) c h); }
         .pullout-tag { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--rose); letter-spacing: 0.1em; margin-left: 8px; }
         .error-msg { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--rose); opacity: 0.7; }
 

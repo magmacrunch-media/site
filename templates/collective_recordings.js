@@ -25,12 +25,12 @@
         .video-label { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--purple); font-style: italic; margin-left: 6px; }
         .disambiguation { font-family: 'Courier Prime', monospace; font-size: 12px; color: ${mutedVar}; font-style: italic; } :where(body.thld-page) .disambiguation { color: oklch(from ${mutedVar} max(l, 0.61) c h); }
 
-        .recording-card p { font-family: 'Courier Prime', monospace; font-size: 14px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
+        .recording-card p { font-family: 'Courier Prime', monospace; font-size: 14px; color: color-mix(in srgb, var(--white) 80%, transparent); margin-bottom: 5px; line-height: 1.5; }
         .recording-card p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
         .recording-card a { color: ${accentVar}; text-decoration: none; }
         .recording-card a:hover { color: var(--white); }
 
-        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: ${mutedVar}; }
+        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: oklch(from ${mutedVar} max(l, 0.63) c h); }
         .hidden-video { display: none; }
         .error-msg { color: var(--rose); opacity: 0.7; }
     `;document.head.appendChild(style);const tickerPhrases=[C.name,"recordings",...C.ticker||[]];const tickerEl=document.getElementById("ticker-content");if(tickerEl){tickerEl.innerHTML=[...tickerPhrases,...tickerPhrases].map(p=>`${p} <span class="sep">·</span>`).join(" ")}const breadcrumbEl=document.querySelector(".breadcrumb");if(breadcrumbEl){breadcrumbEl.innerHTML=`
@@ -58,7 +58,7 @@
                             <p><strong>isrc</strong>${isrcs}</p>
                             ${window.mbLinks?window.mbLinks(det.relations):""}
                             ${releases?`<p><strong>appears on</strong>${releases}</p>`:""}
-                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:${mutedVar};letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:oklch(from ${mutedVar} max(l, 0.63) c h);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                         </div>
                     `);completed++}catch{list.insertAdjacentHTML("beforeend",`
                         <div class="recording-card${rec.id===linkedRec?" linked":""}" id="rec-${esc(rec.id)}">

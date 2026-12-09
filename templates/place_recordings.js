@@ -5,20 +5,20 @@
         .recording-card.linked { border-color: ${accentVar}; box-shadow: 0 0 0 1px ${accentVar}; }
 
         .recording-card h3 { font-family: 'Press Start 2P', monospace; font-size: 12px; color: var(--white); letter-spacing: 0.05em; margin-bottom: 12px; line-height: 1.7; }
-        .recording-card h3 a { color: ${accentVar}; text-decoration: none; }
+        .recording-card h3 a { color: ${accentVar}; text-decoration: none; } :where(body.mh-page) .recording-card h3 a { color: oklch(from ${accentVar} max(l, 0.61) c h); }
         .recording-card h3 a:hover { color: var(--white); }
 
         .video-label { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--purple); font-style: italic; margin-left: 6px; }
         .disambiguation { font-family: 'Courier Prime', monospace; font-size: 12px; color: var(--dim); font-style: italic; }
 
-        .recording-card p { font-family: 'Courier Prime', monospace; font-size: 14px; color: var(--white); opacity: 0.8; margin-bottom: 5px; line-height: 1.5; }
+        .recording-card p { font-family: 'Courier Prime', monospace; font-size: 14px; color: color-mix(in srgb, var(--white) 80%, transparent); margin-bottom: 5px; line-height: 1.5; }
         .recording-card p strong { font-family: 'Press Start 2P', monospace; font-size: 8px; color: var(--dim); color: color-mix(in srgb, var(--dim) 70%, var(--white)); letter-spacing: 0.08em; margin-right: 6px; }
-        .recording-card a { color: ${accentVar}; text-decoration: none; }
+        .recording-card a { color: ${accentVar}; text-decoration: none; } :where(body.mh-page) .recording-card a { color: oklch(from ${accentVar} max(l, 0.61) c h); }
         .recording-card a:hover { color: var(--white); }
 
-        .place-rel-badge { display: inline-block; padding: 2px 8px; margin: 2px; font-family: 'Press Start 2P', monospace; font-size: 8px; letter-spacing: 0.06em; background: ${accentVar}; color: #000; } :where(body.mg-page) .place-rel-badge { color: #9e9e9e; }
+        .place-rel-badge { display: inline-block; padding: 2px 8px; margin: 2px; font-family: 'Press Start 2P', monospace; font-size: 8px; letter-spacing: 0.06em; background: ${accentVar}; color: #000; }
 
-        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--dim); }
+        .tag { display: inline-block; background: #1a1a2e; border: 1px solid #2a2a4a; padding: 2px 7px; margin: 2px; font-family: 'Courier Prime', monospace; font-size: 11px; color: oklch(from var(--dim) max(l, 0.63) c h); }
         .error-msg { color: var(--rose); opacity: 0.7; }
     `;document.head.appendChild(style);const tickerPhrases=[C.name,"recordings",...C.ticker||[]];const tickerEl=document.getElementById("ticker-content");if(tickerEl){tickerEl.innerHTML=[...tickerPhrases,...tickerPhrases].map(p=>`${p} <span class="sep">·</span>`).join(" ")}const breadcrumbEl=document.querySelector(".breadcrumb");if(breadcrumbEl){breadcrumbEl.innerHTML=`
             <a href="${d}archive/">archive</a>
@@ -46,7 +46,7 @@
                             <p><strong>isrc</strong>${isrcs}</p>
                             ${window.mbLinks?window.mbLinks(d2.relations):""}
                             ${releases?`<p><strong>appears on</strong>${releases}</p>`:""}
-                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:var(--dim);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
+                            ${tags?`<div style="margin-top:8px"><strong style="font-family:'Press Start 2P',monospace;font-size:6px;color:oklch(from var(--dim) max(l, 0.63) c h);letter-spacing:0.08em;margin-right:6px;">tags</strong>${tags}</div>`:""}
                         </div>
                     `);completed++}catch{list.insertAdjacentHTML("beforeend",`
                         <div class="recording-card${recId===linkedRec?" linked":""}" id="rec-${esc(recId)}">
