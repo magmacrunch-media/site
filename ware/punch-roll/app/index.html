@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="../../shell/toast.css?v=2c51118f">
     <link rel="stylesheet" href="kit/magma-themes.css?v=a6542bb9">
     <link rel="stylesheet" href="kit/themes.css?v=38d89cb1">
-    <link rel="stylesheet" href="style.css?v=ef3e6e3f">
+    <link rel="stylesheet" href="style.css?v=0283f8ad">
 </head>
 <body>
     <header class="app-header">
@@ -20,7 +20,10 @@
                 <button id="btn-play" class="primary icon" type="button" title="Play / pause (Shift+Space); Space plays and stops"><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9L10.5 6z"/></svg><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2h2.5v8H2.5zM7 2h2.5v8H7z"/></svg><span class="sr">Play</span></button>
                 <button id="btn-stop" class="icon" type="button" title="Stop, back to the start marker (Space)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5h7v7h-7z"/></svg><span class="sr">Stop</span></button>
             </span>
-            <output id="out-length" aria-label="Length" title="How long the song plays once through: its bars at its BPM, tempo changes included"></output>
+            <span class="clock">
+                <output id="out-time" aria-label="Position" title="Where the song is: the playhead while it plays or is paused, else the start marker">0:00.0</output>
+                <output id="out-length" aria-label="Length" title="How long the song plays once through: its bars at its BPM, tempo changes included"></output>
+            </span>
             <label>BPM <input id="in-bpm" type="number" inputmode="numeric" min="20" max="400" step="1"></label>
             <label>Bars <input id="in-bars" type="number" inputmode="numeric" min="1" max="256" step="1"></label>
             <label>Grid <select id="in-grid" title="What notes snap to"></select></label>
@@ -227,6 +230,10 @@
                     drag along a row to paint several. It is the same song, so the hits
                     are notes in the roll too. G switches between the two. Tick Drums
                     only, in the grid's corner, to see just the drum tracks.</p>
+                <p>Drum kit, with the drums in a track's sound menu, puts every drum
+                    on one track: in Steps it has a row per drum, like a drum
+                    machine, and in the roll each drum has its own key, named on the
+                    keyboard.</p>
                 <p>Swing, at the top of the track panel under Tuning, makes every second sixteenth play a little
                     late, for a shuffle; at 100% it is a full triplet swing. The notes
                     stay where you put them, and only the playing changes.</p>
@@ -255,7 +262,8 @@
             </section>
             <section>
                 <h3>Keep it</h3>
-                <p>The File menu holds New, Open, Append, Chain, Save and Export. Save writes a
+                <p>The File menu holds New, Open, Append, Chain, Save and Export; in the desktop app it is in
+                    the menu bar, with Help. Save writes a
                     <code>.punch</code> song file, and Open loads one back;
                     on the desktop, Save As writes a new file and leaves the old one
                     as it was, and double-clicking a <code>.punch</code> file opens it too.
@@ -293,7 +301,8 @@
                 <dt>Type</dt>
                 <dd>Press Start 2P and Courier Prime, by their project authors, under the SIL Open Font License 1.1</dd>
             </dl>
-            <p class="doc-more">&copy; magmacrunch media, LLC</p>
+            <p class="doc-more">&copy; magmacrunch media, LLC &middot;
+                <a id="credits-site" href="https://magmacrunch.com/" target="_blank" rel="noopener">magmacrunch.com</a></p>
         </div>
     </dialog>
 
@@ -312,6 +321,7 @@
     <script src="kit/magma-themes-index.js?v=01617137"></script>
     <script src="kit/scope-window.js?v=f47adede"></script>
     <script src="kit/update.js?v=68cc4efa"></script>
+    <script src="kit/native-menu.js?v=169930de"></script>
     <script src="../../shell/toast.js?v=d87a2776"></script>
     <script src="vendor/adenosine-synth.js?v=4dd6766e"></script>
     <script src="vendor/adenosine-scope.js?v=f0f22ae8"></script>
@@ -321,33 +331,34 @@
     <script src="core/songfile.js?v=a3fe7b56"></script>
     <script src="core/midi.js?v=b4db0caf"></script>
     <script src="core/flac.js?v=67c1a8ac"></script>
-    <script src="core/steps.js?v=cd6d4d8e"></script>
+    <script src="core/drumkit.js?v=ec2c2962"></script>
+    <script src="core/steps.js?v=012b55e4"></script>
     <script src="core/wavescope.js?v=64ad7362"></script>
     <script src="core/samples.js?v=ae2ef0d5"></script>
     <script src="core/join.js?v=4e36c532"></script>
     <script src="core/section.js?v=a7d7fec6"></script>
     <script src="core/chainfile.js?v=e8a12c21"></script>
-    <script src="bridge.js?v=e90174cc"></script>
+    <script src="bridge.js?v=0ba8081f"></script>
     <script src="faust-voice.js?v=3275a6f2"></script>
     <script src="sample-voice.js?v=f500bb71"></script>
     <script src="menu-picker.js?v=8bfe35e6"></script>
     <script src="sample-panel.js?v=65c759d7"></script>
-    <script src="scope-panel.js?v=2b528997"></script>
+    <script src="scope-panel.js?v=3423c0a1"></script>
     <script src="wave-picker.js?v=dffd5c6d"></script>
-    <script src="track-panel.js?v=d8936890"></script>
+    <script src="track-panel.js?v=fb39c674"></script>
     <script src="selection-edits.js?v=393891a4"></script>
     <script src="section-edits.js?v=2641b75f"></script>
     <script src="step-entry.js?v=3f7e2a5b"></script>
     <script src="export.js?v=4a6b1c2d"></script>
     <script src="theme.js?v=bf2baf47"></script>
-    <script src="wave-glyph.js?v=78492968"></script>
-    <script src="roll-view.js?v=00bc0cf1"></script>
-    <script src="step-view.js?v=66288211"></script>
+    <script src="wave-glyph.js?v=2a50f9a8"></script>
+    <script src="roll-view.js?v=6ab5bb68"></script>
+    <script src="step-view.js?v=4a69eff3"></script>
     <script src="midi.js?v=b33fdd11"></script>
     <script src="dialogs.js?v=9e098128"></script>
     <script src="timing.js?v=554ac023"></script>
     <script src="append.js?v=6ea3efe1"></script>
     <script src="chain.js?v=d474d49d"></script>
-    <script src="main.js?v=235403ee"></script>
+    <script src="main.js?v=7774fe29"></script>
 </body>
 </html>
