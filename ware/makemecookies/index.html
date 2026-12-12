@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../magma-themes.css?v=dd7ea3e4">
   <link rel="stylesheet" href="../game-page.css?v=f918592a">
   <style>
-body{--line: var(--mt-p-mmc-border);--link: var(--mt-p-mmc-butter);--radius: 2px;--head-glow: 0 0 12px color-mix(in srgb, var(--mt-p-mmc-neon) 65%, transparent);--btn-bg: transparent;--btn-ink: var(--mt-p-mmc-frosting);--btn-shadow: transparent;--frame: var(--mt-p-mmc-border-bright);--frame-glow: 0 0 26px color-mix(in srgb, var(--mt-p-mmc-neon) 25%, transparent);--panel-border: var(--mt-p-mmc-border-bright);background:repeating-conic-gradient(color-mix(in srgb,var(--mt-p-mmc-tile) 55%,transparent) 0 25%,transparent 0 50%) 0 0 / 48px 48px fixed,radial-gradient(ellipse 70% 45% at 50% 0%,color-mix(in srgb,var(--mt-p-mmc-neon) 14%,transparent),transparent),var(--mt-bg)}.hero h1{font-size:clamp(20px,4.6vw,40px)}.hero h1::first-line{color:var(--mt-p-mmc-neon)}.hero h1{color:var(--mt-p-mmc-butter)}.hero .tagline::after{content:"";display:block;width:220px;height:2px;margin:1.25rem auto 0;background:linear-gradient(90deg,transparent,var(--mt-p-mmc-butter),transparent)}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-p-mmc-panel) 85%,transparent)}.play-btn{border:2px solid currentColor}.play-btn:hover,.play-btn:focus-visible{transform:none;background:color-mix(in srgb,var(--mt-p-mmc-neon) 15%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--mt-p-mmc-neon) 45%,transparent)}
+body{--line: var(--mt-p-mmc-border);--link: var(--mt-p-mmc-butter);--radius: 2px;--head-glow: 0 0 12px color-mix(in srgb, var(--mt-p-mmc-neon) 65%, transparent);--btn-bg: transparent;--btn-ink: var(--mt-p-mmc-frosting);--btn-shadow: transparent;--frame: var(--mt-p-mmc-border-bright);--frame-glow: 0 0 26px color-mix(in srgb, var(--mt-p-mmc-neon) 25%, transparent);--panel-border: var(--mt-p-mmc-border-bright);background:repeating-conic-gradient(color-mix(in srgb,var(--mt-p-mmc-tile) 55%,transparent) 0 25%,transparent 0 50%) 0 0 / 48px 48px fixed,radial-gradient(ellipse 70% 45% at 50% 0%,color-mix(in srgb,var(--mt-p-mmc-neon) 14%,transparent),transparent),var(--mt-bg)}.hero h1.mmc-title{container-type:inline-size;display:flex;flex-direction:column;align-items:flex-start;gap:4px;letter-spacing:0;line-height:1.15;text-shadow:none}.mmc-title .cookie{width:clamp(64px,22cqi,110px);height:auto;image-rendering:pixelated;margin-bottom:.6rem;filter:drop-shadow(0 0 16px color-mix(in srgb,var(--mt-p-mmc-butter) 32%,transparent))}.mmc-title .echo{--e4: min(42px, calc(100cqi / 14.4));color:var(--mt-p-mmc-neon);white-space:nowrap}.mmc-title .e1{font-size:calc(var(--e4) / 3);opacity:.32}.mmc-title .e2{font-size:calc(var(--e4) / 2);opacity:.55}.mmc-title .e3{font-size:calc(var(--e4) * .71);opacity:.78;text-shadow:0 0 6px color-mix(in srgb,var(--mt-p-mmc-neon) 50%,transparent)}.mmc-title .e4{font-size:var(--e4);color:var(--mt-p-mmc-butter);text-shadow:0 0 10px var(--mt-p-mmc-butter),0 0 30px color-mix(in srgb,var(--mt-p-mmc-butter) 45%,transparent)}.hero .tagline::after{content:"";display:block;width:220px;height:2px;margin:1.25rem 0 0;background:linear-gradient(90deg,var(--mt-p-mmc-neon),var(--mt-p-mmc-butter),transparent)}.platform{background:color-mix(in srgb,var(--mt-p-mmc-panel) 85%,transparent)}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}.shots figure .screen{aspect-ratio:auto;object-fit:fill}@media(max-width:760px){.shots{grid-template-columns:1fr}}.section.colophon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2rem}.colophon .built,.colophon .credits-list{background:color-mix(in srgb,var(--mt-p-mmc-panel) 85%,transparent);border:1px solid var(--panel-border);border-radius:var(--radius);padding:.4rem 1rem}.colophon .credits-list{padding:.9rem 1rem .4rem}.colophon .built a:first-child{border-top:0}.colophon .built a:last-child{border-bottom:0}.play-btn{border:2px solid currentColor}.play-btn:hover,.play-btn:focus-visible{transform:none;background:color-mix(in srgb,var(--mt-p-mmc-neon) 15%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--mt-p-mmc-neon) 45%,transparent)}
 </style>
   <link rel="stylesheet" href="../ware-page.css?v=549bdc52">
 <style data-contrast>
@@ -46,21 +46,35 @@ body{--line: var(--mt-p-mmc-border);--link: var(--mt-p-mmc-butter);--radius: 2px
 
 <div class="hero">
   <img class="screen" src="img/busy-line.webp" alt="The line at full tilt: cookies along the conveyor, a fire in the oven, a full tray at packing and the mess meter climbing" width="1100" height="481">
-  <h1>MAKEME<br>COOKIES!</h1>
+  <h1 class="mmc-title" aria-label="makemecookies!">
+    <img class="cookie" src="img/cookie.png" alt="" width="200" height="200">
+    <span class="echo e1" aria-hidden="true">MAKEMECOOKIES!</span>
+    <span class="echo e2" aria-hidden="true">MAKEMECOOKIES!</span>
+    <span class="echo e3" aria-hidden="true">MAKEMECOOKIES!</span>
+    <span class="echo e4" aria-hidden="true">MAKEMECOOKIES!</span>
+  </h1>
   <p class="tagline">a mini simulator inspired by <i>Overcooked</i></p>
 </div>
 
 <div class="section lead">
   <p>A quick shift in a frantic cookie-making factory, with a very specific vibe.</p>
-  <p>Run five stations at once to make as many as you can in a minute.Try not to catch things on fire or cause a health violation.</p>
+  <p>Run five stations at once to make as many as you can in a minute. Try not to catch things on fire or cause a health violation.</p>
 </div>
 
 <div class="section">
   <h2>// on shift //</h2>
   <div class="shots">
     <figure>
-      <img class="screen" src="img/night-shift.webp" alt="The line on the night shift: a perfect bake in the oven, and four cookies on the packing table ready to ship" width="1100" height="482" loading="lazy">
-      <figcaption>a perfect bake, and a full tray to ship</figcaption>
+      <img class="screen" src="img/fire.webp" alt="FIRE! over the conveyor window while the oven blazes and the mess meter climbs" width="1100" height="499" loading="lazy">
+      <figcaption>a fire in the oven: mash 4 to put it out</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/back-room.webp" alt="The STAFF ONLY back room: a corkboard of how to play, the clock-in card, a trophy for high scores, a radio, and three paint cans for themes" width="1100" height="480" loading="lazy">
+      <figcaption>the back room, where you clock in</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/green-theme.webp" alt="The line in an all-green theme during a RUSH x2" width="1100" height="538" loading="lazy">
+      <figcaption>a theme earned with stars, in a rush</figcaption>
     </figure>
   </div>
 </div>
@@ -77,13 +91,6 @@ body{--line: var(--mt-p-mmc-border);--link: var(--mt-p-mmc-butter);--radius: 2px
       </div>
     </div>
 
-    <div class="platform soon">
-      <div class="name">WII</div>
-      <div class="how">
-        a version for a Wii set up to run homebrew games, built on <a href="../magnolia/">magnolia</a>. It plays a full shift in Dolphin, a Wii emulator for computers. <span class="badge">IN DEVELOPMENT</span>
-      </div>
-    </div>
-
     <div class="platform">
       <div class="name">IPHONE<br>&amp; IPAD</div>
       <div class="how">
@@ -96,27 +103,37 @@ body{--line: var(--mt-p-mmc-border);--link: var(--mt-p-mmc-butter);--radius: 2px
       <div class="name">ANDROID</div>
       <div class="how">
         <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.magmacrunch.makemecookies" target="_blank" rel="noopener">&#9654; GOOGLE PLAY</a>
-        free, with offline play and themes earned with stars.
+        free, with offline play, haptics, and colour themes earned with stars.
+      </div>
+    </div>
+
+    <div class="platform soon">
+      <div class="name">WII</div>
+      <div class="how">
+        a version for a Wii set up to run homebrew games, built on <a href="../magnolia/">magnolia</a>. It plays a full shift in Dolphin, a Wii emulator for computers. <span class="badge">IN DEVELOPMENT</span>
       </div>
     </div>
 
   </div>
 </div>
 
-<div class="section">
+<div class="section colophon">
+  <div>
   <h2>// built with //</h2>
   <div class="built">
     <a href="../adenosine/"><strong>adenosine</strong><span>browser &middot; JavaScript</span></a>
     <a href="../magnolia/"><strong>magnolia</strong><span>Wii &middot; C</span></a>
-    <a href="../hypnopompia/"><strong>hypnopompia</strong><span>iPhone &amp; iPad shell</span></a>
+    <a href="../hypnopompia/"><strong>hypnopompia</strong><span>iPhone, iPad &amp; Android shell</span></a>
   </div>
-</div>
-
-<div class="section credits">
+  </div>
+  <div class="credits">
   <h2>// credits //</h2>
+  <div class="credits-list">
   <p><strong>game by</strong> magmacrunch media</p>
   <p><strong>music</strong> "makemecookies! x4" by Jimmi, from the album <em>JIMMI</em></p>
   <p><strong>cheapness impact factor</strong> 2.2</p>
+  </div>
+  </div>
 </div>
 
 <footer>
