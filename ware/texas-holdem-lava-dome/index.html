@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../magma-themes.css?v=dd7ea3e4">
   <link rel="stylesheet" href="../game-page.css?v=f918592a">
   <style>
-body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323", monospace;--wp-copy: 22px;--body-size: 19px;line-height:1.3;--radius: 0px;--head-glow: 2px 2px 0 var(--mt-p-ember), 4px 4px 0 var(--mt-p-deep), 0 0 14px color-mix(in srgb, var(--mt-p-amber) 45%, transparent);--btn-bg: var(--mt-p-cta);--btn-ink: var(--mt-p-highlight);--btn-shadow: var(--mt-p-brick);--frame: var(--mt-p-amber);--frame-glow: 0 0 0 4px var(--mt-bg), 0 0 0 7px var(--mt-p-cta), 0 0 36px color-mix(in srgb, var(--mt-p-cta) 45%, transparent);--panel-border: var(--mt-p-mahogany);background:radial-gradient(ellipse 120% 45% at 50% 100%,color-mix(in srgb,var(--mt-p-ember) 55%,transparent) 0%,transparent 100%),var(--mt-bg)}.hero h1{color:var(--mt-p-cream);font-size:clamp(18px,4.2vw,36px)}.hero .screen{margin-bottom:2.25rem}.hero .tagline{font-size:22px;color:var(--mt-p-amber)}.platform .how,.built span,.credits p,.shots figcaption{font-size:17px}footer{font-size:16px}.built strong{font-size:18px}.platform code{font-size:17px}.shots{gap:1.5rem}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-p-dark) 85%,transparent)}
+body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323", monospace;--wp-copy: 22px;--body-size: 19px;line-height:1.3;--radius: 0px;--head-glow: 2px 2px 0 var(--mt-p-ember), 4px 4px 0 var(--mt-p-deep), 0 0 14px color-mix(in srgb, var(--mt-p-amber) 45%, transparent);--btn-bg: var(--mt-p-cta);--btn-ink: var(--mt-p-highlight);--btn-shadow: var(--mt-p-brick);--frame: var(--mt-p-amber);--frame-glow: 0 0 0 4px var(--mt-bg), 0 0 0 7px var(--mt-p-cta), 0 0 36px color-mix(in srgb, var(--mt-p-cta) 45%, transparent);--panel-border: var(--mt-p-mahogany);background:radial-gradient(ellipse 120% 45% at 50% 100%,color-mix(in srgb,var(--mt-p-ember) 55%,transparent) 0%,transparent 100%),var(--mt-bg)}body.ware-page .hero.thld-cover{margin:1.75rem auto 2rem}.thld-cover h1{margin:0;line-height:0}.thld-cover h1 img{display:block;width:100%;height:auto;image-rendering:pixelated;border:2px solid var(--frame);box-shadow:var(--frame-glow)}.thld-cover .tagline{margin-top:1.4rem}body.ware-page .shots.wide{grid-template-columns:repeat(2,minmax(0,1fr))}body.ware-page .shots.tall{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2rem}.shots.tall .screen{aspect-ratio:auto;object-fit:fill}@media(max-width:640px){body.ware-page .shots.wide{grid-template-columns:1fr}body.ware-page .shots.tall{gap:1rem}}.section.colophon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2rem}.hero .tagline{font-size:22px;color:var(--mt-p-amber)}.platform .how,.built span,.credits p,.shots figcaption{font-size:17px}footer{font-size:16px}.built strong{font-size:18px}.platform code{font-size:17px}.shots{gap:1.5rem}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-p-dark) 85%,transparent)}
 </style>
   <link rel="stylesheet" href="../ware-page.css?v=549bdc52">
 <style data-contrast>
@@ -47,9 +47,8 @@ body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323",
   </div>
 </div>
 
-<div class="hero">
-  <img class="screen" src="img/flop.webp" alt="The flop in the Lava Dome: nine of diamonds, five of clubs and two of spades on the table, the seven and eight of diamonds in your hand, a high card still short of the dome's threshold" width="1088" height="680">
-  <h1>TEXAS HOLD'EM<br>LAVA DOME</h1>
+<div class="hero thld-cover">
+  <h1><img src="img/cover.webp" alt="TEXAS HOLD'EM LAVA DOME: the ace of spades and the ace of hearts behind a glowing lava lamp, over a row of flames" width="1024" height="500"></h1>
   <p class="tagline">solo texas hold'em &middot; bank it or let it ride</p>
 </div>
 
@@ -60,10 +59,28 @@ body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323",
 
 <div class="section">
   <h2>// in the dome //</h2>
-  <div class="shots">
+  <div class="shots wide">
+    <figure>
+      <img class="screen" src="img/flop.webp" alt="The flop in the Lava Dome: nine of diamonds, five of clubs and two of spades on the table, the seven and eight of diamonds in your hand, a high card still short of the dome's threshold" width="1088" height="680" loading="lazy">
+      <figcaption>the flop: still short of the threshold</figcaption>
+    </figure>
     <figure>
       <img class="screen" src="img/river.webp" alt="The river in round 1: five community cards face up, your two cards beside them, a best hand of one pair against a threshold of 10 points, and the raise chips" width="1088" height="680" loading="lazy">
-      <figcaption>beat the threshold, or escape the dome</figcaption>
+      <figcaption>the river: raise to beat it</figcaption>
+    </figure>
+  </div>
+  <div class="shots tall">
+    <figure>
+      <img class="screen" src="img/beat.webp" alt="BEAT THE DOME: a flush in hearts, 100 points against a threshold of 35, for +200 chips" width="540" height="1100" loading="lazy">
+      <figcaption>a flush beats the dome</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/bank.webp" alt="CASH OUT: 1010 chips and 1250 in the bank, with buttons to bank some or all, pull chips back, go to the next round or escape the dome" width="540" height="1100" loading="lazy">
+      <figcaption>bank it or let it ride</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/dome.webp" alt="Round 8 under the song Haunter: the dome drawn in rings of red and orange, an ante of 50 against a threshold of 40 points" width="540" height="1100" loading="lazy">
+      <figcaption>seven of fifteen deep, under "Haunter"</figcaption>
     </figure>
   </div>
 </div>
@@ -100,7 +117,8 @@ body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323",
   </div>
 </div>
 
-<div class="section">
+<div class="section colophon">
+<div>
   <h2>// built with //</h2>
   <div class="built">
     <a href="../adenosine/"><strong>adenosine</strong><span>browser &middot; JavaScript</span></a>
@@ -109,11 +127,12 @@ body{--line: var(--mt-p-mid);--link: var(--mt-p-highlight);--font-body: "VT323",
   </div>
 </div>
 
-<div class="section credits">
+<div class="credits">
   <h2>// credits //</h2>
   <p><strong>game by</strong> magmacrunch media</p>
   <p><strong>inspiration</strong> Texas hold'em, <em>Poker Squares</em>, and the band <a href="../../archive/by-artist/thld/">Texas Hold'Em Lava Dome</a>.</p>
   <p><strong>cheapness impact factor</strong> 3.3</p>
+</div>
 </div>
 
 <footer>
