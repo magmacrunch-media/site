@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../magma-themes.css?v=dd7ea3e4">
   <link rel="stylesheet" href="../game-page.css?v=f918592a">
   <style>
-body{--line: var(--mt-p-cd-rock-hi);--link: var(--mt-p-cd-sand);--radius: 3px;--head-glow: 0 0 10px var(--mt-p-cd-lava), 0 0 2px var(--mt-p-cd-glow);--btn-bg: var(--mt-p-cd-flame);--btn-ink: #1a0700;--btn-shadow: var(--mt-p-cd-crust);--frame: var(--mt-p-cd-rock-hi);--frame-glow: 0 0 36px color-mix(in srgb, var(--mt-p-cd-lava) 35%, transparent);--panel-border: var(--mt-p-cd-rock);background:radial-gradient(ellipse at 50% 100%,var(--mt-p-cd-vent) 0%,var(--mt-bg) 60%) var(--mt-bg)}.hero h1{font-size:clamp(22px,5vw,40px)}.hero .pair{display:flex;gap:1rem;justify-content:center;margin:0 auto 1.75rem}.hero .pair .screen{width:min(44vw,300px);margin:0}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-surface) 80%,transparent)}.play-btn:hover,.play-btn:focus-visible{background:var(--mt-p-cd-glow)}
+body{--line: var(--mt-p-cd-rock-hi);--link: var(--mt-p-cd-sand);--radius: 3px;--head-glow: 0 0 10px var(--mt-p-cd-lava), 0 0 2px var(--mt-p-cd-glow);--btn-bg: var(--mt-p-cd-flame);--btn-ink: #1a0700;--btn-shadow: var(--mt-p-cd-crust);--frame: var(--mt-p-cd-rock-hi);--frame-glow: 0 0 36px color-mix(in srgb, var(--mt-p-cd-lava) 35%, transparent);--panel-border: var(--mt-p-cd-rock);background:radial-gradient(ellipse at 50% 100%,var(--mt-p-cd-vent) 0%,var(--mt-bg) 60%) var(--mt-bg)}body.ware-page .hero.ca-cover{margin:1.75rem auto 2rem}.ca-cover h1{margin:0;line-height:0}.ca-cover h1 img{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:var(--radius);box-shadow:0 0 0 1px var(--frame),var(--frame-glow)}.ca-cover .tagline{margin-top:1rem}body.ware-page .shots.ca{grid-template-columns:repeat(4,minmax(0,1fr))}.shots.ca .screen{aspect-ratio:2 / 3}@media(max-width:760px){body.ware-page .shots.ca{grid-template-columns:1fr 1fr}}.section.colophon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2rem}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-surface) 80%,transparent)}.play-btn:hover,.play-btn:focus-visible{background:var(--mt-p-cd-glow)}
 </style>
   <link rel="stylesheet" href="../ware-page.css?v=549bdc52">
 </head>
@@ -41,18 +41,36 @@ body{--line: var(--mt-p-cd-rock-hi);--link: var(--mt-p-cd-sand);--radius: 3px;--
   </div>
 </div>
 
-<div class="hero">
-  <div class="pair">
-    <img class="screen" src="img/vents.webp" alt="Floor 88 in the Obsidian Flow chamber: two fumaroles firing, the chain meter on the left, and pink magma rising across the bottom" width="960" height="1440">
-    <img class="screen" src="img/crunch.webp" alt="Floor 128 in the Sulfur Shelf chamber: a CRUNCH x11 banner over yellow rock, with the magma close behind" width="960" height="1440">
-  </div>
-  <h1>CALDERA CRUNCH</h1>
+<div class="hero ca-cover">
+  <h1><img src="img/cover.webp" alt="CALDERA CRUNCH: a climber on a ledge in a glowing volcanic vent, the magma just below" width="1024" height="500"></h1>
   <p class="tagline">climb the vent &middot; outrun the magma &middot; speed is height</p>
 </div>
 
 <div class="section lead">
   <p>Run, jump and bounce off the walls to climb a volcanic vent while the magma rises under you. Speed turns into height, and jumps that clear several floors chain into a CRUNCH combo.</p>
   <p>Crumbling crust and gas vents change the climb. Pick from nine climbers, most of them pilots from <a href="../moonlight-drift/">Moonlight Drift</a>.</p>
+</div>
+
+<div class="section">
+  <h2>// in the vent //</h2>
+  <div class="shots ca">
+    <figure>
+      <img class="screen" src="img/chamber.webp" alt="Floor 50, entering the Obsidian Flow, chamber 2, with the chain meter on the left and magma 7 floors below" width="640" height="960" loading="lazy">
+      <figcaption>each chamber changes the rock</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/vents.webp" alt="Floor 88 in the Obsidian Flow chamber: two fumaroles firing, the chain meter on the left, and pink magma rising across the bottom" width="960" height="1440" loading="lazy">
+      <figcaption>fumaroles launch you</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/crunch.webp" alt="Floor 128 in the Sulfur Shelf chamber: a CRUNCH x11 banner over yellow rock, with the magma close behind" width="960" height="1440" loading="lazy">
+      <figcaption>CRUNCH x11 in the Sulfur Shelf</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/melted.webp" alt="MELTED on floor 58: the score, the best CRUNCH, a new best and the high scores, with CLIMB AGAIN and CHANGE CLIMBER" width="640" height="960" loading="lazy">
+      <figcaption>melted, a new best anyway</figcaption>
+    </figure>
+  </div>
 </div>
 
 <div class="section">
@@ -88,20 +106,23 @@ body{--line: var(--mt-p-cd-rock-hi);--link: var(--mt-p-cd-sand);--radius: 3px;--
   </div>
 </div>
 
-<div class="section">
+<div class="section colophon">
+<div>
   <h2>// built with //</h2>
   <div class="built">
     <a href="../adenosine/"><strong>adenosine</strong><span>browser &middot; JavaScript</span></a>
     <a href="https://pypi.org/project/magmacrunch/" target="_blank" rel="noopener"><strong>magmacrunch.engine</strong><span>terminal &middot; Python</span></a>
+    <a href="../hypnopompia/"><strong>hypnopompia</strong><span>iPhone &amp; iPad shell</span></a>
   </div>
 </div>
 
-<div class="section credits">
+<div class="credits">
   <h2>// credits //</h2>
   <p><strong>game by</strong> magmacrunch media</p>
   <p><strong>inspiration</strong> <em>Icy Tower</em></p>
   <p><strong>climbers</strong> pilots from <a href="../moonlight-drift/">Moonlight Drift</a>, and Dag from <em>transatlantic_colleague</em></p>
   <p><strong>cheapness impact factor</strong> 2.6</p>
+</div>
 </div>
 
 <footer>
