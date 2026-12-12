@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../magma-themes.css?v=dd7ea3e4">
   <link rel="stylesheet" href="../game-page.css?v=f918592a">
   <style>
-body{--line: color-mix(in srgb, var(--mt-p-cvd-teal) 18%, var(--mt-bg));--link: var(--mt-p-cvd-lamp);--radius: 2px;--head-glow: 0 0 12px color-mix(in srgb, var(--mt-p-cvd-teal) 60%, transparent);--btn-ink: var(--mt-bg);--btn-shadow: color-mix(in srgb, var(--mt-p-cvd-teal) 35%, #000);--frame: color-mix(in srgb, var(--mt-p-cvd-teal) 45%, var(--mt-bg));--frame-glow: 0 0 34px color-mix(in srgb, var(--mt-p-cvd-teal) 18%, transparent);--panel-border: color-mix(in srgb, var(--mt-p-cvd-teal) 22%, var(--mt-p-cvd-water));background:conic-gradient(from 168deg at 50% -10%,transparent 0deg,color-mix(in srgb,var(--mt-p-cvd-lamp) 6%,transparent) 12deg,transparent 24deg) no-repeat,linear-gradient(180deg,color-mix(in srgb,var(--mt-p-cvd-teal) 22%,var(--mt-p-cvd-water)) 0%,var(--mt-p-cvd-water) 18%,var(--mt-bg) 55%) var(--mt-bg)}.hero .tagline{color:var(--mt-p-cvd-teal-pale)}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-p-cvd-water) 85%,transparent)}
+body{--line: color-mix(in srgb, var(--mt-p-cvd-teal) 18%, var(--mt-bg));--link: var(--mt-p-cvd-lamp);--radius: 2px;--head-glow: 0 0 12px color-mix(in srgb, var(--mt-p-cvd-teal) 60%, transparent);--btn-ink: var(--mt-bg);--btn-shadow: color-mix(in srgb, var(--mt-p-cvd-teal) 35%, #000);--frame: color-mix(in srgb, var(--mt-p-cvd-teal) 45%, var(--mt-bg));--frame-glow: 0 0 34px color-mix(in srgb, var(--mt-p-cvd-teal) 18%, transparent);--panel-border: color-mix(in srgb, var(--mt-p-cvd-teal) 22%, var(--mt-p-cvd-water));background:conic-gradient(from 168deg at 50% -10%,transparent 0deg,color-mix(in srgb,var(--mt-p-cvd-lamp) 6%,transparent) 12deg,transparent 24deg) no-repeat,linear-gradient(180deg,color-mix(in srgb,var(--mt-p-cvd-teal) 22%,var(--mt-p-cvd-water)) 0%,var(--mt-p-cvd-water) 18%,var(--mt-bg) 55%) var(--mt-bg)}.hero .tagline{color:var(--mt-p-cvd-teal-pale)}body.ware-page .hero.cd-cover{margin:1.75rem auto 2rem}.cd-cover h1{margin:0;line-height:0}.cd-cover h1 img{display:block;width:100%;height:auto;image-rendering:pixelated;border-radius:var(--radius);box-shadow:0 0 0 1px var(--frame),var(--frame-glow)}.cd-cover .tagline{margin-top:1rem}.shots figure.lead{grid-column:1 / -1}body.ware-page .shots.cd{grid-template-columns:repeat(3,minmax(0,1fr))}.shots.cd figure:not(.lead) .screen{aspect-ratio:auto;object-fit:fill}@media(max-width:640px){body.ware-page .shots.cd{gap:1rem}}.section.colophon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2rem}.platform,.built a,.built div{background:color-mix(in srgb,var(--mt-p-cvd-water) 85%,transparent)}
 </style>
   <link rel="stylesheet" href="../ware-page.css?v=549bdc52">
 <style data-contrast>
@@ -47,10 +47,9 @@ footer{color:oklch(from var(--dim) max(l,0.61) c h)}.built span{color:oklch(from
   </div>
 </div>
 
-<div class="hero">
-  <img class="screen" src="img/title.webp" alt="Cave Diving's title: a diver's lamp throwing a cone of light down into a black cave under the teal surface, Cave Diving (not even once) in teal below" width="1280" height="720">
-  <h1>CAVE DIVING (not even once)</h1>
-  <p class="tagline"> featuring Juanito Thompson</p>
+<div class="hero cd-cover">
+  <h1><img src="img/cover.webp" alt="CAVE DIVING (not even once): a diver's lamp throwing a cone of light down into a black cave under the teal surface" width="1024" height="500"></h1>
+  <p class="tagline">featuring Juanito Thompson</p>
 </div>
 
 <div class="section lead">
@@ -60,10 +59,22 @@ footer{color:oklch(from var(--dim) max(l,0.61) c h)}.built span{color:oklch(from
 
 <div class="section">
   <h2>// in the caves //</h2>
-  <div class="shots">
-    <figure>
+  <div class="shots cd">
+    <figure class="lead">
       <img class="screen" src="img/dive.webp" alt="A dive under way: the diver on a long line from the surface, the lamp lighting a sliver of rock wall in the dark, the air gauge and depth at the top" width="1280" height="720" loading="lazy">
       <figcaption>your lamp is the only light</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/deep.webp" alt="110 meters down in the deep with 11 pearls, the guideline running back up toward the surface" width="540" height="1100" loading="lazy">
+      <figcaption>the guideline, the only way home</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/last-light.webp" alt="LAST LIGHT, a surface in the cave: you can breathe here, your tank cannot fill. Bank 21,250 or dive on" width="540" height="1100" loading="lazy">
+      <figcaption>a surface: bank it, or dive on</figcaption>
+    </figure>
+    <figure>
+      <img class="screen" src="img/through.webp" alt="THROUGH THE CAVE, 36,000 points by the far side, with level 2 open and a teal suit earned, over the dive log" width="540" height="1100" loading="lazy">
+      <figcaption>through the cave: in the app, level 2 opens</figcaption>
     </figure>
   </div>
 </div>
@@ -91,18 +102,21 @@ footer{color:oklch(from var(--dim) max(l,0.61) c h)}.built span{color:oklch(from
   </div>
 </div>
 
-<div class="section">
+<div class="section colophon">
+<div>
   <h2>// built with //</h2>
   <div class="built">
     <a href="../adenosine/"><strong>adenosine</strong><span>browser &middot; JavaScript</span></a>
+    <a href="../hypnopompia/"><strong>hypnopompia</strong><span>iPhone &amp; iPad shell</span></a>
   </div>
 </div>
 
-<div class="section credits">
+<div class="credits">
   <h2>// credits //</h2>
   <p><strong>game by</strong> magmacrunch media</p>
   <p><strong>music</strong> "cave diving (not even once)" by <a href="../../archive/by-artist/juanito-thompson/">Juanito Thompson</a>, from <em>Spooked</em> (2025)</p>
   <p><strong>cheapness impact factor</strong> 2.0</p>
+</div>
 </div>
 
 <footer>
