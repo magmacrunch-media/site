@@ -172,7 +172,7 @@
     "c": "page",
     "u": "/ware/index.html",
     "d": "software · creative utilities & developer tools",
-    "b": "ware · magmacrunch media home › ware ware software · creative utilities & developer tools video games games for the browser, the terminal, the Wii and iPhone ▶ creative utilities browser-based tools for art, media & image processing ▶ developer tools game engines, scripting language, C API reference & memory course ▶"
+    "b": "ware · magmacrunch media home › ware ware software · creative utilities & developer tools video games games for the browser, the terminal, the Wii and iPhone ▶ educational physics apps, and the lessons that explain them ▶ creative utilities browser-based tools for art, media & image processing ▶ developer tools game engines, scripting language, C API reference & memory course ▶"
   },
   {
     "t": "creative utilities · ware · magmacrunch media",
@@ -187,6 +187,13 @@
     "u": "/ware/dev/index.html",
     "d": "game engines, scripting language, & memory course",
     "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, scripting language, & educational tools // game engines // adenosine game engine collection for the magmacrunch web arcade JavaScript npm ▶ daffodil heightfield terrain engine: real-world landscape at 1:1 C ▶ hologram optics-first 3D engine with a spectral ray tracer C ▶ gerridae draws the solid things in hologram's scenes C new ▶ tunacan pixel-art game engine with its level editor built in C browser new ▶ lithosphere typesetting engine: justified, hyphenated game text that reflows live C bro..."
+  },
+  {
+    "t": "educational · ware · magmacrunch media",
+    "c": "page",
+    "u": "/ware/educational/index.html",
+    "d": "physics apps, and the lessons that explain them",
+    "b": "educational · ware · magmacrunch media home › ware › educational educational physics apps, and the lessons that explain them // optics // gratinglab A diffraction grating calculator. Give it a wavelength, a groove spacing and the angles of the incoming beam, and it draws every diffracted order in 3D with its angle and efficiency, from X-rays to the infrared. orders in 3D efficiency iPhone & Android ▶"
   },
   {
     "t": "Coruscating Dissonance",
@@ -1971,7 +1978,7 @@
     "c": "tool",
     "u": "/ware/cave-diving/",
     "d": "a one-song dive into a flooded cave, in the browser",
-    "b": "cave diving (not even once) · magmacrunch media home › ware › video games › cave diving featuring Juanito Thompson MAYBE JUST ONCE Explore a flooded cave system, collect pearls, and find a way out before you run out of air. The deeper the way out, the more your pearls are worth. // in the caves // your lamp is the only light the guideline, the only way home a surface: bank it, or dive on through the cave: in the app, level 2 opens // where to play // BROWSER ▶ PLAY free, in the arcade . Keyboard or touch. IPHONE & IPAD ▶ APP STORE with Game Center, offline play and haptics. // built with // ad..."
+    "b": "cave diving (not even once) · magmacrunch media home › ware › video games › cave diving featuring Juanito Thompson MAYBE JUST ONCE Explore a flooded cave system, collect pearls, and find a way out before you run out of air. The deeper the way out, the more your pearls are worth. // in the caves // your lamp is the only light the guideline, the only way home a surface: bank it, or dive on through the cave: in the app, level 2 opens // where to play // BROWSER ▶ PLAY free, in the arcade . Keyboard or touch. IPHONE, IPAD & ANDROID ▶ APP STORE ▶ GOOGLE PLAY with offline play and haptics. Game Cent..."
   },
   {
     "t": "checkers · magmacrunch media",
@@ -2021,6 +2028,13 @@
     "u": "/ware/gerridae/",
     "d": "draws the solid things in hologram's scenes, combined pixel by pixel",
     "b": "gerridae · magmacrunch media home › ware › developer tools › gerridae gerridae draws the solid things in hologram's scenes, combined pixel by pixel v0.0.1 PolyForm Noncommercial C99 + HLSL early: m1 The other half of hologram. hologram draws the things light has to be exactly right on, like glass and mirrors; gerridae draws everything else, like rooms and furniture, and the two pictures are combined pixel by pixel. the technical version Meshes rasterized beside hologram ’s ray tracer and composited by depth. hologram traces what light has to be right on, glass, mirrors, gratings, polarizers an..."
+  },
+  {
+    "t": "gratinglab · magmacrunch media",
+    "c": "tool",
+    "u": "/ware/gratinglab/",
+    "d": "a diffraction grating calculator for iPhone, iPad and Android: every order drawn in 3D, with its angle and efficiency",
+    "b": "gratinglab · magmacrunch media home › ware › educational › gratinglab a diffraction grating calculator for iPhone, iPad and Android Enter the wavelength, the groove spacing and the angles of the incoming beam, and gratinglab draws every diffracted order in 3D and lists its angle and efficiency. The mount can be anything from in-plane to fully conical, and the wavelength anything from 0.1 nm X-rays to 20 µm in the infrared. It works offline and collects nothing. // on the bench // in-plane, each order a spectrum conical, the orders on a cone grazing incidence, in the efficiency view zoomed in o..."
   },
   {
     "t": "hologram · magmacrunch media",
