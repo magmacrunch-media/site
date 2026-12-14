@@ -46,6 +46,7 @@ html{touch-action:manipulation}
 
         <div class="win-menubar">
             <span id="menuGame">New</span>
+            <span id="menuUndo">Undo</span>
             <span id="menuOptions">Scores</span>
             <span id="menuHelp">Help</span>
             <span id="menuCredits">Credits</span>
@@ -149,7 +150,7 @@ html{touch-action:manipulation}
             <div class="modal-titlebar"><span>HOW TO PLAY</span></div>
             <div class="modal-body">
                 <h3>How to Play Solitaire</h3>
-                <p><strong>Click</strong> a card to select it, then click where to move it.</p>
+                <p><strong>Click</strong> a card to play it where it fits. If it fits in more than one place, click where it goes. <strong>Undo</strong> takes back a move.</p>
                 <p>Build <strong>down</strong> in <strong>alternating colors</strong> on the tableau.</p>
                 <p>Build <strong>up by suit</strong> on the foundations (A → 2 → ... → K).</p>
                 <p>Click the stock pile to draw 3 cards. Only Kings on empty columns!</p>
@@ -290,7 +291,7 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="../shared/adenosine-cards.js?v=2bf803bc"></script>
     <script src="../shared/cards/deck-choice.js?v=f9ad57ea"></script>
     <script src="js/card-back.js?v=a7f02e76"></script>
-    <script src="js/game.js?v=4007848d"></script>
+    <script src="js/game.js?v=38c48b3c"></script>
     <script src="js/main.js?v=380b172e"></script>
 
 </body>
