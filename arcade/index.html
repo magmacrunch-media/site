@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Courier+Prime:wght@400;700&display=swap">
     <link rel="stylesheet" href="../style.css?v=fe63f2cc">
     <link rel="stylesheet" href="arcade.css?v=dd936bf8">
-    <link rel="stylesheet" href="catalogue.css?v=eeb234b1">
+    <link rel="stylesheet" href="catalogue.css?v=ea4fb7f0">
 </head>
 <body>
 
@@ -156,7 +156,24 @@
                 <div class="plats"><a class="plat plat-web" href="chess/">▶ WEB</a><a class="plat plat-tui" href="terminal.html" title="uvx magmacrunch, then pick chess">$ TERMINAL</a><a class="plat plat-ware" href="../ware/chess/" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="BOARD" data-plat="web terminal">
+        <article class="game-card group-card" data-opens="parlor">
+            <a class="card-link" href="#parlor" aria-label="open the parlor: backgammon, checkers, chinese checkers, cribbage, klotski, solitaire"><img class="card-screen" src="titles/parlor.webp" width="440" height="440" alt="" loading="lazy"></a>
+            <div class="card-inner">
+                <div class="card-tags"><span class="card-tag genre-tag">BOARD</span><span class="card-tag genre-tag">CARD</span><span class="card-tag genre-tag">PUZZLE</span></div>
+                <div class="card-title">MAGMACRUNCH<br>PARLOR</div>
+                <div class="card-desc">the traditional games, in one room: backgammon, checkers, chinese checkers, cribbage, klotski and solitaire.</div>
+                <div class="plats"><a class="plat plat-web" href="#parlor">▶ OPEN</a></div>
+            </div>
+        </article>
+        <article class="game-card group-card group-back" data-closes="parlor">
+            <a class="card-link" href="#all" aria-label="back to all games"><span class="card-screen group-back-screen">‹ ALL<br>GAMES</span></a>
+            <div class="card-inner">
+                <div class="card-title">MAGMACRUNCH<br>PARLOR</div>
+                <div class="card-desc">backgammon, checkers, chinese checkers, cribbage, klotski and solitaire. pick one, or go back to the whole arcade.</div>
+                <div class="plats"><a class="plat plat-web" href="#all">‹ ALL GAMES</a></div>
+            </div>
+        </article>
+        <article class="game-card" data-group="parlor" data-genre="BOARD" data-plat="web terminal">
             <a class="card-link" href="checkers/" aria-label="play CHECKERS"><img class="card-screen" src="titles/checkers.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">BOARD</span></div>
@@ -165,7 +182,7 @@
                 <div class="plats"><a class="plat plat-web" href="checkers/">▶ WEB</a><a class="plat plat-tui" href="terminal.html" title="uvx magmacrunch, then pick checkers">$ TERMINAL</a><a class="plat plat-ware" href="../ware/checkers/" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="BOARD" data-plat="web terminal">
+        <article class="game-card" data-group="parlor" data-genre="BOARD" data-plat="web terminal">
             <a class="card-link" href="backgammon/" aria-label="play BACKGAMMON"><img class="card-screen" src="titles/backgammon.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">BOARD</span></div>
@@ -183,7 +200,7 @@
                 <div class="plats"><a class="plat plat-web" href="parchisi/">▶ WEB</a><a class="plat plat-ware" href="../ware/parchisi/" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="BOARD" data-plat="web terminal">
+        <article class="game-card" data-group="parlor" data-genre="BOARD" data-plat="web terminal">
             <a class="card-link" href="chinese-checkers/" aria-label="play CHINESE CHECKERS"><img class="card-screen" src="titles/chinese-checkers.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">BOARD</span></div>
@@ -192,7 +209,7 @@
                 <div class="plats"><a class="plat plat-web" href="chinese-checkers/">▶ WEB</a><a class="plat plat-tui" href="terminal.html" title="uvx magmacrunch, then pick chinese-checkers">$ TERMINAL</a><a class="plat plat-ware" href="../ware/chinese-checkers/" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="CARD" data-plat="web">
+        <article class="game-card" data-group="parlor" data-genre="CARD" data-plat="web">
             <a class="card-link" href="solitaire/" aria-label="play KLONDIKE SOLITAIRE"><img class="card-screen" src="titles/solitaire.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">CARD</span><span class="card-tag" style="color: #39ff6e">MOBILE</span></div>
@@ -201,7 +218,7 @@
                 <div class="plats"><a class="plat plat-web" href="solitaire/">▶ WEB</a><a class="plat plat-ware" href="../ware/card-table/#solitaire" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="CARD" data-plat="web terminal">
+        <article class="game-card" data-group="parlor" data-genre="CARD" data-plat="web terminal">
             <a class="card-link" href="cribbage/" aria-label="play CRIBBAGE"><img class="card-screen" src="titles/cribbage.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">CARD</span></div>
@@ -255,7 +272,7 @@
                 <div class="plats"><a class="plat plat-web" href="threes/">▶ WEB</a><a class="plat plat-tui" href="terminal.html" title="uvx magmacrunch, then pick threes">$ TERMINAL</a><a class="plat plat-ware" href="../ware/puzzles/#threes" title="every version of this game, and how to get each one">ALL VERSIONS</a></div>
             </div>
         </article>
-        <article class="game-card" data-genre="PUZZLE" data-plat="web">
+        <article class="game-card" data-group="parlor" data-genre="PUZZLE" data-plat="web">
             <a class="card-link" href="klotski/" aria-label="play KLOTSKI  横刀立马 "><img class="card-screen" src="titles/klotski.webp" width="440" height="440" alt="" loading="lazy"></a>
             <div class="card-inner">
                 <div class="card-tags"><span class="card-tag genre-tag">PUZZLE</span><span class="card-tag" style="color: #39ff6e">MOBILE</span></div>
@@ -317,7 +334,7 @@
 
 <script src="../nav.js?v=b5a4a751"></script>
 <script src="../animations/server.js?v=7557c1d2"></script>
-<script src="catalogue.js?v=a6206981"></script>
+<script src="catalogue.js?v=e4bb3826"></script>
 <script src="shared/mp-server.js?v=f66f285b"></script>
 <script>
 (function(){const statusDot=document.getElementById("mpServerStatus");const statusText=document.getElementById("mpServerStatusText");function checkStatus(){try{var probeUrl=window.location.protocol+"//"+mpServerFor("chess",8769);var controller=new AbortController;var timeout=setTimeout(function(){controller.abort()},5e3);fetch(probeUrl,{mode:"no-cors",signal:controller.signal}).then(function(){clearTimeout(timeout);statusDot.className="mp-status-dot online";statusText.textContent="MULTIPLAYER ONLINE"}).catch(function(){clearTimeout(timeout);statusDot.className="mp-status-dot offline";statusText.textContent="SERVERS OFFLINE"})}catch(e){statusDot.className="mp-status-dot offline";statusText.textContent="SERVERS OFFLINE"}}checkStatus();setInterval(checkStatus,3e4)})();
