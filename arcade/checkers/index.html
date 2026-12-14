@@ -19,7 +19,7 @@ html{touch-action:manipulation}
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preload" href="../../fonts/VT323-Regular.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="stylesheet" href="../shared/arcade-base.css?v=de5e0d7b">
-    <link rel="stylesheet" href="css/base.css?v=6cb1c74a">
+    <link rel="stylesheet" href="css/base.css?v=d2408618">
     <link rel="stylesheet" href="css/board.css?v=7a227f53">
     <link rel="stylesheet" href="css/modals.css?v=479fb28a">
     <link rel="stylesheet" href="css/responsive.css?v=1d8c0764">
@@ -34,7 +34,7 @@ html{touch-action:manipulation}
 
     <script src="../shared/board-game-template.js?v=1452e66e"></script>
     <script>
-BoardGameTemplate.render({title:"CHECKERS",subtitle:"// PHOSPHOR EDITION //",chat:true,footer:["CLASSIC CHECKERS  ·  VS AI OPPONENT","MANDATORY JUMPS  ·  KING PROMOTION"],buttons:[{id:"startGameBtn",label:"CLICK OR PRESS SPACE TO START",cls:"primary",icon:"> "},{id:"onlineBtn",label:"PLAY ONLINE"},{id:"helpBtn",label:"HOW TO PLAY"},{id:"creditsBtn",label:"CREDITS"}],gameControls:[{id:"newGameBtn",label:"NEW GAME"},{id:"menuBtn",label:"MENU"}],instructions:"<h3>Checkers Rules</h3><p>Checkers is a classic two-player board game. The goal is to capture all of your opponent's pieces or block them from making any moves.</p><h4>Setup</h4><ul><li>You are <strong>SOLID</strong>. Your pieces start at the bottom</li><li>AI is <strong>HOLLOW</strong>. Its pieces start at the top</li><li>Pieces can only move on dark squares</li><li>Regular pieces move diagonally forward only</li></ul><h4>Movement</h4><ul><li>Click a piece to select it and its legal moves light up</li><li>Click a highlighted square to move there</li><li>Regular pieces move diagonally forward one square</li><li>Kings (promoted pieces) can move forward and backward</li></ul><h4>Capturing</h4><ul><li>Jump over an opponent's piece to capture it</li><li>Jumps are <strong>mandatory</strong>: if you can jump, you must</li><li>Multiple jumps in one turn are allowed (and required!)</li></ul><h4>King Promotion</h4><ul><li>When a piece reaches the opposite end, it becomes a <strong>King</strong></li><li>Kings can move both forward and backward diagonally</li></ul><h4>Winning</h4><ul><li>Capture all of your opponent's pieces</li><li>Or block all of your opponent's legal moves</li></ul>",credits:"<h3>Checkers: Phosphor Edition</h3><h4>Game Design & Development</h4><p>Jake A. McCoy</p><h4>Publisher</h4><p><strong>magmacrunch media</strong></p><h4>Built With</h4><p>Vanilla HTML, CSS & JavaScript · VT323 font · Green phosphor terminal</p><h4>Cheapness Impact Factor</h4><p>1.1</p><h4>About</h4><p>Classic checkers on a green phosphor terminal. Play against the AI opponent and master the art of multiple jumps!</p>"});
+BoardGameTemplate.render({title:"CHECKERS",subtitle:"// PHOSPHOR EDITION //",chat:true,footer:["CLASSIC CHECKERS  ·  VS AI OPPONENT","MANDATORY JUMPS  ·  KING PROMOTION"],buttons:[{id:"continueBtn",label:"CONTINUE",cls:"continue-btn",icon:"> "},{id:"startGameBtn",label:"CLICK OR PRESS SPACE TO START",cls:"primary",icon:"> "},{id:"onlineBtn",label:"PLAY ONLINE"},{id:"helpBtn",label:"HOW TO PLAY"},{id:"creditsBtn",label:"CREDITS"}],gameControls:[{id:"newGameBtn",label:"NEW GAME"},{id:"menuBtn",label:"MENU"}],instructions:"<h3>Checkers Rules</h3><p>Checkers is a classic two-player board game. The goal is to capture all of your opponent's pieces or block them from making any moves.</p><h4>Setup</h4><ul><li>You are <strong>SOLID</strong>. Your pieces start at the bottom</li><li>AI is <strong>HOLLOW</strong>. Its pieces start at the top</li><li>Pieces can only move on dark squares</li><li>Regular pieces move diagonally forward only</li></ul><h4>Movement</h4><ul><li>Click a piece to select it and its legal moves light up</li><li>Click a highlighted square to move there</li><li>Regular pieces move diagonally forward one square</li><li>Kings (promoted pieces) can move forward and backward</li></ul><h4>Capturing</h4><ul><li>Jump over an opponent's piece to capture it</li><li>Jumps are <strong>mandatory</strong>: if you can jump, you must</li><li>Multiple jumps in one turn are allowed (and required!)</li></ul><h4>King Promotion</h4><ul><li>When a piece reaches the opposite end, it becomes a <strong>King</strong></li><li>Kings can move both forward and backward diagonally</li></ul><h4>Winning</h4><ul><li>Capture all of your opponent's pieces</li><li>Or block all of your opponent's legal moves</li></ul>",credits:"<h3>Checkers: Phosphor Edition</h3><h4>Game Design & Development</h4><p>Jake A. McCoy</p><h4>Publisher</h4><p><strong>magmacrunch media</strong></p><h4>Built With</h4><p>Vanilla HTML, CSS & JavaScript · VT323 font · Green phosphor terminal</p><h4>Cheapness Impact Factor</h4><p>1.1</p><h4>About</h4><p>Classic checkers on a green phosphor terminal. Play against the AI opponent and master the art of multiple jumps!</p>"});
 </script>
 
     <script src="../shared/adenosine-multiplayer.js?v=5bb3284f"></script>
@@ -49,8 +49,8 @@ var MP_DEFAULT_SERVER=mpServerFor("checkers",8770);
     <script src="js/config.js?v=9f6955a3"></script>
     <script src="js/board.js?v=d1c3fef2"></script>
     <script src="js/ai.js?v=0b387ae7"></script>
-    <script src="js/game.js?v=12399e55"></script>
+    <script src="js/game.js?v=abf686b0"></script>
     <script src="js/multiplayer.js?v=746cc35c"></script>
-    <script src="js/main.js?v=bb5ff056"></script>
+    <script src="js/main.js?v=e99bb99b"></script>
 </body>
 </html>

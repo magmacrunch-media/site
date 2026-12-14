@@ -31,7 +31,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <link rel="stylesheet" href="../shared/puzzle/puzzle-modals.css?v=957f8655">
     <link rel="stylesheet" href="../shared/puzzle/puzzle-responsive.css?v=d5ee441f">
 
-    <link rel="stylesheet" href="css/game.css?v=ee62d915">
+    <link rel="stylesheet" href="css/game.css?v=bce8eb6e">
 </head>
 <body>
     <a href="../#parlor" class="mc-back">parlor</a>
@@ -104,6 +104,9 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 <h2 class="title-subtitle">SLIDING BLOCK PUZZLE</h2>
             </div>
 
+            <button class="start-button continue-button" id="continueButton" hidden>
+                <span class="start-text">continue</span>
+            </button>
             <button class="start-button" id="startButton">
                 <span class="start-text">press [space] or click to start</span>
             </button>
@@ -172,8 +175,8 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 </script>
 <script src="../shared/adenosine-puzzle.js?v=013f204b"></script>
 
-    <script src="js/game.js?v=5710b3b9"></script>
-    <script src="js/main.js?v=8348c34e"></script>
+    <script src="js/game.js?v=b1e20449"></script>
+    <script src="js/main.js?v=2ea42a8e"></script>
 
 </body>
 </html>
