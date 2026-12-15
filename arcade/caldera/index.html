@@ -24,7 +24,7 @@ html{touch-action:manipulation}
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../shared/arcade-base.css?v=de5e0d7b">
-<link rel="stylesheet" href="css/game.css?v=463763ff">
+<link rel="stylesheet" href="css/game.css?v=cffdaca0">
 </head>
 <body>
 <a href="../action/" class="mc-back">action games</a>
@@ -75,7 +75,12 @@ html{touch-action:manipulation}
   <div id="charModal" class="char-modal" hidden>
     <div class="char-modal-content">
       <h2>select your climber</h2>
-      <div id="charGrid" class="char-grid" role="listbox" aria-label="Climbers"></div>
+      <div id="charTrack" class="char-track" role="listbox" aria-label="Climbers"></div>
+      <div class="char-nav">
+        <button id="charPrev" class="char-arrow" aria-label="previous climber">&lsaquo;</button>
+        <div id="charDots" class="char-dots" aria-hidden="true"></div>
+        <button id="charNext" class="char-arrow" aria-label="next climber">&rsaquo;</button>
+      </div>
       <p id="charBlurb" class="char-blurb"></p>
       <button id="charDone" class="btn">DONE</button>
       <p class="char-keys keys-only">ARROWS: CHOOSE &middot; ENTER: DONE</p>
@@ -146,6 +151,7 @@ html{touch-action:manipulation}
 <script src="js/sfx.js?v=93de93e9"></script>
 <script src="js/music.js?v=9e95d058"></script>
 <script src="js/scores.js?v=46e26590"></script>
-<script src="js/main.js?v=fad0c7c0"></script>
+<script src="js/picker.js?v=4d97cf5b"></script>
+<script src="js/main.js?v=b8a7b482"></script>
 </body>
 </html>
