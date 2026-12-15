@@ -35,7 +35,7 @@ html{touch-action:manipulation}
     <link rel="stylesheet" href="css/overlays.css?v=ab1c3569">
     <link rel="stylesheet" href="css/animations.css?v=16db2c0c">
     <link rel="stylesheet" href="css/scoreboard.css?v=05fec111">
-    <link rel="stylesheet" href="css/mobile.css?v=2dbbf391">
+    <link rel="stylesheet" href="css/mobile.css?v=7970f0f3">
     <link rel="stylesheet" href="css/character-selector.css?v=8b1c3509">
     <link rel="stylesheet" href="css/buttons-retro.css?v=fc536bef">
     <link rel="stylesheet" href="css/fonts-retro.css?v=7797eaf7">
@@ -115,6 +115,7 @@ html{touch-action:manipulation}
             <div id="gameOverAchievement"></div>
             <div id="unlockMessage"></div>
             <span style="display: block; font-size: 1.3em; margin: 10px 0; color: var(--moon-cream, #f1e6c6);"><span id="finalScoreLabel">drifted</span>: <span id="finalScore">0</span></span>
+            <span id="bestScore" style="display: block; font-size: 0.9em; margin: -4px 0 8px; color: var(--moon-lilac, #c9c1e6);"></span>
             <span style="display: block; font-style: italic; opacity: 0.8; margin-top: 10px;">too cheap for ya?!</span>
             <span class="on-touch">tap to drift again</span><span class="on-pointer">press [space] or click to drift again</span>
         </div>
@@ -220,7 +221,6 @@ html{touch-action:manipulation}
             <h2>choose your pilot</h2>
             <div id="characterGrid"></div>
             <div class="modal-buttons">
-                <button id="modalMuteBtn">SFX ON</button>
                 <button id="closeModal">done</button>
             </div>
         </div>
@@ -268,7 +268,7 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/player.js?v=c3be28d1"></script>
     <script src="js/obstacles.js?v=4cd5f432"></script>
     <script src="js/stars.js?v=1c116135"></script>
-    <script src="js/scoring.js?v=01ca7415"></script>
+    <script src="js/scoring.js?v=2a414e12"></script>
     <script src="js/renderer.js?v=eb09794e"></script>
     <script src="js/input.js?v=42b8f248"></script>
     <script src="js/unlocks.js?v=d92bfe7e"></script>
@@ -277,7 +277,7 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/moon.js?v=5f19ce7d"></script>
     <script src="js/beat.js?v=4653b6de"></script>
     <script src="js/touchdown.js?v=88ab1ce8"></script>
-    <script src="js/main.js?v=45913121"></script>
+    <script src="js/main.js?v=9a47b07b"></script>
     <script src="js/scoreboard-modal.js?v=07f0039a"></script>
 </body>
 </html>
