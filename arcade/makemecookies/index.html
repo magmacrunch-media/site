@@ -31,8 +31,8 @@
 @font-face{font-family:"Press Start 2P";src:url(../../fonts/PressStart2P-Regular.woff2) format("woff2"),url(../../fonts/PressStart2P-Regular.ttf) format("truetype");font-display:swap}@font-face{font-family:"Share Tech Mono";src:url(../../fonts/ShareTechMono-Regular.woff2) format("woff2");font-display:swap}
 </style>
 <link rel="stylesheet" href="css/base.css?v=3f829d3e">
-<link rel="stylesheet" href="css/layout.css?v=79064189">
-<link rel="stylesheet" href="css/modals.css?v=2dd110d3">
+<link rel="stylesheet" href="css/layout.css?v=83156013">
+<link rel="stylesheet" href="css/modals.css?v=b543d8b3">
 <link rel="stylesheet" href="css/title.css?v=7fd535da">
 <link rel="stylesheet" href="css/insert.css?v=0d500536">
 
@@ -83,6 +83,7 @@
     <button class="tp" data-bay="2"><b>3</b><span>BELT</span></button>
     <button class="tp" data-bay="3"><b>4</b><span>OVEN</span></button>
     <button class="tp" data-bay="4"><b>5</b><span>SHIP</span></button>
+    <button class="tp tp-mop" data-bay="5"><b>6</b><span>MOP</span></button>
   </div>
 
   <div class="legend">
@@ -91,6 +92,7 @@
     <span><b>3</b>unjam + boost belt</span>
     <span><b>4</b>pull tray · mash to douse</span>
     <span><b>5</b>box &amp; ship</span>
+    <span><b>6</b>mop up</span>
     <span><b>ESC</b>pause</span>
   </div>
 
@@ -199,7 +201,8 @@
         <p class="rules-note"><b>RUSH</b> Four times a shift, on the beat:
         a faster belt and double for every box.</p>
         <p class="rules-note"><b>MESS</b> Spills, burns and fires add up.
-        Fill it and the inspector stops the line for four seconds.</p>
+        Press 6 or MOP to clean up; the stations wait while you do. Fill it
+        and the inspector stops the line for four seconds.</p>
         <p class="rules-note"><b>CLEAN FLOOR</b> Finish tidy for a bonus at
         the whistle.</p>
         <p class="rules-note"><b>NO LOSING</b> The shift ends with the song.
@@ -228,6 +231,7 @@
     <input class="initials-input" id="initials-input" maxlength="3" placeholder="AAA" autocomplete="off">
     <div class="controls">
       <button class="btn" id="btn-submit">SUBMIT</button>
+      <button class="btn" id="btn-skip">SKIP</button>
       <button class="btn mint" id="btn-play-again">ANOTHER SHIFT</button>
       <button class="btn gold" id="btn-menu">MAIN MENU</button>
     </div>
@@ -240,6 +244,7 @@
     <div class="modal-sub">the line is stopped</div>
     <div class="controls">
       <button class="btn" id="btn-resume">RESUME</button>
+      <button class="btn mint" id="btn-pause-scores">HIGH SCORES</button>
       <button class="btn gold" id="btn-quit">CLOCK OUT</button>
     </div>
   </div>
@@ -269,13 +274,13 @@
 <script>
 const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 </script>
-<script src="js/config.js?v=0c86de57"></script>
-<script src="js/pixels.js?v=c8a1708d"></script>
-<script src="js/stations.js?v=80d23b28"></script>
-<script src="js/render.js?v=5b159ee2"></script>
+<script src="js/config.js?v=55568236"></script>
+<script src="js/pixels.js?v=6892ac23"></script>
+<script src="js/stations.js?v=4b136f10"></script>
+<script src="js/render.js?v=699ca2d2"></script>
 <script src="js/themes.js?v=69aaf70d"></script>
 <script src="js/moments.js?v=e78359c7"></script>
-<script src="js/main.js?v=fb900883"></script>
+<script src="js/main.js?v=dc2e0312"></script>
 <script>
 if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js")}
 </script>
