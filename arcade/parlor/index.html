@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="../../style.css?v=fe63f2cc">
     <link rel="stylesheet" href="../arcade.css?v=dd936bf8">
     <link rel="stylesheet" href="../catalogue.css?v=39bd4598">
-    <link rel="stylesheet" href="parlor.css?v=0c25d3ee">
+    <link rel="stylesheet" href="parlor.css?v=bd117311">
 </head>
 <body class="parlor-room">
 
@@ -30,6 +30,7 @@
 
 <main>
 
+  <div class="room-wall">
     <div class="breadcrumb">
         <a href="../../">home</a>
         <span class="sep">›</span>
@@ -39,7 +40,6 @@
     </div>
 
     <header class="cat-header">
-        <div class="room" role="img" aria-label="the parlor: a fire under a volcano painting, an armchair, a lamp and a game table"></div>
         <h1 class="mantel" style="border-image:url('art/mantel.png?v=8415825a') 6 fill / 18px repeat">parlor<small>the classics, by the fire</small></h1>
     </header>
 
@@ -47,6 +47,7 @@
 .game-card .card-inner{display:block}
 </style></noscript>
     <div class="parlor-wall">
+      <div class="piece piece-cupboard">
         <section class="cupboard" aria-label="the games cupboard" style="border-width:27px 12px 18px;border-image:url('art/cupboard-frame.png?v=c7a5fb0d') 9 4 6 / 27px 12px 18px repeat;--back:url('art/cupboard-back.png?v=2c6f8075');--shelf:url('art/cupboard-shelf.png?v=65bcfde4')">
             <div class="catalogue" id="catalogue">
         <article class="game-card group-card group-back" style="width:114px;height:33px;background-image:url('art/sign-arcade.png?v=3f9f7d20')">
@@ -175,15 +176,20 @@
             </div>
             </div>
         </section>
+      </div>
+      <div class="piece piece-hearth" role="img" aria-label="a fire under a volcano painting, candles on the mantel and a reading lamp beside it">
+        <div class="lamp" style="width:66px;height:204px">
+            <i class="glow" style="left:-147px;top:-66px;width:360px;height:300px;background-image:url('art/lamplight.png?v=e4fe5d5b')"></i>
+            <img src="art/lamp.png?v=f3ac6195" width="22" height="68" alt="">
+        </div>
+        <div class="hearth" style="width:216px;height:228px;background-image:url('art/hearth.png?v=78b099fa')">
+            <i class="glow" style="left:-522px;top:-294px;width:1260px;height:960px;background-image:url('art/firelight.png?v=aee250aa')"></i>
+            <i class="rug" style="width:288px;height:30px;background-image:url('art/rug.png?v=62e867b1')"></i>
+        </div>
+      </div>
+      <div class="piece piece-tv">
         <section class="tv-corner" aria-label="the newer classics, on the television">
-            <div class="tv" style="width:312px;height:243px">
-                <div class="tv-screen" style="left:36px;top:24px;width:162px;height:162px">
-                <img class="tv-pic" data-ch="1" src="../titles/2_n.webp" width="440" height="440" alt="">
-                <img class="tv-pic" data-ch="2" src="../titles/threes.webp" width="440" height="440" alt="">
-                <img class="tv-pic" data-ch="3" src="../titles/nelikko.webp" width="440" height="440" alt="">
-                </div>
-                <img class="tv-set" src="art/tv.png?v=1b47583c" width="104" height="81" alt="">
-            </div>
+            <p class="tv-note">the newer classics, on the television</p>
             <div class="channels">
         <article class="game-card channel" data-ch="1" style="width:96px;height:66px;background-image:url('art/channels/2_n.png?v=4a9ef7c4')" data-genre="PUZZLE" data-plat="web terminal">
             <a class="card-link" href="../2^N/" aria-label="play 2048 (actually, 2^N)"><span class="ch-num">CH 1</span><span class="ch-name">2^N</span></a>
@@ -213,10 +219,21 @@
             </div>
         </article>
             </div>
-            <p class="tv-note">the newer classics, on the television</p>
+            <div class="tv" style="width:312px;height:243px">
+                <div class="tv-screen" style="left:36px;top:24px;width:162px;height:162px">
+                <img class="tv-pic" data-ch="1" src="../titles/2_n.webp" width="440" height="440" alt="">
+                <img class="tv-pic" data-ch="2" src="../titles/threes.webp" width="440" height="440" alt="">
+                <img class="tv-pic" data-ch="3" src="../titles/nelikko.webp" width="440" height="440" alt="">
+                </div>
+                <img class="tv-set" src="art/tv.png?v=1b47583c" width="104" height="81" alt="">
+            </div>
         </section>
+      </div>
     </div>
+  </div>
+  <div class="room-floor">
     <section class="shelf-detail" id="shelfDetail" aria-label="selected game" style="--panel:url('art/panel.png?v=cf1fe79b') 6 fill / 18px repeat;--panel-w:18px;--lid-frame:url('art/lid-frame.png?v=dec61d15') 4 / 12px repeat;--lid-frame-w:12px;--plat:url('art/plat.png?v=06817f0a') 3 fill / 9px repeat;--plat-w:9px;--plat-hover:url('art/plat-hover.png?v=8822349b') 3 fill / 9px repeat;--plat-hover-w:9px;--tag:url('art/tag.png?v=94298154') 2 fill / 6px repeat;--tag-w:6px"></section>
+  </div>
 
 </main>
 
