@@ -25,7 +25,7 @@ html{touch-action:manipulation}
     <link rel="stylesheet" href="css/base.css?v=728c52fb">
     <link rel="stylesheet" href="css/start-screen.css?v=892299ce">
     <link rel="stylesheet" href="css/game.css?v=94f6eac9">
-    <link rel="stylesheet" href="css/modals.css?v=cd3dd873">
+    <link rel="stylesheet" href="css/modals.css?v=740cf3e8">
     <link rel="stylesheet" href="css/credits.css?v=5f4dfe17">
 </head>
 <body>
@@ -70,6 +70,7 @@ html{touch-action:manipulation}
 </div>
 <button id="btnPause" class="touch-pause" aria-label="pause"></button>
 
+
 <div id="pauseOverlay" class="overlay hidden">
     <div class="panel">
         <h2>PAUSED</h2>
@@ -92,11 +93,11 @@ html{touch-action:manipulation}
 <div id="surfaceOverlay" class="overlay hidden">
     <div class="panel">
         <h2 id="surfaceName">THE ENTRANCE</h2>
-        <p class="panel-note">you can breathe here. your tank cannot fill.</p>
+        <p class="panel-note" id="surfaceNote">you can breathe here. your tank cannot fill.</p>
         <div class="breakdown" id="surfaceHaul"></div>
         <button id="btnBank" class="btn">BANK 0</button>
         <button id="btnDiveOn" class="btn">DIVE ON</button>
-        <div class="controls-hint">ENTER: bank &middot; SPACE: dive on</div>
+        <div class="controls-hint" id="surfaceKeys">ENTER: bank &middot; SPACE: dive on</div>
     </div>
 </div>
 
@@ -111,6 +112,7 @@ html{touch-action:manipulation}
             <input id="initialsInput" autocomplete="off" autocorrect="off"
                    autocapitalize="characters" spellcheck="false" enterkeyhint="done" placeholder="AAA">
             <button id="initialsSubmit" class="btn">SAVE</button>
+            <button id="initialsSkip" class="btn btn-quiet">SKIP</button>
         </div>
 
         <table class="scores">
@@ -118,7 +120,7 @@ html{touch-action:manipulation}
             <tbody id="scoresBody"><tr><td colspan="3">loading</td></tr></tbody>
         </table>
 
-        <div class="btn-row">
+        <div id="overButtons" class="btn-row">
             <button id="btnRetry" class="btn">DIVE AGAIN</button>
             <button id="btnTitle" class="btn btn-quiet">TITLE</button>
         </div>
@@ -160,7 +162,7 @@ html{touch-action:manipulation}
 <script>
 const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 </script>
-<script src="js/config.js?v=8e217c0a"></script>
+<script src="js/config.js?v=07417f3d"></script>
 <script src="js/pixels.js?v=9af9a0fb"></script>
 <script src="js/sfx.js?v=f7b39bd4"></script>
 <script src="js/music.js?v=7f12b89e"></script>
@@ -174,6 +176,6 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 <script src="js/guideline.js?v=8a5f371d"></script>
 <script src="js/creatures.js?v=fa1c7eba"></script>
 <script src="js/sleeve.js?v=fa683fe1"></script>
-<script src="js/main.js?v=860a67fd"></script>
+<script src="js/main.js?v=d889821f"></script>
 </body>
 </html>
