@@ -8,10 +8,11 @@ const{ChipAnim}=AdCards;document.addEventListener("DOMContentLoaded",()=>{functi
                             font-size: 12px; padding: 6px; text-transform: uppercase;
                             background: #1a1a2e; color: #ffe03a; border: 2px solid #ffe03a;">
                         <button id="stud-save-btn" class="action-btn" style="margin-left: 8px;">SPARA / save</button>
+                        <button id="stud-skip-btn" class="action-btn" style="margin-left: 8px;">HOPPA ÖVER / skip</button>
                     </div>
-                    <button id="nextHandBtn" class="action-btn">${LABELS[lang].newGame} <span class="btn-sub">/ new game</span></button>
+                    <button id="nextHandBtn" class="action-btn" style="display: none;">${LABELS[lang].newGame} <span class="btn-sub">/ new game</span></button>
                 </div>
-            `;const initialsInput=document.getElementById("stud-initials");initialsInput.addEventListener("input",e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z]/g,"")});document.getElementById("stud-save-btn").addEventListener("click",()=>{const initials=initialsInput.value.trim()||"AAA";scoreClient.save("scandinavian-stud",initials,clearScore,{rounds:game.totalRounds,chips:playerChips}).then(loadHighScores,loadHighScores);document.getElementById("stud-save-btn").textContent="SAVED!";document.getElementById("stud-save-btn").disabled=true;initialsInput.disabled=true})}else if(isBust){messageArea.innerHTML=`
+            `;const initialsInput=document.getElementById("stud-initials");initialsInput.addEventListener("input",e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z]/g,"")});const offerNewGame=()=>{document.getElementById("stud-skip-btn").style.display="none";document.getElementById("nextHandBtn").style.display=""};document.getElementById("stud-skip-btn").addEventListener("click",()=>{initialsInput.disabled=true;document.getElementById("stud-save-btn").disabled=true;offerNewGame()});initialsInput.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("stud-skip-btn").click()});document.getElementById("stud-save-btn").addEventListener("click",()=>{const initials=initialsInput.value.trim()||"AAA";scoreClient.save("scandinavian-stud",initials,clearScore,{rounds:game.totalRounds,chips:playerChips}).then(loadHighScores,loadHighScores);document.getElementById("stud-save-btn").textContent="SAVED!";document.getElementById("stud-save-btn").disabled=true;initialsInput.disabled=true;offerNewGame()})}else if(isBust){messageArea.innerHTML=`
                 <div class="game-over-message lose">
                     <h2>SPELET ÄR SLUT</h2>
                     <p>Slut på marker / out of chips after ${game.totalRounds} hands</p>
