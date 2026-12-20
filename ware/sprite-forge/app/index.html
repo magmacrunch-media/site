@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="../../shell/toast.css?v=2c51118f">
     <link rel="stylesheet" href="kit/magma-themes.css?v=a6542bb9">
     <link rel="stylesheet" href="kit/themes.css?v=38d89cb1">
-    <link rel="stylesheet" href="style.css?v=a5a7793a">
+    <link rel="stylesheet" href="style.css?v=1d8c1a92">
     <script src="kit/boot.js?v=3867389f"></script>
     <script src="kit/bridge-core.js?v=1a0ffb5c"></script>
     <script src="kit/keys.js?v=a0ef34b7"></script>
@@ -50,6 +50,7 @@
                         <button data-action="project:save-as" title="Save the project under a new name">Save As&hellip;<i>Ctrl+Shift+S</i></button>
                         <hr>
                         <button data-action="file:templates">Templates&hellip;<i>T</i></button>
+                        <button data-action="file:game-art" title="Open a game's own art: makemecookies, cave diving, chess, or one of Caldera's climbers">Game Art&hellip;</button>
                         <button data-action="file:import">Import PNG Sheet&hellip;</button>
                         <button data-action="file:export">Export PNG Sheet&hellip;</button>
                         <hr>
@@ -224,12 +225,15 @@
                 </div>
                 <div class="action-row">
                     <button id="target-add">ADD FOLDER&hellip;</button>
+                    <button id="game-art-btn" title="Open any game's own art from one list">GAME ART&hellip;</button>
                 </div>
                 <div class="hint">the sheet lands in the engine's own directory
                     under the folder you pick, and godot takes C# source
                     instead of a PNG, so nothing needs importing before the game
-                    will run. makemecookies and cave diving edit their web/js/pixels.js
-                    in place, and IMPORT opens that file as a project. the list of folders is yours, not the project's,
+                    will run. makemecookies, cave diving and chess edit their web/js/pixels.js
+                    in place, and IMPORT opens that file as a project. caldera
+                    opens one climber at a time from web/js/cast/. GAME ART lists
+                    every one of these games, to jump between them. the list of folders is yours, not the project's,
                     and it never leaves this machine.</div>
             </details>
 
@@ -493,6 +497,21 @@
         </div>
     </dialog>
 
+    <dialog id="art-modal">
+        <div class="modal-header">
+            <h2 id="art-title">GAME ART</h2>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <p id="art-text"></p>
+            <div class="gm-list" id="art-list"></div>
+            <div class="modal-actions">
+                <button id="art-back" hidden>&lsaquo; GAMES</button>
+                <button id="art-cancel">CANCEL</button>
+            </div>
+        </div>
+    </dialog>
+
     <dialog id="gm-modal">
         <div class="modal-header">
             <h2>GAMEMAKER SPRITE</h2>
@@ -665,8 +684,9 @@
     <script src="core/targets/gamemaker.js?v=6f0a6c02"></script>
     <script src="core/targets/engines.js?v=a85a70ec"></script>
     <script src="core/targets/godot.js?v=253e1ad6"></script>
-    <script src="core/targets/string-rows.js?v=ab77997d"></script>
-    <script src="core/targets/store.js?v=c29db2ea"></script>
+    <script src="core/targets/string-rows.js?v=1ed7fd4a"></script>
+    <script src="core/targets/caldera-cast.js?v=c107cf66"></script>
+    <script src="core/targets/store.js?v=80823ecd"></script>
     <script src="core/ops-themes.js?v=02273d65"></script>
     <script src="core/palettes.js?v=bf85f9ca"></script>
     <script src="core/keybindings.js?v=869fdada"></script>
@@ -683,8 +703,9 @@
     <script src="mesh-ui.js?v=15f34c7e"></script>
     <script src="reference-ui.js?v=0ed54a57"></script>
     <script src="project-ui.js?v=24ffa142"></script>
-    <script src="targets-ui.js?v=1078a647"></script>
+    <script src="targets-ui.js?v=204cc77f"></script>
+    <script src="game-art-ui.js?v=33daa418"></script>
     <script src="help-ui.js?v=5dbd9486"></script>
-    <script src="menu.js?v=e52a355a"></script>
+    <script src="menu.js?v=e03b625f"></script>
 </body>
 </html>
