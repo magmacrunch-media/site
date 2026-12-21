@@ -166,11 +166,13 @@
 
   <div class="about">
     <h2>keeping the copies in step</h2>
-    <p>Every game gets an exact copy of the app code kept here. A check compares the copies, so if one is edited by mistake the build fails, instead of the games quietly drifting apart.</p>
+    <p>A few pieces of code have to live inside each game&rsquo;s own app to work: the part that talks to Game Center, the iPhone screen setup, and Android&rsquo;s back button and share sheet. So the original is kept here and every game carries a copy of it. A check compares each copy with the original and stops the build if they differ, whether a game&rsquo;s copy was edited by mistake or a fix here hasn&rsquo;t been copied out yet. That way a fix made once reaches every game, and no game is left on an old version.</p>
 
     <details class="tech">
     <summary>the technical version</summary>
-    <p>The Swift in <code>native/</code> is <strong>byte-identical in every game</strong>, so a hash
+    <p>The Swift in <code>native/</code>, and for a game with an Android build the Java in
+      <code>native/android/</code> and two Android scripts from <code>tools/</code>, is
+      <strong>byte-identical in every game</strong>, so a hash
       comparison is a complete drift check. It runs from both ends: each game&rsquo;s CI checks its
       own copy, and this repo&rsquo;s CI checks every game listed in <code>consumers.json</code>.
       Edit it here, never in a game, then copy it out. Node 22 or newer, and nothing else:</p>
