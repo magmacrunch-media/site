@@ -1,427 +1,255 @@
 {
-  "fetchedAt": "2026-11-21T07:53:47.456Z",
+  "fetchedAt": "2026-12-21T14:15:55.367Z",
   "entityType": "work",
   "uuid": "b5d8ec34-e488-4e94-8aa7-af05136e9322",
   "name": "pay2play",
   "data": {
+    "title": "pay2play",
+    "disambiguation": "",
     "languages": [
       "eng"
     ],
-    "type": "Song",
-    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+    "attributes": [],
+    "id": "b5d8ec34-e488-4e94-8aa7-af05136e9322",
+    "tags": [
+      {
+        "count": 1,
+        "name": "riot grrrl"
+      }
+    ],
     "relations": [
       {
-        "ended": true,
-        "source-credit": "",
-        "artist": {
-          "sort-name": "Grey, Ellis",
-          "id": "aa5ccc77-a82e-465e-a9d5-79cf4098a926",
-          "disambiguation": "",
-          "country": "US",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "name": "Ellis Grey",
-          "type": "Person"
-        },
-        "end": "2024-12",
+        "target-credit": "",
         "target-type": "artist",
-        "begin": "2024-11",
-        "direction": "backward",
         "type": "composer",
-        "attribute-values": {},
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "attribute-ids": {},
-        "target-credit": "",
-        "attributes": []
-      },
-      {
-        "attribute-values": {},
-        "type": "lyricist",
-        "begin": "2024-11",
-        "direction": "backward",
-        "target-type": "artist",
-        "attributes": [],
-        "target-credit": "",
-        "attribute-ids": {},
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "end": "2024-12",
         "artist": {
-          "country": "US",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "type": "Person",
           "name": "Ellis Grey",
+          "type": "Person",
           "sort-name": "Grey, Ellis",
+          "country": "US",
+          "disambiguation": "",
           "id": "aa5ccc77-a82e-465e-a9d5-79cf4098a926",
-          "disambiguation": ""
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
         },
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+        "direction": "backward",
+        "attribute-ids": {},
         "source-credit": "",
+        "end": "2024-12",
+        "attribute-values": {},
+        "begin": "2024-11",
+        "attributes": [],
         "ended": true
       },
       {
-        "end": null,
-        "artist": {
-          "id": "260e4953-a937-4355-8389-d1baaf24eca5",
-          "sort-name": "Sex Van Floor Plan",
-          "disambiguation": "",
-          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-          "country": "US",
-          "name": "Sex Van Floor Plan",
-          "type": "Group"
-        },
-        "source-credit": "",
-        "ended": false,
-        "attribute-values": {},
-        "type": "publishing",
-        "begin": null,
-        "direction": "backward",
-        "target-type": "artist",
+        "ended": true,
         "attributes": [],
-        "target-credit": "",
+        "begin": "2024-11",
+        "attribute-values": {},
+        "end": "2024-12",
+        "source-credit": "",
         "attribute-ids": {},
-        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa"
+        "direction": "backward",
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+        "artist": {
+          "name": "Ellis Grey",
+          "type": "Person",
+          "sort-name": "Grey, Ellis",
+          "disambiguation": "",
+          "country": "US",
+          "id": "aa5ccc77-a82e-465e-a9d5-79cf4098a926",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+        },
+        "type": "lyricist",
+        "target-type": "artist",
+        "target-credit": ""
       },
       {
+        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+        "artist": {
+          "type": "Group",
+          "name": "Sex Van Floor Plan",
+          "disambiguation": "",
+          "country": "US",
+          "sort-name": "Sex Van Floor Plan",
+          "id": "260e4953-a937-4355-8389-d1baaf24eca5",
+          "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+        },
         "source-credit": "",
-        "ended": true,
         "direction": "backward",
-        "begin": "2025-07",
+        "attribute-ids": {},
+        "target-credit": "",
+        "type": "publishing",
+        "target-type": "artist",
+        "begin": null,
+        "ended": false,
+        "attributes": [],
         "attribute-values": {},
+        "end": null
+      },
+      {
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "direction": "backward",
+        "attribute-ids": {
+          "demo": "47bfd345-2acc-444b-ae3b-82781c7c40ca"
+        },
+        "source-credit": "",
+        "target-credit": "",
+        "type": "performance",
+        "target-type": "recording",
         "recording": {
           "video": false,
           "disambiguation": "",
+          "length": 92000,
           "title": "pay2play",
-          "id": "7f496b0d-d52e-441d-afea-af07d8a90ff1",
-          "length": 92000
+          "id": "7f496b0d-d52e-441d-afea-af07d8a90ff1"
         },
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "begin": "2025-07",
         "attributes": [
           "demo"
         ],
+        "ended": true,
         "end": "2025-07",
-        "target-type": "recording",
-        "type": "performance",
-        "target-credit": "",
-        "attribute-ids": {
-          "demo": "47bfd345-2acc-444b-ae3b-82781c7c40ca"
-        }
+        "attribute-values": {}
       },
       {
+        "target-credit": "",
         "target-type": "recording",
         "type": "performance",
-        "target-credit": "",
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
         "attribute-ids": {},
-        "end": "2026",
         "direction": "backward",
-        "begin": "2026",
+        "source-credit": "",
+        "end": "2026",
         "attribute-values": {},
         "recording": {
           "id": "f681bd3a-f123-4d19-a99c-02d4527af56e",
-          "length": 88000,
-          "video": false,
           "disambiguation": "",
-          "title": "pay2play"
+          "video": false,
+          "title": "pay2play",
+          "length": 88000
         },
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "begin": "2026",
         "attributes": [],
-        "source-credit": "",
         "ended": true
       }
     ],
-    "attributes": [],
-    "title": "pay2play",
     "language": "eng",
-    "disambiguation": "",
+    "type": "Song",
     "aliases": [],
-    "tags": [
-      {
-        "name": "riot grrrl",
-        "count": 1
-      }
-    ],
-    "id": "b5d8ec34-e488-4e94-8aa7-af05136e9322",
-    "iswcs": []
+    "iswcs": [],
+    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
   },
   "recordings": {
     "7f496b0d-d52e-441d-afea-af07d8a90ff1": {
+      "title": "pay2play",
+      "disambiguation": "",
+      "id": "7f496b0d-d52e-441d-afea-af07d8a90ff1",
+      "length": 92000,
+      "relations": [
+        {
+          "begin": "2025-07-16",
+          "attributes": [],
+          "ended": true,
+          "end": "2025-07-16",
+          "attribute-values": {},
+          "place": {
+            "address": "",
+            "id": "26cbb244-48c7-49e5-863c-5dde5388dde1",
+            "disambiguation": "",
+            "coordinates": null,
+            "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
+            "area": {
+              "disambiguation": "",
+              "sort-name": "State College",
+              "type": "City",
+              "name": "State College",
+              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+              "id": "b1ea26d4-2993-4edb-8a66-a0f58fe39496"
+            },
+            "type": "Studio",
+            "name": "Irvin House"
+          },
+          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
+          "direction": "backward",
+          "attribute-ids": {},
+          "source-credit": "",
+          "target-credit": "",
+          "type": "recorded at",
+          "target-type": "place"
+        }
+      ],
+      "video": false,
       "releases": [
         {
-          "packaging-id": null,
+          "country": "XW",
           "date": "2025-07-18",
-          "title": "pay2play",
+          "quality": "normal",
+          "barcode": "057829025783",
           "packaging": null,
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "status": "Official",
           "id": "b2d580ea-a056-499a-ae5f-ae3d5e54fede",
           "release-events": [
             {
-              "date": "2025-07-18",
               "area": {
+                "type": null,
+                "name": "[Worldwide]",
                 "disambiguation": "",
                 "sort-name": "[Worldwide]",
-                "type-id": null,
-                "name": "[Worldwide]",
                 "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "type": null,
                 "iso-3166-1-codes": [
                   "XW"
+                ],
+                "type-id": null
+              },
+              "date": "2025-07-18"
+            }
+          ],
+          "text-representation": {
+            "script": null,
+            "language": "eng"
+          },
+          "disambiguation": "",
+          "title": "pay2play",
+          "packaging-id": null
+        },
+        {
+          "status": "Official",
+          "id": "c235b965-e1ff-448f-9487-2567e4eec9a9",
+          "barcode": "",
+          "packaging": null,
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "quality": "normal",
+          "country": "US",
+          "date": "2025-07-19",
+          "disambiguation": "",
+          "packaging-id": null,
+          "title": "pay2play",
+          "text-representation": {
+            "script": null,
+            "language": "eng"
+          },
+          "release-events": [
+            {
+              "date": "2025-07-19",
+              "area": {
+                "disambiguation": "",
+                "sort-name": "United States",
+                "type": null,
+                "name": "United States",
+                "type-id": null,
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "iso-3166-1-codes": [
+                  "US"
                 ]
               }
             }
-          ],
-          "quality": "normal",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "status": "Official",
-          "country": "XW",
-          "barcode": "057829025783",
-          "disambiguation": "",
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
-        },
-        {
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "disambiguation": "",
-          "barcode": "",
-          "country": "US",
-          "status": "Official",
-          "quality": "normal",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "title": "pay2play",
-          "id": "c235b965-e1ff-448f-9487-2567e4eec9a9",
-          "release-events": [
-            {
-              "area": {
-                "sort-name": "United States",
-                "type-id": null,
-                "id": "489ce91b-6658-3307-9877-795b68554c98",
-                "name": "United States",
-                "iso-3166-1-codes": [
-                  "US"
-                ],
-                "type": null,
-                "disambiguation": ""
-              },
-              "date": "2025-07-19"
-            }
-          ],
-          "packaging": null,
-          "packaging-id": null,
-          "date": "2025-07-19"
+          ]
         }
       ],
-      "disambiguation": "",
-      "video": false,
-      "title": "pay2play",
-      "length": 92000,
-      "id": "7f496b0d-d52e-441d-afea-af07d8a90ff1",
-      "first-release-date": "2025-07-18",
-      "relations": [
-        {
-          "place": {
-            "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
-            "name": "Irvin House",
-            "id": "26cbb244-48c7-49e5-863c-5dde5388dde1",
-            "coordinates": null,
-            "type": "Studio",
-            "address": "",
-            "area": {
-              "type": "City",
-              "name": "State College",
-              "id": "b1ea26d4-2993-4edb-8a66-a0f58fe39496",
-              "sort-name": "State College",
-              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
-              "disambiguation": ""
-            },
-            "disambiguation": ""
-          },
-          "attributes": [],
-          "begin": "2025-07-16",
-          "attribute-values": {},
-          "source-credit": "",
-          "target-credit": "",
-          "ended": true,
-          "type": "recorded at",
-          "target-type": "place",
-          "end": "2025-07-16",
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
-          "attribute-ids": {},
-          "direction": "backward"
-        }
-      ]
+      "first-release-date": "2025-07-18"
     },
-    "f681bd3a-f123-4d19-a99c-02d4527af56e": {
-      "length": 88000,
-      "video": false,
-      "disambiguation": "",
-      "id": "f681bd3a-f123-4d19-a99c-02d4527af56e",
-      "releases": [
-        {
-          "release-events": [
-            {
-              "area": {
-                "iso-3166-1-codes": [
-                  "US"
-                ],
-                "type": null,
-                "name": "United States",
-                "type-id": null,
-                "disambiguation": "",
-                "sort-name": "United States",
-                "id": "489ce91b-6658-3307-9877-795b68554c98"
-              },
-              "date": "2026-06-26"
-            }
-          ],
-          "date": "2026-06-26",
-          "id": "d5e8fd0c-34e3-44f1-8880-35e7c86dc2d4",
-          "packaging": null,
-          "packaging-id": null,
-          "barcode": "",
-          "status": "Official",
-          "title": "Sex Van Floor Plan",
-          "quality": "normal",
-          "disambiguation": "",
-          "country": "US",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
-        },
-        {
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "quality": "normal",
-          "disambiguation": "",
-          "country": "XW",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "packaging-id": null,
-          "barcode": "991048269965",
-          "status": "Official",
-          "title": "Sex Van Floor Plan",
-          "date": "2026-07-17",
-          "release-events": [
-            {
-              "area": {
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "type-id": null,
-                "name": "[Worldwide]",
-                "type": null,
-                "iso-3166-1-codes": [
-                  "XW"
-                ]
-              },
-              "date": "2026-07-17"
-            }
-          ],
-          "id": "f60bb928-58f0-4779-bd86-28d57484a6d6",
-          "packaging": null
-        },
-        {
-          "title": "Benefit Compilation for the LGBT Center of Great Reading",
-          "status": "Official",
-          "barcode": null,
-          "packaging-id": null,
-          "packaging": null,
-          "id": "9743d495-8aff-49b9-80b1-26c315ebd438",
-          "date": "2026-08-25",
-          "release-events": [
-            {
-              "area": {
-                "name": "[Worldwide]",
-                "type-id": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type": null
-              },
-              "date": "2026-08-25"
-            }
-          ],
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "country": "XW",
-          "quality": "normal",
-          "disambiguation": ""
-        }
-      ],
-      "first-release-date": "2026-06-26",
-      "relations": [
-        {
-          "end": "2026",
-          "attribute-values": {},
-          "type-id": "11d74801-1493-4a5d-bc0f-4ddc537acddb",
-          "attribute-ids": {},
-          "direction": "backward",
-          "attributes": [],
-          "place": {
-            "coordinates": null,
-            "type": null,
-            "area": {
-              "disambiguation": "",
-              "type": "City",
-              "id": "b1ea26d4-2993-4edb-8a66-a0f58fe39496",
-              "sort-name": "State College",
-              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
-              "name": "State College"
-            },
-            "name": "The Slop House",
-            "address": "",
-            "id": "bc25ba1c-77e3-4288-b33f-dbf821c4625a",
-            "disambiguation": "",
-            "type-id": null
-          },
-          "target-credit": "",
-          "ended": true,
-          "source-credit": "",
-          "begin": "2026",
-          "target-type": "place",
-          "type": "mixed at"
-        },
-        {
-          "place": {
-            "area": {
-              "name": "State College",
-              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
-              "type": "City",
-              "disambiguation": "",
-              "id": "b1ea26d4-2993-4edb-8a66-a0f58fe39496",
-              "sort-name": "State College"
-            },
-            "type": "Studio",
-            "coordinates": null,
-            "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
-            "disambiguation": "",
-            "id": "26cbb244-48c7-49e5-863c-5dde5388dde1",
-            "address": "",
-            "name": "Irvin House"
-          },
-          "target-credit": "",
-          "ended": true,
-          "source-credit": "",
-          "begin": "2026",
-          "target-type": "place",
-          "type": "recorded at",
-          "end": "2026",
-          "attribute-values": {},
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
-          "attribute-ids": {},
-          "direction": "backward",
-          "attributes": []
-        }
-      ],
-      "title": "pay2play"
-    }
+    "f681bd3a-f123-4d19-a99c-02d4527af56e": null
   }
 }

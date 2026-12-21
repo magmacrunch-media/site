@@ -1,102 +1,9 @@
 {
-  "fetchedAt": "2026-11-21T07:54:06.972Z",
+  "fetchedAt": "2026-12-21T14:17:05.647Z",
   "entityType": "work",
   "uuid": "b8717e83-8f30-4a37-b681-834a99f11110",
   "name": "gone by",
   "data": {
-    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
-    "relations": [
-      {
-        "ended": false,
-        "source-credit": "",
-        "artist": {
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "country": "US",
-          "type": "Person",
-          "name": "Jon McCoy",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "sort-name": "McCoy, Jon",
-          "disambiguation": ""
-        },
-        "end": null,
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "attribute-ids": {},
-        "target-credit": "JHM",
-        "attributes": [],
-        "target-type": "artist",
-        "direction": "backward",
-        "begin": null,
-        "type": "composer",
-        "attribute-values": {}
-      },
-      {
-        "target-credit": "JHM",
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "attribute-ids": {},
-        "attributes": [],
-        "direction": "backward",
-        "begin": null,
-        "target-type": "artist",
-        "attribute-values": {},
-        "type": "lyricist",
-        "source-credit": "",
-        "ended": false,
-        "end": null,
-        "artist": {
-          "country": "US",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "name": "Jon McCoy",
-          "type": "Person",
-          "sort-name": "McCoy, Jon",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "disambiguation": ""
-        }
-      },
-      {
-        "end": "2025-05-01",
-        "artist": {
-          "sort-name": "McCoy, Jon",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "disambiguation": "",
-          "country": "US",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "type": "Person",
-          "name": "Jon McCoy"
-        },
-        "source-credit": "",
-        "ended": true,
-        "attributes": [],
-        "target-credit": "",
-        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
-        "attribute-ids": {},
-        "attribute-values": {},
-        "type": "publishing",
-        "direction": "backward",
-        "begin": "2025-05-01",
-        "target-type": "artist"
-      },
-      {
-        "source-credit": "",
-        "ended": false,
-        "attributes": [],
-        "recording": {
-          "title": "Gone By",
-          "video": false,
-          "disambiguation": "",
-          "id": "3bba16ff-965d-4cbb-8529-69d0be48a65f",
-          "length": 271000
-        },
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "attribute-values": {},
-        "begin": null,
-        "direction": "backward",
-        "end": null,
-        "target-credit": "",
-        "attribute-ids": {},
-        "type": "performance",
-        "target-type": "recording"
-      }
-    ],
     "attributes": [
       {
         "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479",
@@ -104,101 +11,119 @@
         "value": "82514511"
       },
       {
-        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76",
+        "value": "939102591",
         "type": "ASCAP ID",
-        "value": "939102591"
+        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76"
       }
     ],
-    "languages": [
-      "eng"
-    ],
     "type": "Song",
-    "tags": [],
+    "aliases": [],
+    "disambiguation": "",
+    "id": "b8717e83-8f30-4a37-b681-834a99f11110",
+    "language": "eng",
+    "relations": [
+      {
+        "ended": false,
+        "direction": "backward",
+        "attribute-values": {},
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+        "target-credit": "JHM",
+        "type": "composer",
+        "source-credit": "",
+        "artist": {
+          "sort-name": "McCoy, Jon",
+          "disambiguation": "",
+          "type": "Person",
+          "name": "Jon McCoy",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "country": "US",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+        },
+        "begin": null,
+        "attribute-ids": {},
+        "target-type": "artist",
+        "end": null,
+        "attributes": []
+      },
+      {
+        "target-credit": "JHM",
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+        "attribute-values": {},
+        "direction": "backward",
+        "ended": false,
+        "attributes": [],
+        "target-type": "artist",
+        "end": null,
+        "attribute-ids": {},
+        "artist": {
+          "disambiguation": "",
+          "type": "Person",
+          "sort-name": "McCoy, Jon",
+          "country": "US",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "name": "Jon McCoy"
+        },
+        "begin": null,
+        "source-credit": "",
+        "type": "lyricist"
+      },
+      {
+        "ended": true,
+        "direction": "backward",
+        "attribute-values": {},
+        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+        "target-credit": "",
+        "type": "publishing",
+        "source-credit": "",
+        "artist": {
+          "disambiguation": "",
+          "type": "Person",
+          "sort-name": "McCoy, Jon",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "country": "US",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "name": "Jon McCoy"
+        },
+        "begin": "2025-05-01",
+        "attribute-ids": {},
+        "end": "2025-05-01",
+        "target-type": "artist",
+        "attributes": []
+      },
+      {
+        "type": "performance",
+        "source-credit": "",
+        "begin": null,
+        "attribute-ids": {},
+        "end": null,
+        "target-type": "recording",
+        "attributes": [],
+        "ended": false,
+        "direction": "backward",
+        "attribute-values": {},
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "recording": {
+          "disambiguation": "",
+          "length": 271000,
+          "video": false,
+          "title": "Gone By",
+          "id": "3bba16ff-965d-4cbb-8529-69d0be48a65f"
+        },
+        "target-credit": ""
+      }
+    ],
+    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
     "iswcs": [
       "T-343.354.689-1"
     ],
-    "id": "b8717e83-8f30-4a37-b681-834a99f11110",
+    "tags": [],
     "title": "Gone By",
-    "disambiguation": "",
-    "language": "eng",
-    "aliases": []
+    "languages": [
+      "eng"
+    ]
   },
   "recordings": {
-    "3bba16ff-965d-4cbb-8529-69d0be48a65f": {
-      "first-release-date": "2025-05-01",
-      "id": "3bba16ff-965d-4cbb-8529-69d0be48a65f",
-      "title": "Gone By",
-      "length": 271000,
-      "video": false,
-      "relations": [
-        {
-          "target-credit": "",
-          "source-credit": "",
-          "ended": false,
-          "end": null,
-          "type": "recorded at",
-          "target-type": "place",
-          "direction": "backward",
-          "attribute-ids": {},
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
-          "attributes": [],
-          "place": {
-            "type": "Studio",
-            "coordinates": null,
-            "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38",
-            "name": "The Toadstool",
-            "id": "b5f56999-d7e5-43e0-87a1-2df9a7abfd4f",
-            "address": "",
-            "disambiguation": "",
-            "area": {
-              "disambiguation": "",
-              "type": "City",
-              "name": "San Luis Obispo",
-              "id": "eeab8640-d52e-440a-af1a-425a1754975a",
-              "sort-name": "San Luis Obispo",
-              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78"
-            }
-          },
-          "begin": null,
-          "attribute-values": {}
-        }
-      ],
-      "releases": [
-        {
-          "quality": "normal",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "status": "Official",
-          "packaging-id": null,
-          "date": "2025-05-01",
-          "title": "Long Way Home",
-          "packaging": null,
-          "id": "f658a043-c8a1-4627-8eac-7970ae80c1d2",
-          "release-events": [
-            {
-              "date": "2025-05-01",
-              "area": {
-                "disambiguation": "",
-                "type": null,
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type-id": null,
-                "sort-name": "[Worldwide]",
-                "name": "[Worldwide]",
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
-              }
-            }
-          ],
-          "barcode": "056870688022",
-          "disambiguation": "",
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "country": "XW"
-        }
-      ],
-      "disambiguation": ""
-    }
+    "3bba16ff-965d-4cbb-8529-69d0be48a65f": null
   }
 }

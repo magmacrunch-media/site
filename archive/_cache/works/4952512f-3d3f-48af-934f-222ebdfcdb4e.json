@@ -1,294 +1,294 @@
 {
-  "fetchedAt": "2026-11-21T07:54:09.532Z",
+  "fetchedAt": "2026-12-21T14:17:27.423Z",
   "entityType": "work",
   "uuid": "4952512f-3d3f-48af-934f-222ebdfcdb4e",
   "name": "space",
   "data": {
-    "relations": [
-      {
-        "source-credit": "",
-        "target-type": "artist",
-        "artist": {
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "country": "US",
-          "type": "Person",
-          "name": "Jon McCoy",
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
-        },
-        "attribute-values": {},
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "attribute-ids": {},
-        "end": "2020",
-        "target-credit": "",
-        "ended": true,
-        "attributes": [],
-        "direction": "backward",
-        "begin": "2020",
-        "type": "composer"
-      },
-      {
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "end": "2020",
-        "attribute-ids": {},
-        "target-credit": "",
-        "ended": true,
-        "direction": "backward",
-        "attributes": [],
-        "begin": "2020",
-        "type": "lyricist",
-        "source-credit": "",
-        "target-type": "artist",
-        "artist": {
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "country": "US",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "type": "Person",
-          "name": "Jon McCoy"
-        },
-        "attribute-values": {}
-      },
-      {
-        "type": "publishing",
-        "begin": "2020-06-01",
-        "ended": true,
-        "target-credit": "",
-        "direction": "backward",
-        "attributes": [],
-        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
-        "end": "2020-06-01",
-        "attribute-ids": {},
-        "attribute-values": {},
-        "artist": {
-          "type": "Person",
-          "country": "US",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "name": "Jon McCoy",
-          "disambiguation": "",
-          "sort-name": "McCoy, Jon",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
-        },
-        "target-type": "artist",
-        "source-credit": ""
-      },
-      {
-        "place": {
-          "disambiguation": "",
-          "area": {
-            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-            "sort-name": "Rockingham County",
-            "disambiguation": "",
-            "type": "County",
-            "name": "Rockingham County",
-            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
-          },
-          "type-id": null,
-          "address": "",
-          "name": "Frogwood Manor",
-          "type": null,
-          "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
-          "coordinates": null
-        },
-        "source-credit": "",
-        "target-type": "place",
-        "attribute-values": {},
-        "type-id": "beaff7ea-771d-4f0d-aeb7-633bdddfa196",
-        "attribute-ids": {},
-        "end": "2020",
-        "target-credit": "",
-        "ended": true,
-        "attributes": [],
-        "direction": "backward",
-        "begin": "2020",
-        "type": "composed at"
-      },
-      {
-        "attribute-values": {},
-        "place": {
-          "disambiguation": "",
-          "address": "",
-          "type-id": null,
-          "area": {
-            "name": "Rockingham County",
-            "sort-name": "Rockingham County",
-            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-            "disambiguation": "",
-            "type": "County",
-            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
-          },
-          "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
-          "type": null,
-          "name": "Frogwood Manor",
-          "coordinates": null
-        },
-        "source-credit": "",
-        "target-type": "place",
-        "begin": "2020",
-        "type": "lyrics written at",
-        "attribute-ids": {},
-        "end": "2020",
-        "type-id": "dfd87666-da9b-43ac-b45e-7ad01b355746",
-        "attributes": [],
-        "direction": "backward",
-        "target-credit": "",
-        "ended": true
-      },
-      {
-        "type": "performance",
-        "recording": {
-          "length": 172000,
-          "disambiguation": "",
-          "id": "37d50ed9-0667-4f98-b0b0-d99949117879",
-          "video": false,
-          "title": "Space"
-        },
-        "begin": "2020",
-        "ended": true,
-        "target-credit": "",
-        "direction": "backward",
-        "attributes": [],
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "end": "2020",
-        "attribute-ids": {},
-        "attribute-values": {},
-        "target-type": "recording",
-        "source-credit": ""
-      }
-    ],
-    "id": "4952512f-3d3f-48af-934f-222ebdfcdb4e",
-    "type": "Song",
+    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+    "language": "eng",
+    "aliases": [],
     "languages": [
       "eng"
     ],
-    "title": "Space",
-    "tags": [],
-    "attributes": [
+    "type": "Song",
+    "relations": [
       {
-        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76",
-        "value": "939255103",
-        "type": "ASCAP ID"
+        "target-credit": "",
+        "artist": {
+          "type": "Person",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "country": "US",
+          "sort-name": "McCoy, Jon",
+          "name": "Jon McCoy",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "disambiguation": ""
+        },
+        "type": "composer",
+        "attributes": [],
+        "begin": "2020",
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+        "target-type": "artist",
+        "ended": true,
+        "attribute-ids": {},
+        "direction": "backward",
+        "end": "2020",
+        "source-credit": "",
+        "attribute-values": {}
+      },
+      {
+        "end": "2020",
+        "attribute-values": {},
+        "source-credit": "",
+        "attribute-ids": {},
+        "direction": "backward",
+        "ended": true,
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+        "target-type": "artist",
+        "attributes": [],
+        "begin": "2020",
+        "type": "lyricist",
+        "artist": {
+          "disambiguation": "",
+          "name": "Jon McCoy",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "country": "US",
+          "sort-name": "McCoy, Jon",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "type": "Person"
+        },
+        "target-credit": ""
+      },
+      {
+        "target-credit": "",
+        "artist": {
+          "sort-name": "McCoy, Jon",
+          "country": "US",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "name": "Jon McCoy",
+          "disambiguation": "",
+          "type": "Person",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+        },
+        "type": "publishing",
+        "attributes": [],
+        "begin": "2020-06-01",
+        "target-type": "artist",
+        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+        "ended": true,
+        "direction": "backward",
+        "attribute-ids": {},
+        "source-credit": "",
+        "attribute-values": {},
+        "end": "2020-06-01"
+      },
+      {
+        "attributes": [],
+        "begin": "2020",
+        "place": {
+          "name": "Frogwood Manor",
+          "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
+          "disambiguation": "",
+          "address": "",
+          "coordinates": null,
+          "type": null,
+          "area": {
+            "type": "County",
+            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+            "name": "Rockingham County",
+            "sort-name": "Rockingham County",
+            "disambiguation": "",
+            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
+          },
+          "type-id": null
+        },
+        "type": "composed at",
+        "target-credit": "",
+        "end": "2020",
+        "source-credit": "",
+        "attribute-values": {},
+        "attribute-ids": {},
+        "direction": "backward",
+        "ended": true,
+        "type-id": "beaff7ea-771d-4f0d-aeb7-633bdddfa196",
+        "target-type": "place"
+      },
+      {
+        "ended": true,
+        "type-id": "dfd87666-da9b-43ac-b45e-7ad01b355746",
+        "target-type": "place",
+        "end": "2020",
+        "attribute-values": {},
+        "source-credit": "",
+        "attribute-ids": {},
+        "direction": "backward",
+        "type": "lyrics written at",
+        "target-credit": "",
+        "attributes": [],
+        "place": {
+          "disambiguation": "",
+          "address": "",
+          "coordinates": null,
+          "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
+          "name": "Frogwood Manor",
+          "type-id": null,
+          "area": {
+            "sort-name": "Rockingham County",
+            "name": "Rockingham County",
+            "type": "County",
+            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+            "disambiguation": "",
+            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
+          },
+          "type": null
+        },
+        "begin": "2020"
+      },
+      {
+        "end": "2020",
+        "source-credit": "",
+        "attribute-values": {},
+        "begin": "2020",
+        "attribute-ids": {},
+        "attributes": [],
+        "direction": "backward",
+        "ended": true,
+        "type": "performance",
+        "recording": {
+          "disambiguation": "",
+          "id": "37d50ed9-0667-4f98-b0b0-d99949117879",
+          "length": 172000,
+          "video": false,
+          "title": "Space"
+        },
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "target-credit": "",
+        "target-type": "recording"
       }
     ],
-    "aliases": [],
-    "disambiguation": "",
-    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
     "iswcs": [
       "T-343.548.573-3"
     ],
-    "language": "eng"
+    "attributes": [
+      {
+        "value": "939255103",
+        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76",
+        "type": "ASCAP ID"
+      }
+    ],
+    "disambiguation": "",
+    "tags": [],
+    "id": "4952512f-3d3f-48af-934f-222ebdfcdb4e",
+    "title": "Space"
   },
   "recordings": {
     "37d50ed9-0667-4f98-b0b0-d99949117879": {
-      "first-release-date": "2020-06-01",
+      "id": "37d50ed9-0667-4f98-b0b0-d99949117879",
       "title": "Space",
+      "disambiguation": "",
       "relations": [
         {
-          "target-credit": "",
-          "place": {
-            "address": "",
-            "name": "Frogwood Manor",
-            "type-id": null,
-            "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
-            "disambiguation": "",
-            "coordinates": null,
-            "area": {
-              "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa",
-              "type": "County",
-              "sort-name": "Rockingham County",
-              "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-              "disambiguation": "",
-              "name": "Rockingham County"
-            },
-            "type": null
-          },
-          "source-credit": "",
-          "begin": "2020",
+          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
           "ended": true,
           "type": "recorded at",
-          "target-type": "place",
+          "attributes": [],
+          "source-credit": "",
+          "target-credit": "",
           "end": "2020",
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
+          "begin": "2020",
           "attribute-values": {},
           "attribute-ids": {},
           "direction": "backward",
-          "attributes": []
+          "place": {
+            "coordinates": null,
+            "id": "362e9df6-ce39-4805-841e-c113e4e2a7c9",
+            "address": "",
+            "type": null,
+            "type-id": null,
+            "name": "Frogwood Manor",
+            "area": {
+              "disambiguation": "",
+              "name": "Rockingham County",
+              "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+              "sort-name": "Rockingham County",
+              "type": "County",
+              "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
+            },
+            "disambiguation": ""
+          },
+          "target-type": "place"
         }
       ],
       "releases": [
         {
           "id": "9304af09-6383-4905-8241-93b85af3cf79",
-          "date": "2020-06-01",
+          "text-representation": {
+            "language": null,
+            "script": null
+          },
+          "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
+          "packaging": null,
           "release-events": [
             {
+              "date": "2020-06-01",
               "area": {
+                "id": "489ce91b-6658-3307-9877-795b68554c98",
+                "sort-name": "United States",
                 "iso-3166-1-codes": [
                   "US"
                 ],
                 "type": null,
-                "name": "United States",
                 "type-id": null,
                 "disambiguation": "",
-                "sort-name": "United States",
-                "id": "489ce91b-6658-3307-9877-795b68554c98"
-              },
-              "date": "2020-06-01"
+                "name": "United States"
+              }
             }
           ],
-          "packaging": null,
-          "barcode": "",
-          "packaging-id": null,
           "status": "Withdrawn",
-          "title": "Space",
-          "country": "US",
-          "quality": "normal",
+          "barcode": "",
           "disambiguation": "original release",
-          "text-representation": {
-            "script": null,
-            "language": null
-          },
-          "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b"
+          "date": "2020-06-01",
+          "packaging-id": null,
+          "title": "Space",
+          "quality": "normal",
+          "country": "US"
         },
         {
-          "quality": "normal",
-          "disambiguation": "2023 reissue",
-          "country": "XW",
           "text-representation": {
-            "script": null,
-            "language": "eng"
+            "language": "eng",
+            "script": null
           },
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "id": "7fc2bd4e-3b19-41bc-ac76-728d5c457b51",
           "release-events": [
             {
+              "date": "2023-07-05",
               "area": {
+                "sort-name": "[Worldwide]",
                 "type": null,
                 "iso-3166-1-codes": [
                   "XW"
                 ],
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
                 "type-id": null,
-                "name": "[Worldwide]"
-              },
-              "date": "2023-07-05"
+                "disambiguation": "",
+                "name": "[Worldwide]",
+                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+              }
             }
           ],
-          "date": "2023-07-05",
-          "id": "7fc2bd4e-3b19-41bc-ac76-728d5c457b51",
+          "status": "Official",
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
           "packaging": null,
-          "packaging-id": null,
           "barcode": "",
-          "title": "Space",
-          "status": "Official"
+          "country": "XW",
+          "quality": "normal",
+          "packaging-id": null,
+          "date": "2023-07-05",
+          "disambiguation": "2023 reissue",
+          "title": "Space"
         }
       ],
       "video": false,
-      "disambiguation": "",
-      "id": "37d50ed9-0667-4f98-b0b0-d99949117879",
-      "length": 172000
+      "length": 172000,
+      "first-release-date": "2020-06-01"
     }
   }
 }

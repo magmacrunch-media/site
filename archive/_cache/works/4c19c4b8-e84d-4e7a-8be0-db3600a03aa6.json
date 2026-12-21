@@ -1,237 +1,129 @@
 {
-  "fetchedAt": "2026-11-21T07:54:04.723Z",
+  "fetchedAt": "2026-12-21T14:16:43.909Z",
   "entityType": "work",
   "uuid": "4c19c4b8-e84d-4e7a-8be0-db3600a03aa6",
   "name": "starting again",
   "data": {
-    "languages": [
-      "eng"
-    ],
-    "tags": [],
-    "disambiguation": "",
-    "language": "eng",
     "type": "Song",
-    "relations": [
-      {
-        "target-credit": "JHM",
-        "begin": null,
-        "source-credit": "",
-        "ended": false,
-        "type": "composer",
-        "target-type": "artist",
-        "end": null,
-        "artist": {
-          "name": "Jon McCoy",
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
-          "country": "US",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "type": "Person"
-        },
-        "attribute-values": {},
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "direction": "backward",
-        "attribute-ids": {},
-        "attributes": []
-      },
-      {
-        "target-credit": "JHM",
-        "target-type": "artist",
-        "type": "lyricist",
-        "ended": false,
-        "source-credit": "",
-        "begin": null,
-        "attribute-values": {},
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "artist": {
-          "type": "Person",
-          "name": "Jon McCoy",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
-          "country": "US",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16"
-        },
-        "end": null,
-        "attributes": [],
-        "attribute-ids": {},
-        "direction": "backward"
-      },
-      {
-        "end": "2024-03-14",
-        "artist": {
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "country": "US",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "name": "Jon McCoy",
-          "type": "Person"
-        },
-        "attribute-values": {},
-        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
-        "attribute-ids": {},
-        "direction": "backward",
-        "attributes": [],
-        "target-credit": "",
-        "source-credit": "",
-        "begin": "2024-03-14",
-        "ended": true,
-        "type": "publishing",
-        "target-type": "artist"
-      },
-      {
-        "target-credit": "",
-        "source-credit": "",
-        "begin": "2024-03",
-        "ended": true,
-        "recording": {
-          "disambiguation": "",
-          "id": "54625954-31f1-47ae-b409-fe98a6d8ee9b",
-          "video": false,
-          "length": 169000,
-          "title": "Starting Again"
-        },
-        "type": "performance",
-        "target-type": "recording",
-        "end": "2024-03",
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "attribute-values": {},
-        "attribute-ids": {},
-        "direction": "backward",
-        "attributes": []
-      }
-    ],
     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
-    "aliases": [],
-    "id": "4c19c4b8-e84d-4e7a-8be0-db3600a03aa6",
+    "language": "eng",
     "attributes": [
       {
-        "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479",
         "value": "82514353",
+        "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479",
         "type": "BMI ID"
       },
       {
         "type": "ASCAP ID",
-        "value": "939102621",
-        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76"
+        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76",
+        "value": "939102621"
       }
     ],
+    "tags": [],
+    "title": "Starting Again",
+    "relations": [
+      {
+        "target-type": "artist",
+        "direction": "backward",
+        "artist": {
+          "type": "Person",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "sort-name": "McCoy, Jon",
+          "country": "US",
+          "name": "Jon McCoy",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "disambiguation": ""
+        },
+        "attribute-ids": {},
+        "attribute-values": {},
+        "begin": null,
+        "end": null,
+        "target-credit": "JHM",
+        "source-credit": "",
+        "attributes": [],
+        "type": "composer",
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
+        "ended": false
+      },
+      {
+        "begin": null,
+        "end": null,
+        "target-credit": "JHM",
+        "source-credit": "",
+        "type": "lyricist",
+        "ended": false,
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+        "attributes": [],
+        "target-type": "artist",
+        "direction": "backward",
+        "attribute-values": {},
+        "attribute-ids": {},
+        "artist": {
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "type": "Person",
+          "sort-name": "McCoy, Jon",
+          "country": "US",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "name": "Jon McCoy",
+          "disambiguation": ""
+        }
+      },
+      {
+        "artist": {
+          "disambiguation": "",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "name": "Jon McCoy",
+          "country": "US",
+          "sort-name": "McCoy, Jon",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "type": "Person"
+        },
+        "attribute-ids": {},
+        "attribute-values": {},
+        "target-type": "artist",
+        "direction": "backward",
+        "end": "2024-03-14",
+        "begin": "2024-03-14",
+        "attributes": [],
+        "type": "publishing",
+        "ended": true,
+        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+        "target-credit": "",
+        "source-credit": ""
+      },
+      {
+        "begin": "2024-03",
+        "end": "2024-03",
+        "target-credit": "",
+        "source-credit": "",
+        "attributes": [],
+        "type": "performance",
+        "ended": true,
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+        "target-type": "recording",
+        "direction": "backward",
+        "attribute-ids": {},
+        "recording": {
+          "disambiguation": "",
+          "id": "54625954-31f1-47ae-b409-fe98a6d8ee9b",
+          "title": "Starting Again",
+          "video": false,
+          "length": 169000
+        },
+        "attribute-values": {}
+      }
+    ],
+    "disambiguation": "",
+    "aliases": [],
+    "languages": [
+      "eng"
+    ],
+    "id": "4c19c4b8-e84d-4e7a-8be0-db3600a03aa6",
     "iswcs": [
       "T-343.354.621-1"
-    ],
-    "title": "Starting Again"
+    ]
   },
   "recordings": {
-    "54625954-31f1-47ae-b409-fe98a6d8ee9b": {
-      "relations": [
-        {
-          "target-type": "place",
-          "type": "recorded at",
-          "ended": true,
-          "begin": "2024-03",
-          "source-credit": "",
-          "place": {
-            "coordinates": null,
-            "type": "Studio",
-            "area": {
-              "type": "City",
-              "disambiguation": "",
-              "id": "eeab8640-d52e-440a-af1a-425a1754975a",
-              "sort-name": "San Luis Obispo",
-              "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
-              "name": "San Luis Obispo"
-            },
-            "name": "The Toadstool",
-            "address": "",
-            "id": "b5f56999-d7e5-43e0-87a1-2df9a7abfd4f",
-            "disambiguation": "",
-            "type-id": "05fa6a09-ff92-3d34-bdbb-5141d3c24f38"
-          },
-          "target-credit": "",
-          "attributes": [],
-          "direction": "backward",
-          "attribute-ids": {},
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
-          "attribute-values": {},
-          "end": "2024-03"
-        }
-      ],
-      "title": "Starting Again",
-      "first-release-date": "2024-03-14",
-      "releases": [
-        {
-          "quality": "normal",
-          "country": "XW",
-          "disambiguation": "",
-          "text-representation": {
-            "script": null,
-            "language": "eng"
-          },
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "id": "0a907b3c-4e86-4201-bd64-3fc05a00f379",
-          "release-events": [
-            {
-              "date": "2024-03-14",
-              "area": {
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type": null,
-                "name": "[Worldwide]",
-                "type-id": null,
-                "sort-name": "[Worldwide]",
-                "disambiguation": "",
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
-              }
-            }
-          ],
-          "date": "2024-03-14",
-          "packaging": null,
-          "barcode": "",
-          "packaging-id": null,
-          "title": "Starting Again",
-          "status": "Official"
-        },
-        {
-          "country": "XW",
-          "quality": "normal",
-          "disambiguation": "",
-          "text-representation": {
-            "script": null,
-            "language": "eng"
-          },
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "id": "f658a043-c8a1-4627-8eac-7970ae80c1d2",
-          "date": "2025-05-01",
-          "release-events": [
-            {
-              "date": "2025-05-01",
-              "area": {
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type": null,
-                "name": "[Worldwide]",
-                "type-id": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]"
-              }
-            }
-          ],
-          "packaging": null,
-          "barcode": "056870688022",
-          "packaging-id": null,
-          "status": "Official",
-          "title": "Long Way Home"
-        }
-      ],
-      "length": 169000,
-      "disambiguation": "",
-      "id": "54625954-31f1-47ae-b409-fe98a6d8ee9b",
-      "video": false
-    }
+    "54625954-31f1-47ae-b409-fe98a6d8ee9b": null
   }
 }

@@ -1,309 +1,309 @@
 {
-  "fetchedAt": "2026-11-21T07:54:16.931Z",
+  "fetchedAt": "2026-12-21T14:17:34.528Z",
   "entityType": "work",
   "uuid": "27b2fa99-1404-4f12-b9c8-5fe7e90a1769",
   "name": "somewhere",
   "data": {
-    "title": "Somewhere",
-    "id": "27b2fa99-1404-4f12-b9c8-5fe7e90a1769",
-    "tags": [],
-    "attributes": [],
     "relations": [
       {
-        "type": "composer",
-        "attribute-values": {},
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "direction": "backward",
         "target-credit": "",
         "source-credit": "",
-        "end": "2016",
-        "target-type": "artist",
-        "ended": true,
-        "attribute-ids": {},
-        "artist": {
-          "sort-name": "Rutledge, C.P.",
-          "disambiguation": "",
-          "country": "US",
-          "name": "C.P. Rutledge",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "id": "44c1e0bd-be4c-4a0b-8f06-864c8e2fedcc",
-          "type": "Person"
-        },
-        "begin": "2015",
-        "attributes": []
-      },
-      {
         "attributes": [],
-        "begin": "2015",
-        "attribute-ids": {},
-        "artist": {
-          "id": "44c1e0bd-be4c-4a0b-8f06-864c8e2fedcc",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "type": "Person",
-          "country": "US",
-          "disambiguation": "",
-          "name": "C.P. Rutledge",
-          "sort-name": "Rutledge, C.P."
-        },
-        "target-type": "artist",
+        "type": "composer",
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
         "ended": true,
+        "begin": "2015",
         "end": "2016",
-        "source-credit": "",
-        "target-credit": "",
+        "target-type": "artist",
         "direction": "backward",
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "type": "lyricist",
+        "artist": {
+          "type": "Person",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "sort-name": "Rutledge, C.P.",
+          "country": "US",
+          "name": "C.P. Rutledge",
+          "id": "44c1e0bd-be4c-4a0b-8f06-864c8e2fedcc",
+          "disambiguation": ""
+        },
+        "attribute-ids": {},
         "attribute-values": {}
       },
       {
+        "source-credit": "",
         "target-credit": "",
-        "direction": "backward",
-        "type": "publishing",
-        "attribute-values": {},
-        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
-        "begin": "2017-11-01",
-        "attributes": [],
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
         "ended": true,
+        "type": "lyricist",
+        "attributes": [],
+        "begin": "2015",
+        "end": "2016",
+        "direction": "backward",
         "target-type": "artist",
+        "attribute-values": {},
         "artist": {
+          "type": "Person",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "country": "US",
           "sort-name": "Rutledge, C.P.",
           "name": "C.P. Rutledge",
-          "disambiguation": "",
-          "country": "US",
-          "type": "Person",
           "id": "44c1e0bd-be4c-4a0b-8f06-864c8e2fedcc",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+          "disambiguation": ""
         },
-        "attribute-ids": {},
-        "end": "2017-11-01",
-        "source-credit": ""
+        "attribute-ids": {}
       },
       {
-        "end": null,
+        "begin": "2017-11-01",
+        "end": "2017-11-01",
+        "target-credit": "",
+        "source-credit": "",
+        "type": "publishing",
+        "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
+        "ended": true,
+        "attributes": [],
+        "target-type": "artist",
+        "direction": "backward",
+        "attribute-values": {},
+        "artist": {
+          "id": "44c1e0bd-be4c-4a0b-8f06-864c8e2fedcc",
+          "name": "C.P. Rutledge",
+          "disambiguation": "",
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "type": "Person",
+          "sort-name": "Rutledge, C.P.",
+          "country": "US"
+        },
+        "attribute-ids": {}
+      },
+      {
+        "target-type": "place",
         "place": {
-          "type-id": null,
-          "id": "7ffc6201-4209-4d98-bd1c-469661c97d7d",
           "type": null,
-          "coordinates": null,
+          "type-id": null,
           "area": {
-            "type": "County",
-            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa",
-            "name": "Rockingham County",
             "disambiguation": "",
-            "sort-name": "Rockingham County"
+            "name": "Rockingham County",
+            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+            "sort-name": "Rockingham County",
+            "type": "County",
+            "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa"
           },
           "disambiguation": "",
-          "address": "",
-          "name": "Spirit Castle"
+          "name": "Spirit Castle",
+          "coordinates": null,
+          "id": "7ffc6201-4209-4d98-bd1c-469661c97d7d",
+          "address": ""
         },
-        "source-credit": "",
-        "attributes": [],
-        "begin": null,
+        "direction": "backward",
+        "attribute-values": {},
         "attribute-ids": {},
+        "begin": null,
+        "end": null,
+        "target-credit": "",
+        "source-credit": "",
+        "type": "composed at",
         "ended": false,
+        "type-id": "beaff7ea-771d-4f0d-aeb7-633bdddfa196",
+        "attributes": []
+      },
+      {
         "target-type": "place",
         "direction": "backward",
-        "type-id": "beaff7ea-771d-4f0d-aeb7-633bdddfa196",
-        "type": "composed at",
-        "attribute-values": {},
-        "target-credit": ""
-      },
-      {
-        "attribute-ids": {},
-        "ended": false,
-        "target-type": "place",
-        "attributes": [],
-        "begin": null,
-        "source-credit": "",
-        "end": null,
         "place": {
-          "address": "",
           "name": "Spirit Castle",
-          "disambiguation": "",
           "area": {
-            "type": "County",
+            "sort-name": "Rockingham County",
             "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa",
-            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-            "name": "Rockingham County",
+            "type": "County",
             "disambiguation": "",
-            "sort-name": "Rockingham County"
+            "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+            "name": "Rockingham County"
           },
-          "coordinates": null,
+          "disambiguation": "",
           "type": null,
+          "type-id": null,
+          "address": "",
           "id": "7ffc6201-4209-4d98-bd1c-469661c97d7d",
-          "type-id": null
+          "coordinates": null
         },
-        "target-credit": "",
-        "type-id": "dfd87666-da9b-43ac-b45e-7ad01b355746",
         "attribute-values": {},
+        "attribute-ids": {},
+        "begin": null,
+        "end": null,
+        "target-credit": "",
+        "source-credit": "",
         "type": "lyrics written at",
-        "direction": "backward"
+        "type-id": "dfd87666-da9b-43ac-b45e-7ad01b355746",
+        "ended": false,
+        "attributes": []
       },
       {
-        "source-credit": "",
-        "recording": {
-          "video": false,
-          "disambiguation": "",
-          "id": "a4034c80-d637-407d-b8b7-247666cad394",
-          "title": "Somewhere",
-          "length": 255000
-        },
         "end": "2017",
-        "target-type": "recording",
-        "ended": true,
-        "attribute-ids": {},
         "begin": "2017",
-        "attributes": [],
-        "attribute-values": {},
         "type": "performance",
         "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "direction": "backward",
-        "target-credit": ""
+        "ended": true,
+        "attributes": [],
+        "target-credit": "",
+        "source-credit": "",
+        "recording": {
+          "length": 255000,
+          "video": false,
+          "title": "Somewhere",
+          "id": "a4034c80-d637-407d-b8b7-247666cad394",
+          "disambiguation": ""
+        },
+        "attribute-values": {},
+        "attribute-ids": {},
+        "target-type": "recording",
+        "direction": "backward"
       }
     ],
+    "disambiguation": "",
+    "title": "Somewhere",
+    "language": "eng",
+    "tags": [],
+    "attributes": [],
+    "type": "Song",
+    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+    "aliases": [],
     "languages": [
       "eng"
     ],
     "iswcs": [],
-    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
-    "type": "Song",
-    "language": "eng",
-    "aliases": [],
-    "disambiguation": ""
+    "id": "27b2fa99-1404-4f12-b9c8-5fe7e90a1769"
   },
   "recordings": {
     "a4034c80-d637-407d-b8b7-247666cad394": {
-      "title": "Somewhere",
-      "relations": [
-        {
-          "begin": null,
-          "attributes": [],
-          "target-type": "place",
-          "ended": false,
-          "attribute-ids": {},
-          "place": {
-            "disambiguation": "",
-            "address": "",
-            "name": "Spirit Castle",
-            "coordinates": null,
-            "area": {
-              "type": "County",
-              "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa",
-              "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
-              "sort-name": "Rockingham County",
-              "name": "Rockingham County",
-              "disambiguation": ""
-            },
-            "type-id": null,
-            "id": "7ffc6201-4209-4d98-bd1c-469661c97d7d",
-            "type": null
-          },
-          "end": null,
-          "source-credit": "",
-          "target-credit": "",
-          "direction": "backward",
-          "type": "recorded at",
-          "attribute-values": {},
-          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51"
-        }
-      ],
       "releases": [
         {
-          "title": "Somewhere",
-          "quality": "normal",
-          "date": "2017-11-01",
           "id": "7769910e-f52c-4400-a2f0-4564d5a8568c",
-          "packaging": null,
+          "country": null,
           "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
-          "text-representation": {
-            "script": null,
-            "language": "eng"
-          },
           "release-events": [
             {
               "area": null,
               "date": "2017-11-01"
             }
           ],
+          "title": "Somewhere",
+          "status": "Withdrawn",
+          "text-representation": {
+            "language": "eng",
+            "script": null
+          },
+          "date": "2017-11-01",
+          "packaging": null,
+          "disambiguation": "original release",
           "packaging-id": null,
           "barcode": "",
-          "status": "Withdrawn",
-          "disambiguation": "original release",
-          "country": null
+          "quality": "normal"
         },
         {
-          "status": "Withdrawn",
-          "disambiguation": "2023 reissue",
-          "country": "XW",
-          "barcode": "",
-          "packaging": null,
-          "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
-          "text-representation": {
-            "script": null,
-            "language": "eng"
-          },
-          "packaging-id": null,
+          "title": "Somewhere",
           "release-events": [
             {
-              "date": "2023-05-21",
               "area": {
                 "name": "[Worldwide]",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "type": null,
+                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+                "type-id": null,
                 "iso-3166-1-codes": [
                   "XW"
                 ],
-                "type-id": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
-              }
+                "type": null,
+                "sort-name": "[Worldwide]",
+                "disambiguation": ""
+              },
+              "date": "2023-05-21"
             }
           ],
-          "title": "Somewhere",
-          "quality": "normal",
-          "date": "2023-05-21",
-          "id": "411eb089-8e7b-48c4-8df3-045c9ca0cfc3"
-        },
-        {
+          "id": "411eb089-8e7b-48c4-8df3-045c9ca0cfc3",
+          "country": "XW",
           "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
           "packaging": null,
+          "disambiguation": "2023 reissue",
           "packaging-id": null,
+          "quality": "normal",
+          "barcode": "",
+          "status": "Withdrawn",
+          "text-representation": {
+            "language": "eng",
+            "script": null
+          },
+          "date": "2023-05-21"
+        },
+        {
+          "title": "Rainbow Universe",
           "release-events": [
             {
               "area": {
-                "type": null,
+                "name": "[Worldwide]",
+                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+                "type-id": null,
                 "iso-3166-1-codes": [
                   "XW"
                 ],
-                "type-id": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
                 "sort-name": "[Worldwide]",
-                "name": "[Worldwide]",
-                "disambiguation": ""
+                "disambiguation": "",
+                "type": null
               },
               "date": "2023-07-01"
             }
           ],
-          "text-representation": {
-            "script": null,
-            "language": "eng"
-          },
-          "quality": "normal",
-          "title": "Rainbow Universe",
+          "status-id": "6a3772de-4605-4132-993d-aa315cd19b4b",
           "id": "89b26b02-3517-43ff-b5f3-819b0ad8551b",
-          "date": "2023-07-01",
-          "status": "Withdrawn",
-          "disambiguation": "",
           "country": "XW",
-          "barcode": ""
+          "disambiguation": "",
+          "packaging-id": null,
+          "packaging": null,
+          "barcode": "",
+          "quality": "normal",
+          "status": "Withdrawn",
+          "text-representation": {
+            "language": "eng",
+            "script": null
+          },
+          "date": "2023-07-01"
+        }
+      ],
+      "first-release-date": "2017-11-01",
+      "relations": [
+        {
+          "type": "recorded at",
+          "source-credit": "",
+          "begin": null,
+          "attribute-ids": {},
+          "end": null,
+          "target-type": "place",
+          "attributes": [],
+          "place": {
+            "address": "",
+            "disambiguation": "",
+            "type": null,
+            "area": {
+              "type-id": "bcecec27-8bdb-3e00-8254-d948dda502fa",
+              "sort-name": "Rockingham County",
+              "type": "County",
+              "disambiguation": "",
+              "id": "99f0937c-69b7-455c-9b13-fe708da6943e",
+              "name": "Rockingham County"
+            },
+            "type-id": null,
+            "id": "7ffc6201-4209-4d98-bd1c-469661c97d7d",
+            "coordinates": null,
+            "name": "Spirit Castle"
+          },
+          "ended": false,
+          "direction": "backward",
+          "attribute-values": {},
+          "type-id": "ad462279-14b0-4180-9b58-571d0eef7c51",
+          "target-credit": ""
         }
       ],
       "length": 255000,
-      "disambiguation": "",
       "video": false,
       "id": "a4034c80-d637-407d-b8b7-247666cad394",
-      "first-release-date": "2017-11-01"
+      "disambiguation": "",
+      "title": "Somewhere"
     }
   }
 }

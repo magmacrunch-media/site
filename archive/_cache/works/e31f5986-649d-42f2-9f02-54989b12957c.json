@@ -1,270 +1,194 @@
 {
-  "fetchedAt": "2026-11-21T07:53:55.957Z",
+  "fetchedAt": "2026-12-21T14:16:19.603Z",
   "entityType": "work",
   "uuid": "e31f5986-649d-42f2-9f02-54989b12957c",
   "name": "try",
   "data": {
-    "attributes": [
-      {
-        "type": "BMI ID",
-        "value": "82506563",
-        "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479"
-      },
-      {
-        "value": "933927862",
-        "type": "ASCAP ID",
-        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76"
-      }
+    "tags": [],
+    "iswcs": [
+      "T-337.698.635-1"
     ],
+    "language": "eng",
+    "id": "e31f5986-649d-42f2-9f02-54989b12957c",
+    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
     "relations": [
       {
-        "direction": "backward",
-        "type": "composer",
         "attribute-values": {},
-        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
-        "target-credit": "JHM",
-        "end": "2023-01",
-        "source-credit": "",
-        "begin": "2022-12",
-        "attributes": [],
-        "target-type": "artist",
+        "direction": "backward",
         "ended": true,
+        "target-credit": "JHM",
+        "type-id": "d59d99ea-23d4-4a80-b066-edca32ee158f",
         "artist": {
-          "name": "Jon McCoy",
-          "disambiguation": "",
-          "country": "US",
           "sort-name": "McCoy, Jon",
+          "disambiguation": "",
           "type": "Person",
           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16"
+          "country": "US",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "name": "Jon McCoy"
         },
+        "begin": "2022-12",
+        "source-credit": "",
+        "type": "composer",
+        "attributes": [],
+        "target-type": "artist",
+        "end": "2023-01",
         "attribute-ids": {}
       },
       {
-        "target-credit": "JHM",
         "attribute-values": {},
-        "type": "lyricist",
-        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
-        "direction": "backward",
         "ended": true,
-        "target-type": "artist",
+        "direction": "backward",
+        "target-credit": "JHM",
+        "type-id": "3e48faba-ec01-47fd-8e89-30e81161661c",
+        "begin": "2022-12",
         "artist": {
+          "name": "Jon McCoy",
           "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
           "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
-          "type": "Person",
-          "sort-name": "McCoy, Jon",
-          "disambiguation": "",
           "country": "US",
-          "name": "Jon McCoy"
+          "disambiguation": "",
+          "type": "Person",
+          "sort-name": "McCoy, Jon"
         },
-        "attribute-ids": {},
-        "begin": "2022-12",
-        "attributes": [],
+        "type": "lyricist",
         "source-credit": "",
-        "end": "2023-01"
+        "attributes": [],
+        "attribute-ids": {},
+        "end": "2023-01",
+        "target-type": "artist"
       },
       {
-        "end": "2023-06-28",
         "source-credit": "",
-        "begin": "2023-06-28",
-        "attributes": [],
-        "target-type": "artist",
-        "ended": true,
-        "artist": {
-          "sort-name": "McCoy, Jon",
-          "name": "Jon McCoy",
-          "country": "US",
-          "disambiguation": "",
-          "type": "Person",
-          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
-          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16"
-        },
-        "attribute-ids": {},
-        "direction": "backward",
         "type": "publishing",
+        "begin": "2023-06-28",
+        "artist": {
+          "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+          "country": "US",
+          "id": "33c830f0-d5be-4baf-b8db-3dc754e74c16",
+          "name": "Jon McCoy",
+          "disambiguation": "",
+          "sort-name": "McCoy, Jon",
+          "type": "Person"
+        },
+        "target-type": "artist",
+        "end": "2023-06-28",
+        "attribute-ids": {},
+        "attributes": [],
+        "direction": "backward",
+        "ended": true,
         "attribute-values": {},
         "type-id": "a442b140-830b-30b0-a4aa-2e36f098b6aa",
         "target-credit": ""
       },
       {
-        "target-credit": "",
-        "attribute-values": {},
-        "type": "performance",
-        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "direction": "backward",
-        "ended": true,
-        "target-type": "recording",
-        "attribute-ids": {},
         "begin": "2023-06-28",
+        "type": "performance",
+        "source-credit": "",
         "attributes": [],
+        "attribute-ids": {},
+        "target-type": "recording",
+        "end": "2023-06-28",
+        "attribute-values": {},
+        "ended": true,
+        "direction": "backward",
+        "target-credit": "",
+        "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
         "recording": {
           "id": "e42bd508-3802-40d2-adcb-4878605239e2",
-          "disambiguation": "",
+          "title": "Try",
           "video": false,
-          "length": 155000,
-          "title": "Try"
-        },
-        "source-credit": "",
-        "end": "2023-06-28"
+          "disambiguation": "",
+          "length": 155000
+        }
       },
       {
-        "attribute-ids": {},
-        "target-type": "recording",
-        "ended": true,
-        "attributes": [],
-        "begin": "2023-06-28",
         "recording": {
-          "title": "Try",
-          "length": 161000,
           "disambiguation": "",
+          "length": 161000,
           "video": true,
+          "title": "Try",
           "id": "9c8c4211-8c81-4c54-9147-a3763dbde4f5"
         },
-        "source-credit": "",
-        "end": "2023-06-28",
-        "target-credit": "",
         "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-        "type": "performance",
+        "target-credit": "",
+        "direction": "backward",
+        "ended": true,
         "attribute-values": {},
-        "direction": "backward"
+        "target-type": "recording",
+        "end": "2023-06-28",
+        "attribute-ids": {},
+        "attributes": [],
+        "source-credit": "",
+        "type": "performance",
+        "begin": "2023-06-28"
       }
     ],
-    "title": "Try",
-    "id": "e31f5986-649d-42f2-9f02-54989b12957c",
-    "tags": [],
-    "aliases": [],
-    "disambiguation": "",
     "languages": [
       "eng"
     ],
-    "type": "Song",
-    "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
-    "iswcs": [
-      "T-337.698.635-1"
+    "title": "Try",
+    "attributes": [
+      {
+        "type-id": "c8ac7e55-fd45-3002-9f89-e8b43911a479",
+        "type": "BMI ID",
+        "value": "82506563"
+      },
+      {
+        "type": "ASCAP ID",
+        "value": "933927862",
+        "type-id": "d833318c-6c6a-370e-8b16-9cb15873ba76"
+      }
     ],
-    "language": "eng"
+    "disambiguation": "",
+    "type": "Song",
+    "aliases": []
   },
   "recordings": {
-    "e42bd508-3802-40d2-adcb-4878605239e2": {
-      "first-release-date": "2023-07-08",
-      "id": "e42bd508-3802-40d2-adcb-4878605239e2",
-      "video": false,
-      "disambiguation": "",
-      "length": 155000,
-      "releases": [
-        {
-          "release-events": [
-            {
-              "date": "2023-07-08",
-              "area": {
-                "name": "[Worldwide]",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "type-id": null
-              }
-            }
-          ],
-          "packaging-id": null,
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "packaging": null,
-          "id": "2f00c6a6-71de-46f6-a9d4-479ee375bd20",
-          "date": "2023-07-08",
-          "quality": "normal",
-          "title": "Try",
-          "country": "XW",
-          "disambiguation": "",
-          "status": "Official",
-          "barcode": ""
-        },
-        {
-          "packaging": null,
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "text-representation": {
-            "language": "eng",
-            "script": null
-          },
-          "release-events": [
-            {
-              "date": "2025-05-01",
-              "area": {
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type": null,
-                "type-id": null,
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
-                "name": "[Worldwide]",
-                "disambiguation": "",
-                "sort-name": "[Worldwide]"
-              }
-            }
-          ],
-          "packaging-id": null,
-          "title": "Long Way Home",
-          "quality": "normal",
-          "date": "2025-05-01",
-          "id": "f658a043-c8a1-4627-8eac-7970ae80c1d2",
-          "status": "Official",
-          "disambiguation": "",
-          "country": "XW",
-          "barcode": "056870688022"
-        }
-      ],
-      "relations": [],
-      "title": "Try"
-    },
+    "e42bd508-3802-40d2-adcb-4878605239e2": null,
     "9c8c4211-8c81-4c54-9147-a3763dbde4f5": {
-      "id": "9c8c4211-8c81-4c54-9147-a3763dbde4f5",
+      "video": true,
+      "length": 161000,
+      "relations": [],
       "releases": [
         {
-          "quality": "normal",
-          "id": "b0009f24-b204-4bbb-ad50-fef168b16f0c",
-          "status": "Official",
-          "title": "Try",
-          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
-          "country": "XW",
           "packaging": null,
+          "status": "Official",
+          "date": "2024-05-02",
+          "barcode": "",
+          "quality": "normal",
           "packaging-id": null,
+          "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+          "disambiguation": "music video",
+          "release-events": [
+            {
+              "area": {
+                "type-id": null,
+                "type": null,
+                "iso-3166-1-codes": [
+                  "XW"
+                ],
+                "disambiguation": "",
+                "name": "[Worldwide]",
+                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+                "sort-name": "[Worldwide]"
+              },
+              "date": "2024-05-02"
+            }
+          ],
+          "title": "Try",
+          "country": "XW",
+          "id": "b0009f24-b204-4bbb-ad50-fef168b16f0c",
           "text-representation": {
             "script": null,
             "language": "eng"
-          },
-          "barcode": "",
-          "release-events": [
-            {
-              "date": "2024-05-02",
-              "area": {
-                "type": null,
-                "name": "[Worldwide]",
-                "iso-3166-1-codes": [
-                  "XW"
-                ],
-                "type-id": null,
-                "disambiguation": "",
-                "sort-name": "[Worldwide]",
-                "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
-              }
-            }
-          ],
-          "disambiguation": "music video",
-          "date": "2024-05-02"
+          }
         }
       ],
-      "length": 161000,
-      "title": "Try",
-      "video": true,
       "disambiguation": "",
-      "relations": [],
-      "first-release-date": "2024-05-02"
+      "title": "Try",
+      "first-release-date": "2024-05-02",
+      "id": "9c8c4211-8c81-4c54-9147-a3763dbde4f5"
     }
   }
 }
