@@ -39,7 +39,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <link rel="stylesheet" href="css/container.css?v=7f2d75b1">
     <link rel="stylesheet" href="css/game.css?v=7cd69286">
     <link rel="stylesheet" href="css/modal-title.css?v=f57077c3">
-    <link rel="stylesheet" href="css/modal-lore.css?v=267a6eb4">
+    <link rel="stylesheet" href="css/modal-lore.css?v=fc90e896">
     <link rel="stylesheet" href="css/modal-difficulty.css?v=3d2a750d">
     <link rel="stylesheet" href="css/modal-scoreboard.css?v=329aa32e">
     <link rel="stylesheet" href="css/modal-settings.css?v=d5f8b57f">
@@ -433,7 +433,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             <h4 data-chapter="basics" data-tone="xor">COUNTING IN BINARY</h4>
             <div class="rules-box">
                 <p>You count with ten digits, 0 through 9, whereas a computer counts with only two, <strong>0</strong> and <strong>1</strong>. That is all that binary means.</p>
-                <p>Each of those digits is a <strong>bit</strong>. A tile holds four bits in a row, and each bit is worth twice the one to its right, so the columns are worth <strong>8, 4, 2 and 1</strong>. The number on a tile is the sum of the columns that hold a 1.</p>
+                <p>Each of those digits is a <strong>bit</strong>. In the 4-bit game a tile holds four bits in a row, and each bit is worth twice the one to its right, so the columns are worth <strong>8, 4, 2 and 1</strong>. The number on a tile is the sum of the columns that hold a 1.</p>
             </div>
             <div class="rules-box">
                 <div class="bits">
@@ -519,7 +519,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             <div class="section-divider"></div>
 
             <div class="rules-box" data-chapter="the game">
-                <p>As in <em>2048</em>, you <strong>swipe</strong>, or use the arrow keys, to slide every tile on a 4 by 4 grid in one direction.</p>
+                <p>As in <em>2048</em>, you <strong>swipe</strong><span class="only-pointer">, or use the arrow keys,</span> to slide every tile on a 4 by 4 grid in one direction.</p>
             </div>
 
             <h4 data-tone="xor">THE GOAL</h4>
@@ -756,7 +756,7 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/game.js?v=e61825da"></script>
     <script src="js/game-rules.js?v=1454fd82"></script>
     <script src="js/game-motion.js?v=4bc917b0"></script>
-    <script src="js/game-screens.js?v=44e4b2f7"></script>
+    <script src="js/game-screens.js?v=a2f5dcf6"></script>
     <script src="js/math-overlay.js?v=fef4ae45"></script>
     <script src="js/share-card.js?v=833e31eb"></script>
     <script src="js/gate-shapes.js?v=d63e0dfb"></script>
