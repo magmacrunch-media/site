@@ -34,13 +34,13 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../shared/arcade-base.css?v=de5e0d7b">
-    <link rel="stylesheet" href="css/base.css?v=7e6107cb">
+    <link rel="stylesheet" href="css/base.css?v=d015b375">
     <link rel="stylesheet" href="css/themes.css?v=88d9d914">
-    <link rel="stylesheet" href="css/container.css?v=120e98f3">
+    <link rel="stylesheet" href="css/container.css?v=7f2d75b1">
     <link rel="stylesheet" href="css/game.css?v=52dae1db">
-    <link rel="stylesheet" href="css/modal-title.css?v=a537cbe3">
-    <link rel="stylesheet" href="css/modal-lore.css?v=10c1795c">
-    <link rel="stylesheet" href="css/modal-difficulty.css?v=c3961ef6">
+    <link rel="stylesheet" href="css/modal-title.css?v=f57077c3">
+    <link rel="stylesheet" href="css/modal-lore.css?v=267a6eb4">
+    <link rel="stylesheet" href="css/modal-difficulty.css?v=3d2a750d">
     <link rel="stylesheet" href="css/modal-scoreboard.css?v=329aa32e">
     <link rel="stylesheet" href="css/modal-settings.css?v=d5f8b57f">
     <link rel="stylesheet" href="css/modal-rules.css?v=cca8506f">
@@ -49,11 +49,11 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <link rel="stylesheet" href="css/modal-game-over.css?v=359d12c8">
     <link rel="stylesheet" href="css/notification.css?v=420c1399">
     <link rel="stylesheet" href="css/panel-details.css?v=a85400ba">
-    <link rel="stylesheet" href="css/responsive.css?v=f223ac2a">
+    <link rel="stylesheet" href="css/responsive.css?v=cfb11494">
     <link rel="stylesheet" href="css/insert.css?v=34566604">
     <link rel="stylesheet" href="css/gates.css?v=4c34351d">
     <link rel="stylesheet" href="css/side-panels.css?v=e5f8cf64">
-    <link rel="stylesheet" href="css/math-overlay.css?v=722032a5">
+    <link rel="stylesheet" href="css/math-overlay.css?v=cd3c42e4">
 </head>
 <body>
     <a href="../puzzles/" class="mc-back">puzzles</a>
@@ -241,47 +241,6 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 </button>
             </div>
 
-            <div class="menu-divider"></div>
-
-            <h3 class="lore-title">how to play</h3>
-            <p class="lore-lead"><span class="only-pointer">arrow keys or swipe</span><span class="only-touch">swipe</span> to slide every tile</p>
-
-            <div class="lore-examples">
-                <div class="lore-example">
-                    <div class="lore-eq" aria-hidden="true">
-                        <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
-                        <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
-                        <span class="lore-arrow">&rarr;</span>
-                        <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
-                        <span class="lore-points" data-kind="same">+1</span>
-                    </div>
-                    <p class="lore-caption">same + same = same</p>
-                </div>
-
-                <div class="lore-example">
-                    <div class="lore-eq" aria-hidden="true">
-                        <div class="tile" data-value="5" data-intensity="2"><div class="example-binary">0101</div></div>
-                        <div class="tile gate-tile" data-value="gate" data-gate="xor">&#8853;</div>
-                        <div class="tile" data-value="3" data-intensity="2"><div class="example-binary">0011</div></div>
-                        <span class="lore-arrow">&rarr;</span>
-                        <div class="tile" data-value="6" data-intensity="3"><div class="example-binary">0110</div></div>
-                        <span class="lore-points" data-gate="xor">+6</span>
-                    </div>
-                    <p class="lore-caption">different numbers need a <em>gate</em></p>
-                </div>
-
-                <div class="lore-example">
-                    <div class="lore-eq" aria-hidden="true">
-                        <div class="tile gate-tile" data-value="gate" data-gate="not">&#172;</div>
-                        <div class="tile" data-value="15"><div class="example-binary">1111</div></div>
-                        <span class="lore-arrow">&rarr;</span>
-                        <span class="lore-points" data-kind="overflow">+45</span>
-                    </div>
-                    <p class="lore-caption">NOT the max: <em>overflow bonus</em></p>
-                </div>
-            </div>
-
-            <p class="lore-scoring">score = result in decimal</p>
 
             <div class="lore-quick-actions">
                 <button class="lore-action-btn" id="quickHighScores">
@@ -305,6 +264,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <div class="difficulty-modal" id="difficultyModal">
         <div class="difficulty-content">
             <h3>SELECT YOUR MODE</h3>
+            <button class="lore-rules-link mode-howto-link" id="modeHowTo" type="button">how to play <span class="ui-arrow">&rarr;</span></button>
             
             <p class="mode-rail">CLASSIC<em>how many bits?</em></p>
             <div class="mode-reel-wrap">
@@ -343,6 +303,62 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 <span class="diff-label">GAUNTLET</span>
                 <span class="diff-subtitle">progressive</span>
             </button>
+            </div>
+
+
+            <div class="mode-howto" id="modeHowToPage">
+                <h3>HOW TO PLAY</h3>
+                <div class="howto-cards" id="howtoCards" aria-roledescription="carousel" aria-label="how to play">
+                <section class="howto-card" id="howtoBoard" aria-label="the board">
+                    <p class="mode-rail">THE BOARD</p>
+                    <p class="lore-lead"><span class="only-pointer">arrow keys or swipe</span><span class="only-touch">swipe</span> to slide every tile</p>
+
+                    <div class="lore-examples">
+                        <div class="lore-example">
+                            <div class="lore-eq" aria-hidden="true">
+                                <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
+                                <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
+                                <span class="lore-arrow">&rarr;</span>
+                                <div class="tile" data-value="1"><div class="example-binary">0001</div></div>
+                                <span class="lore-points" data-kind="same">+1</span>
+                            </div>
+                            <p class="lore-caption">same + same = same</p>
+                        </div>
+
+                        <div class="lore-example">
+                            <div class="lore-eq" aria-hidden="true">
+                                <div class="tile" data-value="5" data-intensity="2"><div class="example-binary">0101</div></div>
+                                <div class="tile gate-tile" data-value="gate" data-gate="xor">&#8853;</div>
+                                <div class="tile" data-value="3" data-intensity="2"><div class="example-binary">0011</div></div>
+                                <span class="lore-arrow">&rarr;</span>
+                                <div class="tile" data-value="6" data-intensity="3"><div class="example-binary">0110</div></div>
+                                <span class="lore-points" data-gate="xor">+6</span>
+                            </div>
+                            <p class="lore-caption">different numbers need a <em>gate</em></p>
+                        </div>
+
+                        <div class="lore-example">
+                            <div class="lore-eq" aria-hidden="true">
+                                <div class="tile gate-tile" data-value="gate" data-gate="not">&#172;</div>
+                                <div class="tile" data-value="15"><div class="example-binary">1111</div></div>
+                                <span class="lore-arrow">&rarr;</span>
+                                <span class="lore-points" data-kind="overflow">+45</span>
+                            </div>
+                            <p class="lore-caption">NOT the max: <em>overflow bonus</em></p>
+                        </div>
+                    </div>
+
+                    <p class="lore-scoring">score = result in decimal</p>
+                    <p class="howto-text"><b>CLASSIC</b> pick how many bits on the reel. The ceiling is the biggest number that fits: 3 at 2-BIT, 15 at 4-BIT, 255 at 8-BIT.</p>
+                    <p class="howto-text"><b>GAUNTLET</b> starts at 2 bits and gains one each time you build the ceiling, up to 8. Survive as long as you can.</p>
+                </section>
+                </div>
+                <div class="howto-nav">
+                    <button class="howto-arrow" id="howtoPrev" type="button" aria-label="previous card">&lsaquo;</button>
+                    <span class="howto-dots" id="howtoDots"></span>
+                    <button class="howto-arrow" id="howtoNext" type="button" aria-label="next card">&rsaquo;</button>
+                </div>
+                <button class="difficulty-back-btn" id="modeHowToBack" type="button"><span class="ui-arrow">&larr;</span> MODES</button>
             </div>
 
             <button class="difficulty-back-btn" id="difficultyBack" type="button"><span class="ui-arrow">&larr;</span> BACK</button>
@@ -435,7 +451,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
 
             <h4 data-tone="or">A GATE IS A RULE FOR ONE BIT</h4>
             <div class="rules-box">
-                <p>Before it touches a whole number, a gate is a rule about <strong>one bit against one bit</strong>: two bits in, one bit out. There are only four such rules, and each fits in four lines, read as "in, in, out".</p>
+                <p>Before it touches a whole number, a gate is a rule about <strong>one bit against one bit</strong>: two bits in, one bit out. The game leans on four of them, and each fits in four lines or fewer, read as "in, in, out".</p>
             </div>
             <div class="gates-grid truth-grid">
                 <div class="gate-card" data-gate="xor">
@@ -497,7 +513,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                     </div>
                 </div>
                 <p>NOT needs only one tile, since it flips all four bits: <span class="glyph" data-gate="not">¬</span>5 turns 0101 into 1010, which is <strong>10</strong>.</p>
-                <p class="rules-aside">That is all of binary and all four gates. Everything past this point is the game.</p>
+                <p class="rules-aside">That is all of binary and the four gates you will meet most. Everything past this point is the game.</p>
             </div>
 
             <div class="section-divider"></div>
@@ -584,7 +600,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 </div>
             </div>
             <div class="rules-box is-key">
-                <p>No gate can take a tile past the ceiling. NOT of the ceiling, however, flips every bit to 0, and since no tile can hold 0, the tile clears and pays <strong>three times the ceiling</strong>. That's the only way to overflow.</p>
+                <p>No gate can take a tile past the ceiling. NOT of the ceiling, however, flips every bit to 0, and since no tile can hold 0, the tile clears and pays <strong>three times the ceiling</strong>. That's the usual way to overflow, though a rare gate knows another.</p>
                 <p class="rules-aside">2-bit: <span class="glyph" data-gate="not">¬</span>11 = 00, an overflow worth +9<br>4-bit: <span class="glyph" data-gate="not">¬</span>1111 = 0000, worth +45</p>
             </div>
 
@@ -619,6 +635,8 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 <p class="quote-by">George Boole, 1854</p>
             </div>
 
+
+
             <div class="modal-btn-row">
                 <button id="closeInstructions">close</button>
             </div>
@@ -633,14 +651,14 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 <h4>audio controls</h4>
                 <div class="toggle-group">
                     <div class="toggle-item">
-                        <span class="toggle-label">music</span>
-                        <button class="toggle-button active" id="musicToggle">
+                        <span class="toggle-label" id="musicToggleLabel">music</span>
+                        <button class="toggle-button active" id="musicToggle" role="switch" aria-checked="true" aria-labelledby="musicToggleLabel">
                             <span class="toggle-status">ON</span>
                         </button>
                     </div>
                     <div class="toggle-item">
-                        <span class="toggle-label">sound effects</span>
-                        <button class="toggle-button active" id="sfxToggle">
+                        <span class="toggle-label" id="sfxToggleLabel">sound effects</span>
+                        <button class="toggle-button active" id="sfxToggle" role="switch" aria-checked="true" aria-labelledby="sfxToggleLabel">
                             <span class="toggle-status">ON</span>
                         </button>
                     </div>
@@ -651,27 +669,27 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                 <h4>display options</h4>
                 <div class="toggle-group">
                     <div class="toggle-item">
-                        <span class="toggle-label">binary display</span>
-                        <button class="toggle-button active" id="binaryToggle">
+                        <span class="toggle-label" id="binaryToggleLabel">binary display</span>
+                        <button class="toggle-button active" id="binaryToggle" role="switch" aria-checked="true" aria-labelledby="binaryToggleLabel">
                             <span class="toggle-status">ON</span>
                         </button>
                     </div>
                     <div class="toggle-item">
-                        <span class="toggle-label">show the math</span>
-                        <button class="toggle-button active" id="mathToggle">
+                        <span class="toggle-label" id="mathToggleLabel">show the math</span>
+                        <button class="toggle-button active" id="mathToggle" role="switch" aria-checked="true" aria-labelledby="mathToggleLabel">
                             <span class="toggle-status">ON</span>
                         </button>
                     </div>
                     <div class="toggle-item">
-                        <span class="toggle-label">board look</span>
-                        <button class="toggle-button" id="lookToggle" type="button">
-                            <span class="toggle-status">mode</span>
+                        <span class="toggle-label" id="lookToggleLabel">board look</span>
+                        <button class="toggle-button" id="lookToggle" type="button" aria-labelledby="lookToggleLabel lookToggleStatus">
+                            <span class="toggle-status" id="lookToggleStatus">mode</span>
                         </button>
                     </div>
                     <p class="look-hint" id="lookHint"></p>
                     <div class="toggle-item">
-                        <span class="toggle-label">performance mode</span>
-                        <button class="toggle-button" id="performanceToggle">
+                        <span class="toggle-label" id="performanceToggleLabel">performance mode</span>
+                        <button class="toggle-button" id="performanceToggle" role="switch" aria-checked="false" aria-labelledby="performanceToggleLabel">
                             <span class="toggle-status">OFF</span>
                         </button>
                     </div>
@@ -734,17 +752,17 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 <script src="../shared/adenosine-puzzle.js?v=013f204b"></script>
     <script src="js/arrow-label.js?v=8f6e64ed"></script>
     <script src="js/config.js?v=fdc4d4d3"></script>
-    <script src="js/scoring.js?v=92ff87d7"></script>
-    <script src="js/game.js?v=22569ede"></script>
+    <script src="js/scoring.js?v=98bc94d9"></script>
+    <script src="js/game.js?v=e61825da"></script>
     <script src="js/game-rules.js?v=1454fd82"></script>
     <script src="js/game-motion.js?v=4bc917b0"></script>
-    <script src="js/game-screens.js?v=c0cc65e1"></script>
+    <script src="js/game-screens.js?v=44e4b2f7"></script>
     <script src="js/math-overlay.js?v=fef4ae45"></script>
     <script src="js/share-card.js?v=833e31eb"></script>
     <script src="js/gate-shapes.js?v=d63e0dfb"></script>
     <script src="js/rules-pages.js?v=e4eef81d"></script>
     <script src="js/looks.js?v=f2d88d37"></script>
-    <script src="js/main.js?v=44fdb1ac"></script>
+    <script src="js/main.js?v=370767c6"></script>
 <script>
 if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js")}
 </script>
