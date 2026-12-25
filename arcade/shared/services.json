@@ -37,7 +37,7 @@
     "in 'services' because private/server.py takes no --port (it reads config.json),",
     "so start-all's 'python3 <exec> --port <port>' would fail argparse and never",
     "start it. The other reason this note used to give is gone as of 2026-10-15:",
-    "nginx now proxies it at https://private.magmacrunch.duckdns.org/, it binds",
+    "nginx now proxies it at https://private.magmacrunch.com/, it binds",
     "127.0.0.1, and the unit is enabled on the Pi.",
     "Entries here carry no 'dir'/'exec' on purpose — there is nothing to launch.",
     "",
