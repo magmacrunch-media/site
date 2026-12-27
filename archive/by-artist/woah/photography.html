@@ -57,31 +57,31 @@
         <div class="photo-strip-wrap" id="woahStripWrap">
             <div class="photo-strip" id="woahStrip">
                 <div class="photo-item landscape" data-index="0">
-                    <img src="../../../assets/photos/summer-12/summer-12-1.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-1.jpg" data-full="../../../assets/photos/summer-12/summer-12-1.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="1">
-                    <img src="../../../assets/photos/summer-12/summer-12-2.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-2.jpg" data-full="../../../assets/photos/summer-12/summer-12-2.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="2">
-                    <img src="../../../assets/photos/summer-12/summer-12-3.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-3.jpg" data-full="../../../assets/photos/summer-12/summer-12-3.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="3">
-                    <img src="../../../assets/photos/summer-12/summer-12-4.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-4.jpg" data-full="../../../assets/photos/summer-12/summer-12-4.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="4">
-                    <img src="../../../assets/photos/summer-12/summer-12-5.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-5.jpg" data-full="../../../assets/photos/summer-12/summer-12-5.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="5">
-                    <img src="../../../assets/photos/summer-12/summer-12-6.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-6.jpg" data-full="../../../assets/photos/summer-12/summer-12-6.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
                 <div class="photo-item landscape" data-index="6">
-                    <img src="../../../assets/photos/summer-12/summer-12-7.jpg" alt="Summer 2012" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/summer-12/summer-12-7.jpg" data-full="../../../assets/photos/summer-12/summer-12-7.jpg" onerror="this.onerror=null;this.src=this.dataset.full" alt="Summer 2012" loading="lazy">
                     <div class="photo-caption">summer 2012</div>
                 </div>
             </div>
@@ -96,15 +96,15 @@
         <div class="photo-strip-wrap" id="doStripWrap">
             <div class="photo-strip" id="doStrip">
                 <div class="photo-item square" data-index="0">
-                    <img src="../../../assets/photos/woah/woah/woah1.JPG" alt="Digital overlay by Jake McCoy" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/woah/woah/woah1.jpg" data-full="../../../assets/photos/woah/woah/woah1.JPG" onerror="this.onerror=null;this.src=this.dataset.full" alt="Digital overlay by Jake McCoy" loading="lazy">
                     <div class="photo-caption">digital overlays by Jake McCoy</div>
                 </div>
                 <div class="photo-item square" data-index="1">
-                    <img src="../../../assets/photos/woah/woah/woah2.JPG" alt="Digital overlay by Jake McCoy" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/woah/woah/woah2.jpg" data-full="../../../assets/photos/woah/woah/woah2.JPG" onerror="this.onerror=null;this.src=this.dataset.full" alt="Digital overlay by Jake McCoy" loading="lazy">
                     <div class="photo-caption">digital overlays by Jake McCoy</div>
                 </div>
                 <div class="photo-item square" data-index="2">
-                    <img src="../../../assets/photos/woah/woah/woah3.JPG" alt="Digital overlay by Jake McCoy" loading="lazy">
+                    <img src="../../../assets/photos/thumbs/woah/woah/woah3.jpg" data-full="../../../assets/photos/woah/woah/woah3.JPG" onerror="this.onerror=null;this.src=this.dataset.full" alt="Digital overlay by Jake McCoy" loading="lazy">
                     <div class="photo-caption">digital overlays by Jake McCoy</div>
                 </div>
             </div>
@@ -128,7 +128,7 @@
 
 <script src="../../../nav.js?v=b4c0b7d1"></script>
 <script>
-(function(){document.querySelectorAll(".photo-strip").forEach(strip=>{const wrap=strip.closest(".photo-strip-wrap");let isDown=false,startX,scrollLeft;strip.addEventListener("mousedown",e=>{isDown=true;strip.classList.add("dragging");startX=e.pageX-strip.offsetLeft;scrollLeft=strip.scrollLeft});strip.addEventListener("mouseleave",()=>{isDown=false;strip.classList.remove("dragging")});strip.addEventListener("mouseup",()=>{isDown=false;strip.classList.remove("dragging")});strip.addEventListener("mousemove",e=>{if(!isDown)return;e.preventDefault();strip.scrollLeft=scrollLeft-(e.pageX-strip.offsetLeft-startX)*1.2});strip.addEventListener("scroll",()=>{if(strip.scrollLeft>30)wrap.classList.add("scrolled")},{passive:true})})})();(function(){const items=document.querySelectorAll("#woahStrip .photo-item, #doStrip .photo-item");const lb=document.getElementById("woahLightbox");const lbImg=document.getElementById("woahLbImg");const lbCap=document.getElementById("woahLbCap");const lbCount=document.getElementById("woahLbCounter");const strip=document.getElementById("woahStrip");const photos=Array.from(items).map(item=>({src:item.querySelector("img").src,alt:item.querySelector("img").alt,caption:item.querySelector(".photo-caption").textContent.trim()}));let current=0;function open(index){current=index;show();lb.classList.add("open");document.body.style.overflow="hidden"}function close(){lb.classList.remove("open");document.body.style.overflow=""}function show(){lbImg.src=photos[current].src;lbImg.alt=photos[current].alt;lbCap.textContent=photos[current].caption;lbCount.textContent=`${current+1} / ${photos.length}`}function nav(dir){current=(current+dir+photos.length)%photos.length;show()}items.forEach(item=>{item.addEventListener("click",()=>{if(!strip.classList.contains("dragging"))open(parseInt(item.dataset.index))})});document.getElementById("woahLbClose").addEventListener("click",close);document.getElementById("woahLbPrev").addEventListener("click",()=>nav(-1));document.getElementById("woahLbNext").addEventListener("click",()=>nav(1));lb.addEventListener("click",e=>{if(e.target===lb)close()});document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")nav(-1);if(e.key==="ArrowRight")nav(1)})})();
+(function(){document.querySelectorAll(".photo-strip").forEach(strip=>{const wrap=strip.closest(".photo-strip-wrap");let isDown=false,startX,scrollLeft;strip.addEventListener("mousedown",e=>{isDown=true;strip.classList.add("dragging");startX=e.pageX-strip.offsetLeft;scrollLeft=strip.scrollLeft});strip.addEventListener("mouseleave",()=>{isDown=false;strip.classList.remove("dragging")});strip.addEventListener("mouseup",()=>{isDown=false;strip.classList.remove("dragging")});strip.addEventListener("mousemove",e=>{if(!isDown)return;e.preventDefault();strip.scrollLeft=scrollLeft-(e.pageX-strip.offsetLeft-startX)*1.2});strip.addEventListener("scroll",()=>{if(strip.scrollLeft>30)wrap.classList.add("scrolled")},{passive:true})})})();(function(){const items=document.querySelectorAll("#woahStrip .photo-item, #doStrip .photo-item");const lb=document.getElementById("woahLightbox");const lbImg=document.getElementById("woahLbImg");const lbCap=document.getElementById("woahLbCap");const lbCount=document.getElementById("woahLbCounter");const strip=document.getElementById("woahStrip");const photos=Array.from(items).map(item=>({src:item.querySelector("img").dataset.full||item.querySelector("img").src,alt:item.querySelector("img").alt,caption:item.querySelector(".photo-caption").textContent.trim()}));let current=0;function open(index){current=index;show();lb.classList.add("open");document.body.style.overflow="hidden"}function close(){lb.classList.remove("open");document.body.style.overflow=""}function show(){lbImg.src=photos[current].src;lbImg.alt=photos[current].alt;lbCap.textContent=photos[current].caption;lbCount.textContent=`${current+1} / ${photos.length}`}function nav(dir){current=(current+dir+photos.length)%photos.length;show()}items.forEach(item=>{item.addEventListener("click",()=>{if(!strip.classList.contains("dragging"))open(parseInt(item.dataset.index))})});document.getElementById("woahLbClose").addEventListener("click",close);document.getElementById("woahLbPrev").addEventListener("click",()=>nav(-1));document.getElementById("woahLbNext").addEventListener("click",()=>nav(1));lb.addEventListener("click",e=>{if(e.target===lb)close()});document.addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")nav(-1);if(e.key==="ArrowRight")nav(1)})})();
 </script>
 </body>
 </html>
