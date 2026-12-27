@@ -38,35 +38,35 @@
     "t": "distributed music · music · magmacrunch media",
     "c": "page",
     "u": "/music/distributed-music/index.html",
-    "d": "Stream and download releases",
+    "d": "magmacrunch media on streaming services, via LANDR since 2024. Stream, download, support.",
     "b": "distributed music · music · magmacrunch media home › music › distributed music // magmacrunch media // DISTRIBUTED MUSIC stream · download · support magmacrunch media on streaming services · via LANDR since 2024 · YouTube Music · Spotify · Apple Music & iTunes · Tidal · Deezer · Amazon Music · Qobuz streaming & store · Pandora · iHeartRadio · Audiomack · KkBox · more... · // distribution to streaming services & online stores // Since August 2024, magmacrunch media has used LANDR to distribute music to all the major streaming services. This does not include the additional music on Bandcamp and ..."
   },
   {
     "t": "jukebox · music · magmacrunch media",
     "c": "page",
     "u": "/music/jukebox/index.html",
-    "d": "Audio jukebox player",
+    "d": "The magmacrunch jukebox. Insert coin, select a song, play.",
     "b": "jukebox · music · magmacrunch media ‹ music // jukebox // INSERT COIN NOW PLAYING select a song 0:00 0:00 ◀◀ ▶ ▶▶ VOL SCOPE POP OUT UP NEXT nothing queued: press + on a song SONG SELECTIONS TITLE ARTIST RELEASE TIME select • play • enjoy"
   },
   {
     "t": "physical media · music · magmacrunch media",
     "c": "page",
     "u": "/music/physical-media/index.html",
-    "d": "CDs, tapes, and floppy disks",
+    "d": "Physical and obscure media from magmacrunch media: floppy disk singles and a CD.",
     "b": "physical media · music · magmacrunch media home › music › physical media // physical media // physical & obscure media series // releases // iou a pack of american spirits sex van floor plan · 3.5&Prime; floppy · jun 2026 ▶ sex van floor plan sex van floor plan · CD · jun 2026 ▶ pay2play sex van floor plan · 3.5&Prime; floppy · jul 2025 ▶ tape: in the works"
   },
   {
     "t": "sex van floor plan · CD · magmacrunch media",
     "c": "page",
     "u": "/music/physical-media/cd/sex-van-floor-plan/index.html",
-    "d": "CD release",
+    "d": "sex van floor plan, the first magmacrunch CD, June 26, 2026. Recorded at Irvin House.",
     "b": "sex van floor plan · CD · magmacrunch media home › music › physical media › sex van floor plan // sex van floor plan // CD · june 26, 2026 the first CD, released the same day as the iou floppy. sex van floor plan sex van floor plan · CD · june 26, 2026 recorded at Irvin House CD made & designed by the slop collective released digitally by magmacrunch media , via LANDR, july 17, 2026 ← back to physical media"
   },
   {
     "t": "music videos · music · magmacrunch media",
     "c": "page",
     "u": "/music/music-videos.html",
-    "d": "MTV-style music videos",
+    "d": "Music videos from magmacrunch media: no-budget productions since 2023, newest first.",
     "b": "music videos · music · magmacrunch media home › music › music videos // music videos // _______________ |,----------. |\\ || |=| | || || | | || . _o| | | __ |`-----------' |/ / / ~~~~~~~~~~~~~~~ / / ~~ click to play · newest first no-budget productions · since 2023 · YouTube · Internet Archive · DailyMotion · Facebook video · Instagram ·"
   },
   {
@@ -80,21 +80,21 @@
     "t": "collage · visual · magmacrunch media",
     "c": "page",
     "u": "/visual/collage.html",
-    "d": "Editorial magazine collage art",
+    "d": "Collage art: physical collages made from cut magazine clippings, newspaper and found imagery.",
     "b": "collage · visual · magmacrunch media home › visual › collage art // collage art // cut · paste · rearrange · mixed media 2025 // cut & paste · mixed media Physical collages made from cut magazine clippings, newspaper, and found imagery. #01 2025 · #01 · cut & paste #02 2025 · #02 · cut & paste #03 2025 · #03 · cut & paste #04 2025 · #04 · cut & paste [ more series coming soon ] · ✕ ← prev next →"
   },
   {
     "t": "photography · visual · magmacrunch media",
     "c": "page",
     "u": "/visual/photography/index.html",
-    "d": "Photography gallery",
+    "d": "Photography from the magmacrunch visual archive.",
     "b": "photography · visual · magmacrunch media home › visual › photography photography _______ |__/-\\[]| | (_) | |_______| /|\\ visual archive [ close ] ← prev next →"
   },
   {
     "t": "TV · visual · magmacrunch media",
     "c": "page",
     "u": "/visual/tv/index.html",
-    "d": "Television-style content",
+    "d": "MagmaCrunch TV: a cable box with a channel guide.",
     "b": "TV · visual · magmacrunch media home › visual › TV ROTATE YOUR DEVICE landscape mode recommended VIEW ANYWAY PLEASE STAND BY ✕ MAGMACRUNCH CABLE CHANNEL GUIDE CH -- POWER ▲ ▼ CHANNEL GUIDE GUIDE MagmaCrunch TV ↑ ↓ channel · ← → channel · G guide"
   },
   {
@@ -136,14 +136,14 @@
     "t": "the server · arcade · magmacrunch media",
     "c": "page",
     "u": "/arcade/server.html",
-    "d": "Server status and info",
+    "d": "How the arcade works: every game server and the chat run on a Raspberry Pi in a closet, over WebSockets, with four-letter room codes.",
     "b": "the server · arcade · magmacrunch media home › arcade › server ._ _ _ ___ ___ ._ _ _ ___ ___ _ _ _ _ ._ _ ___ | |_ ___ ___ _ _ _ _ ___ _ _ | ' ' | |/ . || ' ' | |/ | '| '_>| | || ' |/ | '| . | | '_>| | |/ ._>| '_> |_|_|_| // how it works // // THE SERVER // The magmacrunch arcade runs on a Raspberry Pi in a closet, which hosts every game server and the chat around the clock. Nothing runs on a cloud service or a hosting provider. Everything talks over WebSockets, so your browser keeps a live connection to the server while you play and moves and messages arrive as they happen, without the page r..."
   },
   {
     "t": "terminal arcade · arcade · magmacrunch media",
     "c": "page",
     "u": "/arcade/terminal.html",
-    "d": "The arcade in a shell: install, controls, cabinets",
+    "d": "The arcade in a shell: one command, a menu of every cabinet installed on the machine, and your best score on each.",
     "b": "terminal arcade · arcade · magmacrunch media home › arcade › terminal arcade ████ ████ ███▄ █▄▄█ ▀██▀ ██ █ ▄██▄ █ ▄██▄ ███▄ ▄███ ▄██▄ ███▄ ████ ██ ██▀ ███▀ █▀▀█ ██ █▀██ █▀▀█ █ █▀▀█ ███▀ █ █▀▀█ █ █ ██▀ ██ ████ █ █ █ █ ▄██▄ █ █ █ █ ████ █ █ █ █ ▀███ █ █ ███▀ ████ // the arcade in a shell // // THE FLOOR // __ .--------.---.-.-----.--------.---.-.----.----.--.--.-----.----.| |--. | | _ | _ | | _ | __| _| | | | __|| | |__|__|__|___._|___ |__|__|__|___._|____|__| |_____|__|__|____||__|__| |_____| EVERY CABINET ON THIS MACHINE INSERT COIN ┌──────────────────────────────┐ ┌───────────────────────────..."
   },
   {
@@ -157,14 +157,14 @@
     "t": "scientific · press · magmacrunch media",
     "c": "page",
     "u": "/press/scientific/index.html",
-    "d": "Academic writing and physics",
+    "d": "A journal of science and technology: essays on physics and mathematics, and papers first published elsewhere.",
     "b": "scientific · press · magmacrunch media home › press › scientific // scientific // a journal of science & technology essays on physics, mathematics, and the machinery of the universe, and papers first published elsewhere. // papers // papers: published elsewhere collection 6 peer-reviewed papers · rebuilt from arXiv ▶ // essays // On the Quantum Nature of Photons essay jake mccoy · sep 2024 ▶ Why is off-plane diffraction conical? essay jake mccoy · 2022 ▶"
   },
   {
     "t": "experimental · press · magmacrunch media",
     "c": "page",
     "u": "/press/experimental/index.html",
-    "d": "Experimental and literary writing",
+    "d": "A journal of experimental writing: prose, poetry, and things that don't fit anywhere else.",
     "b": "experimental · press · magmacrunch media home › press › experimental // experimental // a journal of experimental writing prose, poetry, and things that don't fit anywhere else. // pieces // Basement Creature essay anonymous · apr 2023 ▶"
   },
   {
