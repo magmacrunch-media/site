@@ -7,6 +7,7 @@
 html{touch-action:manipulation}
 </style>
     <title>Solitaire · magmacrunch media</title>
+    <meta name="description" content="Klondike solitaire. Draw three, timed scoring and a top 10 leaderboard.">
     <meta property="og:title" content="Solitaire · magmacrunch media">
     <meta property="og:description" content="Play Solitaire in the magmacrunch arcade">
     <meta property="og:image" content="https://magmacrunch.com/og/arcade-solitaire.png?v=1">
@@ -23,7 +24,7 @@ html{touch-action:manipulation}
     <link rel="stylesheet" href="../shared/arcade-base.css?v=de5e0d7b">
     <link rel="stylesheet" href="css/base.css?v=624ec1d2">
     <link rel="stylesheet" href="css/start-screen.css?v=0a279ce1">
-    <link rel="stylesheet" href="css/game-layout.css?v=57f18734">
+    <link rel="stylesheet" href="css/game-layout.css?v=a35197e2">
     <link rel="stylesheet" href="../shared/cards/cards.css?v=143409ef">
     <link rel="stylesheet" href="css/modals.css?v=28bc3d15">
     <link rel="stylesheet" href="css/responsive.css?v=ff41e12a">
@@ -153,7 +154,7 @@ html{touch-action:manipulation}
             <div class="modal-titlebar"><span>HOW TO PLAY</span></div>
             <div class="modal-body">
                 <h3>How to Play Solitaire</h3>
-                <p><strong>Click</strong> a card to play it where it fits. If it fits in more than one place, click where it goes. <strong>Undo</strong> takes back a move.</p>
+                <p><strong>Click</strong> a card to play it where it fits. If it fits in more than one place, click where it goes, or <strong>drag</strong> it there. <strong>Undo</strong> takes back a move.</p>
                 <p>Build <strong>down</strong> in <strong>alternating colors</strong> on the tableau.</p>
                 <p>Build <strong>up by suit</strong> on the foundations (A → 2 → ... → K).</p>
                 <p>Click the stock pile to draw 3 cards. Only Kings on empty columns!</p>
@@ -293,8 +294,9 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
 </script>
     <script src="../shared/adenosine-cards.js?v=2bf803bc"></script>
     <script src="../shared/cards/deck-choice.js?v=f9ad57ea"></script>
-    <script src="js/card-back.js?v=a7f02e76"></script>
-    <script src="js/game.js?v=e90a97bf"></script>
+    <script src="js/card-back.js?v=6ba45fe5"></script>
+    <script src="js/drag.js?v=cefbb90a"></script>
+    <script src="js/game.js?v=211c72e7"></script>
     <script src="js/main.js?v=380b172e"></script>
 
 </body>
