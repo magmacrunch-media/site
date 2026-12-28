@@ -40,7 +40,7 @@
     <h1>texastoast</h1>
     <p class="tagline">Python RPG engine with I2C hardware abstraction for magmacrunch game systems</p>
     <div class="badges">
-      <span class="badge">v0.12.1</span>
+      <span class="badge">v0.13.1</span>
       <span class="badge">PolyForm Noncommercial 1.0.0</span>
       <span class="badge">Python 3.10+</span>
     </div>
@@ -48,13 +48,15 @@
 
   <div class="lead">
     <p>A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground.</p>
-    <p>It is finished and kept working, rather than used for new games: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil.</p>
+    <p>It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil.</p>
 
     <details class="tech">
     <summary>the technical version</summary>
-    <p>A tkinter-based 2D game engine by magmacrunch media,
+    <p>A 2D game engine by magmacrunch media,
       inspired by <a href="../adenosine/">adenosine</a> and built for the same kind of small RPGs,
       but in Python, with an input layer that can read controllers over I2C on a Raspberry Pi.
+      It has two hosts and the same game code runs on either: one draws to a tkinter window, the
+      other to a terminal, which needs no display and so works over SSH.
       Game logic never depends on tkinter, and hardware degrades gracefully to the keyboard when
       it's absent. The playground runs the real engine in your browser under Pyodide, four
       examples playable with the keyboard.</p>
@@ -64,8 +66,8 @@
       that turns a captured session into a regression test. It was written to build for the Magma
       Hub before the Magma Hub existed.</p>
 
-    <p>texastoast is feature-complete and in maintenance. It is a working
-      reference engine rather than the starting point for new magmacrunch games, which are built
+    <p>texastoast is a working reference engine that still gets small additions. It is not
+      the starting point for new magmacrunch games, which are built
       on the C engines such as <a href="../magnolia/">magnolia</a> and
       <a href="../daffodil/">daffodil</a>.</p>
 
@@ -100,12 +102,20 @@
         <span>Push a pause scene and the world freezes by construction, with no paused flag or dispatch chain</span>
       </div>
       <div class="feat-item">
+        <strong>drawing</strong>
+        <span>Rectangles, images, text, tile maps, lines, polygons and circles, in a window or as whole cells in a terminal</span>
+      </div>
+      <div class="feat-item">
+        <strong>terminal host</strong>
+        <span>The same game code runs in a terminal with no display, over SSH or on a Pi with no desktop</span>
+      </div>
+      <div class="feat-item">
         <strong>camera</strong>
         <span>Smooth follow, clamped to map bounds, framerate-independent smoothing</span>
       </div>
       <div class="feat-item">
         <strong>entities</strong>
-        <span>Pixels-per-second speed with normalized diagonals, plus a group that drives updates and sorts by feet line</span>
+        <span>Pixels-per-second speed with normalized diagonals, free flight that keeps its velocity and reports what it hit, plus a group that drives updates and sorts by feet line</span>
       </div>
       <div class="feat-item">
         <strong>ui widgets</strong>
@@ -113,7 +123,7 @@
       </div>
       <div class="feat-item">
         <strong>input</strong>
-        <span>NES-style buttons behind one InputState snapshot; keyboard or hardware</span>
+        <span>NES-style buttons behind one InputState snapshot, with just-pressed and just-released edges; keyboard or hardware</span>
       </div>
       <div class="feat-item">
         <strong>player seats</strong>
@@ -150,7 +160,7 @@
     <pre><code>pip install texastoast</code></pre>
     <p class="about-note">
       optional extras: <code>[sprites]</code> for Pillow sprite sheets, <code>[hardware]</code> for I2C,
-      <code>[audio]</code> for a real sound mixer
+      <code>[audio]</code> for a real sound mixer, <code>[tui]</code> for the terminal host
     </p>
 
     <h3>quick start</h3>
