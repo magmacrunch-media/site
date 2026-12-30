@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T23:02:19.749Z",
+  "fetchedAt": "2026-12-30T03:05:54.832Z",
   "manual": {},
   "sites": {
     "beehiveskirace.bandcamp.com": {
@@ -132,6 +132,11 @@
       "type": "artist",
       "id": "d25e614c-95c6-4128-bdd6-7ec2e8d949be",
       "name": "Mars Counsel"
+    },
+    "mclanahansmarket.com": {
+      "type": "place",
+      "id": "24952cb2-baaa-45f0-9261-975f6a1bdf38",
+      "name": "McLanahan's"
     },
     "musicbrainz.org": null,
     "musicbrainz.org/artist/9567c0fc-9756-4bf8-bdf9-7ca123fba3bb": null,

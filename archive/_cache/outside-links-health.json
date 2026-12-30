@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T17:10:31.592Z",
+  "checkedAt": "2026-12-30T03:17:22.736Z",
   "sites": {
     "https://beehiveskirace.bandcamp.com/": {
       "state": "ok",
@@ -11,7 +11,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://bikinikill.com/",
-      "wayback": "20261031054007"
+      "wayback": "20261224004913"
     },
     "https://candyambulance.bandcamp.com/": {
       "state": "ok",
@@ -23,7 +23,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://www.carseatheadrest.com/",
-      "wayback": "20261030204447"
+      "wayback": "20261119183825"
     },
     "https://www.chestymalone.com/": {
       "state": "ok",
@@ -41,13 +41,13 @@
       "state": "ok",
       "status": 200,
       "final": "https://crashouttheband.com/",
-      "wayback": "20261127164130"
+      "wayback": "20261127223918"
     },
     "https://www.thecure.com/": {
       "state": "ok",
       "status": 200,
       "final": "https://www.thecure.com/",
-      "wayback": "20261109105637"
+      "wayback": "20261213004344"
     },
     "https://dazeyandthescouts.bandcamp.com/": {
       "state": "ok",
@@ -119,7 +119,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://www.nodoubt.com/",
-      "wayback": "20261031080415"
+      "wayback": "20261214074355"
     },
     "https://purplelung.bandcamp.com/": {
       "state": "ok",
@@ -137,7 +137,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://savestheday.com/",
-      "wayback": "20261031030427"
+      "wayback": "20261127172728"
     },
     "https://smashtacklers.bandcamp.com/": {
       "state": "ok",
@@ -167,7 +167,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://weezer.com/",
-      "wayback": "20261102175528"
+      "wayback": "20261223203643"
     },
     "https://musicbrainz.org/artist/9567c0fc-9756-4bf8-bdf9-7ca123fba3bb": {
       "state": "ok",
@@ -185,7 +185,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://www.cafe210.net/",
-      "wayback": "20260922194810"
+      "wayback": "20261220231614"
     },
     "https://coffeeroastersnh.com/": {
       "state": "error",
@@ -204,6 +204,12 @@
       "status": 200,
       "final": "https://www.instagram.com/themansion_psu/",
       "wayback": null
+    },
+    "https://mclanahansmarket.com/": {
+      "state": "ok",
+      "status": 200,
+      "final": "https://mclanahansmarket.com/",
+      "wayback": "20260817021808"
     },
     "https://www.instagram.com/thespicerack.sc/": {
       "state": "ok",
@@ -247,6 +253,12 @@
       "final": "https://www.themoviedb.org/movie/985-eraserhead",
       "wayback": "20261001183329"
     },
+    "https://3dotsdowntown.com/": {
+      "state": "ok",
+      "status": 200,
+      "final": "https://3dotsdowntown.com/",
+      "wayback": "20261221214539"
+    },
     "https://www.facebook.com/bonfiresNH": {
       "state": "ok",
       "status": 200,
@@ -263,13 +275,25 @@
       "state": "ok",
       "status": 200,
       "final": "https://musicbrainz.org/",
-      "wayback": "20261126220304"
+      "wayback": "20261229133739"
+    },
+    "https://www.instagram.com/skycomet32/": {
+      "state": "ok",
+      "status": 200,
+      "final": "https://www.instagram.com/skycomet32/",
+      "wayback": null
     },
     "https://library.rockhall.com/riot_grrrl": {
       "state": "ok",
       "status": 200,
       "final": "https://library.rockhall.com/riot_grrrl",
       "wayback": "20260805171957"
+    },
+    "https://www.instagram.com/viscousblood_sc/": {
+      "state": "ok",
+      "status": 200,
+      "final": "https://www.instagram.com/viscousblood_sc/",
+      "wayback": null
     }
   }
 }
