@@ -9,6 +9,8 @@ Only the surface texastoast actually uses is provided:
   Tk      -- title/resizable/protocol/bind/unbind/after/after_cancel/
              quit/destroy/mainloop
   Canvas  -- pack/delete/create_rectangle/create_text/create_image
+  Label   -- accepted and never shown
+  Tk().tk -- answers which window system this is, nothing else
   TclError, Misc, PhotoImage, anchor constants, Event(keysym)
 
 Drawing calls forward to the JS host object ``globalThis.__ttHost``
@@ -103,8 +105,22 @@ def _parse_sequence(sequence: str) -> tuple[str, str | None]:
     return kind, detail
 
 
+class _Interpreter:
+    """Stands in for ``Tk().tk``, the raw Tcl interpreter.
+
+    texastoast asks it one thing: which window system this is, because X11
+    sends a key release with every auto-repeat. A browser does not.
+    """
+
+    def call(self, *args):
+        if args == ("tk", "windowingsystem"):
+            return "browser"
+        raise TclError(f"not available in the playground: {args}")
+
+
 class Tk:
     def __init__(self):
+        self.tk = _Interpreter()
         global _current_tk
         if _current_tk is not None:
             _current_tk._teardown()
@@ -139,7 +155,8 @@ class Tk:
 
     # -- key bindings -------------------------------------------------
 
-    def bind(self, sequence: str, callback) -> str:
+    def bind(self, sequence: str, callback, add=None) -> str:
+        # Every bind adds, whatever ``add`` says: no caller here rebinds a key.
         kind, detail = _parse_sequence(sequence)
         self._funcid += 1
         funcid = str(self._funcid)
@@ -254,6 +271,14 @@ def _css_font(font) -> str:
                 bold = "bold "
     size_px = max(1, round(size_pt * 4 / 3))
     return f"{bold}{size_px}px 'Courier Prime', Courier, monospace"
+
+
+class Label:
+    """Never shown. The canvas renderer makes one per font only to keep Tk
+    from unloading it, which a browser does not do."""
+
+    def __init__(self, master=None, **kwargs):
+        pass
 
 
 class Canvas:
