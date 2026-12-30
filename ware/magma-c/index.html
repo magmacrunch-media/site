@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>magma-c · magmacrunch media</title>
+  <link rel="canonical" href="https://magmacrunch.com/ware/magma-c/">
+  <meta property="og:title" content="magma-c · magmacrunch media">
+  <meta name="description" content="C code our game engines share: readers for sound, music, picture and model files, and two music players, one of which you can hear on this page">
+  <meta property="og:description" content="C code our game engines share: readers for sound, music, picture and model files, and two music players, one of which you can hear on this page">
+  <meta property="og:image" content="https://magmacrunch.com/og/ware.png?v=1">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:site_name" content="magmacrunch media">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../../style.css?v=fe63f2cc">
+  <link rel="stylesheet" href="../crumbs.css?v=e00af2c5">
+  <style>
+:root{color-scheme:dark;--mc-deep: #94a860;--mc-accent: #b8c878}*{box-sizing:border-box;margin:0;padding:0}body{font:14px/1.6 "Courier Prime",ui-monospace,SFMono-Regular,Menlo,monospace;background:#11130f;color:#e6eadc;min-height:100vh;display:flex;flex-direction:column}body>*{width:100%}.hero{text-align:center;padding:3.5rem 1.5rem 2.5rem}.hero h1{font-family:"Press Start 2P",monospace;font-size:clamp(22px,4vw,44px);font-weight:400;color:var(--mc-deep);text-shadow:3px 3px 0 #30362a,6px 6px 0 #1c2018;letter-spacing:0.08em;margin-bottom:.75rem}.hero .tagline{font-size:13px;color:#9ea391}.lead,.features,.about,.src-note,.demo-wrap{max-width:640px;margin:0 auto 2.75rem;padding:0 1.5rem}.lead{font-size:13px;line-height:1.7;color:#bcc1ae}.lead p{margin-bottom:.6rem}.lead strong{color:#e6eadc}.features h2,.about h2,.demo-wrap h2{font-family:"Press Start 2P",monospace;font-size:10px;font-weight:400;color:var(--mc-deep);margin-bottom:.75rem;letter-spacing:0.05em}#mp{background:#0c0e0a;border:1px solid #30362a;border-radius:8px;padding:1rem}#mp-scope{display:block;width:100%;height:128px;color:var(--mc-accent);image-rendering:pixelated;border-bottom:1px solid #30362a;margin-bottom:1rem}.mp-song strong{display:block;font-size:17px;color:#e6eadc;font-weight:400;overflow-wrap:anywhere}.mp-song span{font-size:13.5px;color:#9ea391;overflow-wrap:anywhere}.mp-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.25rem;margin-top:.9rem;font-size:14px;color:#bcc1ae}.mp-row[hidden]{display:none}.mp-row label{display:inline-flex;align-items:center;gap:.4rem;min-height:32px;cursor:pointer}.mp-row input{accent-color:var(--mc-accent)}#mp button{font:inherit;color:var(--mc-accent);background:none;cursor:pointer;border:1px solid #4a5340;border-radius:4px;padding:.45rem .9rem;min-height:40px}#mp button:hover:not(:disabled){border-color:var(--mc-accent)}#mp button:disabled{opacity:.5;cursor:default}#mp #mp-play{background:var(--mc-accent);color:#11130f;border-color:var(--mc-accent);min-width:6.5rem}#mp-says{color:#f0907a;font-size:14px}#mp-says:not(:empty){margin-top:.8rem}.demo-note{font-size:14px;color:#9ea391;margin-top:.9rem}.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.feat-item{background:#191c15;border:1px solid #30362a;border-radius:8px;padding:.6rem .75rem;font-size:12px}.feat-item strong{color:var(--mc-accent);display:block;margin-bottom:.15rem;font-size:11px}.feat-item span{color:#9ea391;font-size:11px}.about{font-size:12px;color:#9ea391;line-height:1.6}.about p{margin-bottom:.5rem}.about strong{color:#e6eadc}.about table{border-collapse:collapse;width:100%;margin:.25rem 0 .75rem;font-size:11px}.about td{padding:.3rem .5rem .3rem 0;border-top:1px solid #30362a;vertical-align:top}.about td:first-child{color:var(--mc-accent);white-space:nowrap}.about-links{display:flex;flex-wrap:wrap;gap:1rem;margin:1.25rem 0 .75rem}.about-links a{color:var(--mc-accent);text-decoration:none;font-family:"Press Start 2P",monospace;font-size:8px;padding:.4rem .6rem;border:1px solid #30362a;border-radius:6px;transition:border-color .15s}.about-links a:hover{border-color:var(--mc-accent)}.about-license{color:#8b907e;font-size:11px;margin-top:1rem}.src-note-box{border:1px solid #30362a;border-radius:6px;background:rgba(255,255,255,.02);padding:.9rem 1rem}.src-note-label{font-family:"Press Start 2P",monospace;font-size:8px;color:var(--mc-accent);letter-spacing:0.05em;margin-bottom:.6rem}.src-note p{font-size:12px;line-height:1.7;color:#9ea391}.src-note p+p{margin-top:.5rem}@media(max-width:480px){.hero{padding:2.5rem 1.25rem 1.75rem}.lead,.features,.about,.src-note,.demo-wrap{padding:0 1rem}.feat-grid{grid-template-columns:1fr}.about-links a{padding:.55rem .9rem;min-height:44px;display:inline-flex;align-items:center}}.tool-nav{margin-top:48px;padding:8px 24px;border-bottom:1px solid #30362a;background:#11130f;flex-shrink:0}.tool-nav .breadcrumb{--crumb-accent: var(--mc-accent)}body{background:#11130f;background-image:none;color:#e6eadc}a{color:var(--mc-accent)}footer{margin-top:auto;padding:1.5rem;text-align:center;font-family:"Courier Prime",monospace;font-size:12px;color:#9ea391;border-top:1px solid #30362a}footer span{color:var(--mc-accent)}.lead,.features,.about,.src-note,.demo-wrap,.packages{max-width:680px}.lead{font-size:15px;line-height:1.75}.about,.section-blurb,.src-note p,.demo-note{font-size:14px;line-height:1.75}.feat-item{padding:.8rem .95rem}.feat-item strong{font-size:13px;margin-bottom:.3rem}.feat-item span{font-size:13.5px;line-height:1.6}.apps{font-size:14px}.about code,.about pre code{font-size:13px}.about table{font-size:13px}.about-label,.about-license{font-size:13px}.hero .tagline{font-size:15px}.features h2,.about h2,.demo-wrap h2,.packages h2{font-size:12px;margin-bottom:1rem}.about h3{font-size:10px}.about-links a{font-size:9px;padding:.55rem .8rem}.src-note-label{font-size:9px}.about p{font-size:14px}.lead,.features,.about{margin-left:auto;margin-right:auto}.lead{margin-bottom:2.75rem;padding:0 1.5rem}.lead p{margin-bottom:.6rem}.lead .about-links{margin:1.25rem 0 0}.section-blurb{margin-bottom:.75rem;opacity:.85}.apps{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.25rem 1rem;padding:0}.apps-dense{grid-template-columns:repeat(3,1fr)}.apps li{padding:.25rem 0;border-top:1px solid rgba(255,255,255,.08);opacity:.9}.apps li strong{font-weight:400}.shot-body p,.oracle p,.sec p,.examples p,.gallery .lede{font-size:14px;line-height:1.7}.shot-body h3{font-size:10px}.ex-row span,.ms-row span,.tbl-row span,.pkg-row span,.pkg-row a,.pkg-row .pkg-name{font-size:13px}.counts{font-size:12.5px}.badge,.hero .badge{font-size:8px}.gallery>p.lede{font-size:14px;line-height:1.7}figcaption,.oracle figcaption,.examples figcaption{font-size:13px}.about-note{font-size:13px;color:#8f8a9e;margin-top:.25rem}pre{max-width:100%;overflow-x:auto}body>*{width:100%}@media(max-width:480px){.lead{font-size:14.5px}.feat-item span{font-size:13px}.apps,.apps-dense{grid-template-columns:1fr}}.hero .mark{display:block;width:128px;height:128px;margin:0 0 1.25rem;image-rendering:pixelated}@media(max-width:640px){.hero .mark{width:96px;height:96px}}
+</style>
+  <link rel="stylesheet" href="../ware-page.css?v=549bdc52">
+  <link id="mp-wasm" rel="x-player" href="player/player.wasm?v=d241cfdf">
+  <link id="mp-worklet" rel="x-player" href="player/worklet.js?v=bb509d99">
+  <link id="mp-song" rel="x-player" href="player/sakkijarven-polkka.roll?v=9f469536">
+</head>
+<body class="ware-accent ware-page" style="--ware-accent:#b8c878">
+
+<nav id="auto-nav" data-depth="../../"></nav>
+
+<div class="tool-nav">
+    <div class="breadcrumb">
+      <a href="../../">home</a> <span class="sep">›</span>
+      <a href="../">ware</a> <span class="sep">›</span>
+      <a href="../dev/">developer tools</a> <span class="sep">›</span>
+      <span class="current">magma-c</span>
+    </div>
+</div>
+
+  <div class="hero">
+    <img class="mark" src="img/letter.png" alt="" width="128" height="128">
+    <h1>magma-c</h1>
+    <p class="tagline">the C our game engines share</p>
+  </div>
+
+  <div class="lead">
+    <p>Our game engines that are written in C often need to read the same kinds of file: sounds, music, pictures, 3D models. magma-c is where that code is kept, so it is written once. Five engines use it so far.</p>
+    <p>It can also play music. Press play below, and the same C our Wii engine plays songs with makes the sound in your browser.</p>
+
+    <details class="tech">
+    <summary>the technical version</summary>
+    <p>Six C99 headers with no library to build, no memory allocation and no file access. Each engine keeps an identical copy of the ones it uses, and its tests fail if that copy drifts. They compile with gcc, MSVC, Emscripten and the Wii's PowerPC compiler.</p>
+    <p>The player is two of those headers and about a hundred lines around them, compiled to 50 KB of WebAssembly. It runs on the browser's audio thread and never downloads a recording: the song is 10 KB of notes.</p>
+    </details>
+  </div>
+
+  <div class="demo-wrap">
+    <h2>hear it</h2>
+    <div id="mp">
+      <canvas id="mp-scope" width="480" height="64" role="img" aria-label="the sound wave being played"></canvas>
+      <div class="mp-song">
+        <strong id="mp-name" data-ours="Säkkijärven polkka">Säkkijärven polkka</strong>
+        <span id="mp-kind" data-ours="our draft of the old Finnish tune, from our game Nelikko">our draft of the old Finnish tune, from our game Nelikko</span>
+      </div>
+      <div class="mp-row">
+        <button type="button" id="mp-play">play</button>
+        <label>volume <input id="mp-volume" type="range" min="0" max="100" value="70"></label>
+      </div>
+      <div class="mp-row" id="mp-parts" role="group" aria-label="parts of the song">
+        <label><input type="checkbox" value="0" checked> melody</label>
+        <label><input type="checkbox" value="1" checked> chords</label>
+        <label><input type="checkbox" value="2" checked> bass</label>
+        <label><input type="checkbox" value="3" checked> snare</label>
+      </div>
+      <div class="mp-row">
+        <button type="button" id="mp-open">open a .mod file</button>
+        <button type="button" id="mp-back" hidden>back to the polkka</button>
+        <input type="file" id="mp-file" accept=".mod,.roll" hidden>
+      </div>
+      <div id="mp-says" role="status"></div>
+    </div>
+    <p class="demo-note">Untick a part to take it out of the song. If you have any <code>.mod</code> files, the music format of the Commodore Amiga, you can play one here. It stays on your computer.</p>
+  </div>
+
+  <div class="about">
+    <h2>what's in it</h2>
+    <table>
+      <tr><td>sound effects</td><td>WAV files, for daffodil and tunacan</td></tr>
+      <tr><td>older sound files</td><td>AIFF, the Amiga's 8SVX and Sun's .au. No engine uses these yet</td></tr>
+      <tr><td>our own songs</td><td>music written in <a href="../punch-roll/">PUNCH//ROLL</a>, played note by note, for magnolia. This is what plays the polkka</td></tr>
+      <tr><td>Amiga music</td><td>reads and plays .mod files, for magnolia</td></tr>
+      <tr><td>pictures</td><td>images in daffodil's and hologram's own formats, stored at several sizes</td></tr>
+      <tr><td>3D models</td><td>props such as furniture, for daffodil and gerridae</td></tr>
+    </table>
+  </div>
+
+  <div class="about">
+    <h2>why it exists</h2>
+    <p>On October 24, 2026 we found a bug in each of two engines, both in the code that reads WAV files. A damaged file could make tunacan read past the end of its memory, and could leave daffodil stuck in a loop forever. Each engine already guarded against the other's bug.</p>
+    <p>So both now use the same reader, with both guards. Its tests feed it 200,000 deliberately damaged files.</p>
+    <p>The music players are checked against other people's: the .mod player against libopenmpt, and the PUNCH//ROLL one against the web version that program plays with.</p>
+
+    <div class="about-links">
+      <a href="../magnolia/">magnolia</a>
+      <a href="../daffodil/">daffodil</a>
+      <a href="../tunacan/">tunacan</a>
+      <a href="../hologram/">hologram</a>
+      <a href="../gerridae/">gerridae</a>
+    </div>
+
+    <p class="about-license">PolyForm Noncommercial 1.0.0 &middot; Copyright 2026 magmacrunch media</p>
+  </div>
+
+  <div class="src-note">
+    <div class="src-note-box">
+      <div class="src-note-label">// source access //</div>
+      <p>magma-c is developed in-house and its source is not public. For source access, licensing, or anything else, email
+        <a href="mailto:info@magmacrunch.com?subject=magma-c">info@magmacrunch.com</a>.</p>
+    </div>
+  </div>
+
+  <footer>
+      &copy; 2026 <span>magmacrunch media</span>
+  </footer>
+
+  <script src="player/page.js?v=f3fb345d"></script>
+  <script src="../../nav.js?v=b4c0b7d1"></script>
+</body>
+</html>

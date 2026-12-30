@@ -186,7 +186,7 @@
     "c": "page",
     "u": "/ware/dev/index.html",
     "d": "game engines, a scripting language, & the shared platform under the apps",
-    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, a scripting language, & the shared platform under the apps // game engines // adenosine game engine collection for the magmacrunch web arcade JavaScript npm daffodil heightfield terrain engine: real-world landscape at 1:1 C ▶ hologram optics-first 3D engine with a spectral ray tracer C gerridae draws the solid things in hologram's scenes C tunacan pixel-art game engine with its level editor built in C browser lithosphere typesetting engine: justified, hyphenated game text that reflows live C ..."
+    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, a scripting language, & the shared platform under the apps // game engines // adenosine game engine collection for the magmacrunch web arcade TypeScript npm browser daffodil heightfield terrain engine: real-world landscape at 1:1 C desktop browser hologram optics-first 3D engine with a spectral ray tracer C desktop browser gerridae draws the solid things in hologram's scenes C desktop tunacan pixel-art game engine with its level editor built in C desktop browser Wii lithosphere typesetting en..."
   },
   {
     "t": "educational · ware · magmacrunch media",
@@ -2065,11 +2065,25 @@
     "b": "lithosphere · magmacrunch media home › ware › developer tools › lithosphere lithosphere a typesetting engine for game text Line breaking for the words inside a game: dialogue boxes, signs, item descriptions. Instead of filling one line at a time, it looks at the whole paragraph before deciding where each line ends, so the spaces between words come out more even. It is made for pixel fonts, and it is quick enough to re-flow the text whenever a box changes size. Very early: it started on 2026-10-22. Its first user is the dialogue box in tunacan, our game engine, which the Grocery Harrison game i..."
   },
   {
+    "t": "magma-c · magmacrunch media",
+    "c": "tool",
+    "u": "/ware/magma-c/",
+    "d": "C code our game engines share: readers for sound, music, picture and model files, and two music players, one of which you can hear on this page",
+    "b": "magma-c · magmacrunch media home › ware › developer tools › magma-c magma-c the C our game engines share Our game engines that are written in C often need to read the same kinds of file: sounds, music, pictures, 3D models. magma-c is where that code is kept, so it is written once. Five engines use it so far. It can also play music. Press play below, and the same C our Wii engine plays songs with makes the sound in your browser. the technical version Six C99 headers with no library to build, no memory allocation and no file access. Each engine keeps an identical copy of the ones it uses, and it..."
+  },
+  {
     "t": "magma-kit · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-kit/",
     "d": "the shared half of the magmacrunch desktop apps: runtime modules, a Tauri crate, a project template and the tooling that keeps nine apps in step",
     "b": "magma-kit · magmacrunch media home › ware › developer tools › magma-kit magma-kit the shared half of the magmacrunch desktop apps The shared parts of magmacrunch's desktop apps, like SPRITE//FORGE and DECK//PRESS: what every app needs that has nothing to do with what it's for, such as menus, undo, settings, keyboard shortcuts, colour themes and crash logs. Every app gets an identical copy, so they all behave the same way. the technical version Everything a magmacrunch desktop app needs that has nothing to do with what the app is for: crash logging, the bridge to the native side, keyboard short..."
+  },
+  {
+    "t": "magma-py · magmacrunch media",
+    "c": "tool",
+    "u": "/ware/magma-py/",
+    "d": "Python code our terminal games and texastoast share: drawing in text characters, scenes, a game loop, menus and high scores",
+    "b": "magma-py · magmacrunch media home › ware › developer tools › magma-py magma-py the Python our terminal games share Our Python games run in a terminal window and draw everything with text characters. magma-py is the code underneath them: it draws the screen, keeps time, reads the keys and saves the high scores. magmacrunch , our terminal arcade, and texastoast , our Python role-playing engine, are both built on it. the technical version A pure-Python package for 3.10 and up. The core needs only the standard library. Running a game in a real terminal adds Textual and Rich, and the online parts a..."
   },
   {
     "t": "magmacrunch · magmacrunch media",
