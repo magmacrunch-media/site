@@ -4,13 +4,13 @@
     "c": "page",
     "u": "/index.html",
     "d": "An independent record label and creative collective. Music, film, video games, web tools, writing, and an archive of the people who made them.",
-    "b": "magmacrunch media magmacrunch media logo by Izaak Thompson est. 2023 sometimes it's quite melodious; other times it's noise magmacrunch media is an independent record label and creative collective, founded in 2023. We release our own music, films, video games, web tools and writing, and we keep an archive of the people who made them. More about us . music releases & jukebox visual film & collage archive who played what arcade play in your browser press writing & research ware games, apps & engines about us · guestbook · join the email list"
+    "b": "magmacrunch media magmacrunch media logo by Izaak Thompson est. 2023 sometimes it's quite melodious; other times it's noise magmacrunch media is an independent record label and creative collective, founded in 2023. We release our own music, films, video games, web tools and writing, and we keep an archive of the people who made them. More about us . music releases & jukebox visual film & collage archive who played what arcade play in your browser press writing & research ware games, apps & engines what's new The Mockingbird , a new release from Jon McCoy board and card games have their own roo..."
   },
   {
     "t": "about · magmacrunch media",
     "c": "page",
     "u": "/home/about.html",
-    "d": "magmacrunch media",
+    "d": "magmacrunch media is a record label and creative collective, since 2023: music, film, video games, web tools and writing.",
     "b": "about · magmacrunch media home › about about magmacrunch media, since 2023 \"sometimes it's quite melodious; other times it's noise\" magmacrunch media is a record label and creative collective based in the United States (and beyond) that produces music, film, video games, web tools, writing, and more. Starting as YouTube channel in early 2023, the label began distributing music , new and old, to streaming platforms and online stores in mid 2024. The publishing arm magmacrunch music followed in 2025, and by 2026, the creation of this website led to the collective developing video games for the m..."
   },
   {
@@ -172,7 +172,7 @@
     "c": "page",
     "u": "/ware/index.html",
     "d": "software · creative utilities & developer tools",
-    "b": "ware · magmacrunch media home › ware ware software · creative utilities & developer tools video games games for the browser, the terminal, the Wii, iPhone and Android ▶ educational physics apps for learning and the lab ▶ creative utilities browser-based tools for art, media & image processing ▶ developer tools game engines, scripting language, C API reference & memory course ▶"
+    "b": "ware · magmacrunch media home › ware ware software · creative utilities & developer tools video games games for the browser, the terminal, the Wii, iPhone and Android ▶ educational physics apps for learning and the lab ▶ creative utilities browser-based tools for art, media & image processing ▶ developer tools game engines, a scripting language, & the shared platform under the apps ▶"
   },
   {
     "t": "creative utilities · ware · magmacrunch media",
@@ -185,8 +185,8 @@
     "t": "developer tools · ware · magmacrunch media",
     "c": "page",
     "u": "/ware/dev/index.html",
-    "d": "game engines, scripting language, & memory course",
-    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, scripting language, & educational tools // game engines // adenosine game engine collection for the magmacrunch web arcade JavaScript npm ▶ daffodil heightfield terrain engine: real-world landscape at 1:1 C ▶ hologram optics-first 3D engine with a spectral ray tracer C ▶ gerridae draws the solid things in hologram's scenes C new ▶ tunacan pixel-art game engine with its level editor built in C browser new ▶ lithosphere typesetting engine: justified, hyphenated game text that reflows live C bro..."
+    "d": "game engines, a scripting language, & the shared platform under the apps",
+    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, a scripting language, & the shared platform under the apps // game engines // adenosine game engine collection for the magmacrunch web arcade JavaScript npm daffodil heightfield terrain engine: real-world landscape at 1:1 C ▶ hologram optics-first 3D engine with a spectral ray tracer C gerridae draws the solid things in hologram's scenes C tunacan pixel-art game engine with its level editor built in C browser lithosphere typesetting engine: justified, hyphenated game text that reflows live C ..."
   },
   {
     "t": "educational · ware · magmacrunch media",
@@ -1718,77 +1718,77 @@
     "t": "Chess · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/chess/",
-    "d": "Board Game",
+    "d": "Chess, cream soda edition. Play against the computer at a difficulty you choose, with algebraic notation.",
     "b": ""
   },
   {
     "t": "Checkers · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/checkers/",
-    "d": "Board Game",
+    "d": "Checkers on a green phosphor terminal. Play against the computer, with mandatory jumps and king promotion.",
     "b": ""
   },
   {
     "t": "Backgammon · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/backgammon/",
-    "d": "Board Game",
+    "d": "Backgammon, blue screen edition. Play against the computer, with the doubling cube.",
     "b": ""
   },
   {
     "t": "Parchis · arcade · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/parchisi/",
-    "d": "Board Game",
+    "d": "Parchís, the Spanish board game, online for two to four players.",
     "b": ""
   },
   {
     "t": "Chinese Checkers · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/chinese-checkers/",
-    "d": "Board Game",
+    "d": "Chinese checkers on an 8-bit screen, for two to six players, with computer opponents.",
     "b": ""
   },
   {
     "t": "Solitaire · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/solitaire/",
-    "d": "Card Game",
+    "d": "Klondike solitaire. Draw three, timed scoring and a top 10 leaderboard.",
     "b": ""
   },
   {
     "t": "Cribbage · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/cribbage/",
-    "d": "Card Game",
+    "d": "Cribbage, the classic card game. First to 121 points wins: pegging, hands and the crib.",
     "b": ""
   },
   {
     "t": "Scandinavian Stud",
     "c": "arcade",
     "u": "/arcade/scandinavian-stud/",
-    "d": "Card Game",
+    "d": "Five-card stud poker, played in Swedish, with four-card straights and flushes.",
     "b": ""
   },
   {
     "t": "Texas Hold'Em Lava Dome",
     "c": "arcade",
     "u": "/arcade/solitaire_THLD/",
-    "d": "Card Game",
+    "d": "The world's most social card game, played completely alone. Your only opponent is the dome.",
     "b": ""
   },
   {
     "t": "French Tarot · magmacrunch media",
     "c": "arcade",
     "u": "/arcade/tarot/",
-    "d": "Card Game",
+    "d": "French Tarot, the classic trick-taking card game, with bidding and the 78-card deck.",
     "b": ""
   },
   {
     "t": "2^N",
     "c": "arcade",
     "u": "/arcade/2^N/",
-    "d": "Puzzle Game",
+    "d": "Slide and merge tiles, 2048 style, and choose your own target: 2^N.",
     "b": ""
   },
   {
@@ -1802,42 +1802,35 @@
     "t": "15 PUZZLE",
     "c": "arcade",
     "u": "/arcade/fifteen-puzzle/",
-    "d": "Puzzle Game",
+    "d": "The classic sliding tile puzzle, from 3×3 to 6×6. Fewer moves is better.",
     "b": ""
   },
   {
     "t": "THREES",
     "c": "arcade",
     "u": "/arcade/threes/",
-    "d": "Puzzle Game",
+    "d": "Slide every tile. 1 + 2 = 3, then same plus same.",
     "b": ""
   },
   {
     "t": "KLOTSKI",
     "c": "arcade",
     "u": "/arcade/klotski/",
-    "d": "Puzzle Game",
+    "d": "Klotski, the classic Chinese sliding block puzzle. Slide the general to the exit.",
     "b": ""
   },
   {
     "t": "NELIKKO · Helsinki 1989",
     "c": "arcade",
     "u": "/arcade/nelikko/",
-    "d": "Puzzle Game",
+    "d": "The falling-block puzzle as Finland invented it, Helsinki 1989. Clear lines and don't let them reach the top.",
     "b": ""
   },
   {
     "t": "MOONLIGHT DRIFT",
     "c": "arcade",
     "u": "/arcade/moonlight-drift/",
-    "d": "Action Game",
-    "b": ""
-  },
-  {
-    "t": "SORRY!",
-    "c": "arcade",
-    "u": "/arcade/SORRY/",
-    "d": "Game",
+    "d": "A cave flyer. Hold to rise, let go to fall, and dodge the obstacles.",
     "b": ""
   },
   {
@@ -1859,13 +1852,6 @@
     "c": "arcade",
     "u": "/arcade/caldera/",
     "d": "Climb a volcanic vent ahead of rising magma. Speed is height: run, rebound off the walls and skip floors to keep a CRUNCH chain alive.",
-    "b": ""
-  },
-  {
-    "t": "Aggravation · arcade · magmacrunch media",
-    "c": "arcade",
-    "u": "/arcade/aggravation/",
-    "d": "Board Game",
     "b": ""
   },
   {
@@ -1964,7 +1950,7 @@
     "c": "tool",
     "u": "/ware/block-island-simulator/",
     "d": "the real Block Island at 1:1, built from lidar, to walk, sail and drive. in development",
-    "b": "block island simulator · magmacrunch media home › ware › video games › block island simulator BLOCK ISLAND SIMULATOR the real island 1:1 · in development Block Island, Rhode Island, simulated at a 1:1 scale from lindar data from the US Geological Survey. The island is 10 km², with 3,240 buildings, two lighthouses, 16 km of roads and 9.6 km of trails. Online multiplayer lets you explore the island cooperatively and play mini games within the simulation. // on the island // Twin Maples, above Trims Pond Southeast Light, on the Mohegan Bluffs Old Harbor at sundown the marina on Great Salt Pond Ma..."
+    "b": "block island simulator · magmacrunch media home › ware › video games › block island simulator BLOCK ISLAND SIMULATOR the real island 1:1 · in development Block Island, Rhode Island, simulated at a 1:1 scale from lindar data from the US Geological Survey. The island is 10 km², with 3,240 buildings, two lighthouses, 16 km of roads and 9.6 km of trails. Online multiplayer lets you explore the island cooperatively and play mini games within the simulation. CHECKING THE MULTIPLAYER SERVER... // on the island // Twin Maples, above Trims Pond Southeast Light, on the Mohegan Bluffs Old Harbor at sundo..."
   },
   {
     "t": "caldera crunch · magmacrunch media",
@@ -2020,7 +2006,7 @@
     "c": "tool",
     "u": "/ware/games/",
     "d": "games for the browser, the terminal, the Wii, iPhone and Android",
-    "b": "video games · ware · magmacrunch media home › ware › video games video games a page for each, with every way to play it browser play it now Wii on its way in development still being worked on // originals // George Boole Has Entered the Chat logic-gate puzzle browser terminal Wii iPhone & iPad ▶ Moonlight Drift cave flyer browser terminal Wii iPhone & iPad ▶ Texas Hold'Em Lava Dome solo poker browser terminal Wii ▶ The Jovian Humanitarian Conflict on-rails shooter in development browser terminal Wii ▶ makemecookies!x4 cookie factory browser Wii iPhone ▶ Caldera Crunch vertical climber browser ..."
+    "b": "video games · ware · magmacrunch media home › ware › video games video games a page for each, with every way to play it browser play it now Wii on its way in development still being worked on // originals // George Boole Has Entered the Chat logic-gate puzzle browser terminal Wii iPhone & iPad Android ▶ Moonlight Drift cave flyer browser terminal Wii iPhone & iPad Android ▶ Texas Hold'Em Lava Dome solo poker browser terminal Wii iPhone & iPad Android ▶ The Jovian Humanitarian Conflict on-rails shooter in development browser terminal Wii ▶ makemecookies!x4 cookie factory browser Wii iPhone Andr..."
   },
   {
     "t": "george boole has entered the chat · magmacrunch media",
@@ -2049,6 +2035,13 @@
     "u": "/ware/hologram/",
     "d": "optics-first 3D game engine: a spectral ray tracer where light obeys physics",
     "b": "hologram · magmacrunch media home › ware › developer tools › hologram hologram an optics-first 3D game engine: a spectral ray tracer where light obeys physics v0.1.0 PolyForm Noncommercial C99 + HLSL/GLSL/MSL A game engine for worlds made of glass, mirrors and lenses. It works out what light really does, bending, reflecting and splitting into colours, instead of faking it, and draws the result in real time. the technical version An optics-first 3D game engine: a real-time spectral ray tracer in C99, built for games made of glass, mirrors and lenses. The public C API is documented module by mod..."
+  },
+  {
+    "t": "homebrew tap · magmacrunch media",
+    "c": "tool",
+    "u": "/ware/homebrew-tap/",
+    "d": "install magmascript, texastoast and the terminal arcade on a Mac with Homebrew",
+    "b": "homebrew tap · magmacrunch media home › ware › developer tools › homebrew tap homebrew tap install the magmacrunch terminal tools on a Mac with Homebrew Homebrew installs software from the terminal on a Mac. A tap is a list of extra software Homebrew can install but does not carry itself. This one holds three magmacrunch tools. github contact // on tap // magmascript texastoast magmacrunch Pull a tap to see how to install it. magmascript a Python-inspired mini language for magmacrunch infrastructure texastoast a Python engine for small role-playing games magmacrunch the terminal arcade: every ..."
   },
   {
     "t": "hypnopompia · magmacrunch media",
@@ -2174,7 +2167,7 @@
     "c": "tool",
     "u": "/ware/texastoast/",
     "d": "Python RPG engine with I2C hardware abstraction for magmacrunch game systems",
-    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.12.1 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It is finished and kept working, rather than used for new games: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A tkinter-based 2D game engine by magmacrunch media, inspired by ..."
+    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.15.2 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
   },
   {
     "t": "tunacan · magmacrunch media",
