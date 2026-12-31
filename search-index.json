@@ -186,7 +186,7 @@
     "c": "page",
     "u": "/ware/dev/index.html",
     "d": "game engines, a scripting language, & the shared platform under the apps",
-    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, a scripting language, & the shared platform under the apps // game engines // adenosine game engine collection for the magmacrunch web arcade TypeScript npm browser daffodil heightfield terrain engine: real-world landscape at 1:1 C desktop browser hologram optics-first 3D engine with a spectral ray tracer C desktop browser gerridae draws the solid things in hologram's scenes C desktop tunacan pixel-art game engine with its level editor built in C desktop browser Wii lithosphere typesetting en..."
+    "b": "developer tools · ware · magmacrunch media home › ware › developer tools developer tools game engines, a scripting language, & the shared platform under the apps // game engines // adenosine game engine collection for the magmacrunch web arcade TypeScript npm browser daffodil heightfield terrain engine: real-world landscape at 1:1 v0.1.0-dev C desktop browser hologram optics-first 3D engine with a spectral ray tracer v0.2.0 C desktop browser gerridae draws the solid things in hologram's scenes v0.0.1 C desktop tunacan pixel-art game engine with its level editor built in v0.0.1 C desktop browse..."
   },
   {
     "t": "educational · ware · magmacrunch media",
@@ -2082,8 +2082,8 @@
     "t": "magma-py · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-py/",
-    "d": "Python code our terminal games and texastoast share: drawing in text characters, scenes, a game loop, menus and high scores",
-    "b": "magma-py · magmacrunch media home › ware › developer tools › magma-py magma-py the Python our terminal games share v0.3.3 Our Python games run in a terminal window and draw everything with text characters. magma-py is the code underneath them: it draws the screen, keeps time, reads the keys and saves the high scores. magmacrunch , our terminal arcade, and texastoast , our Python role-playing engine, are both built on it. the technical version A pure-Python package for 3.10 and up. The core needs only the standard library. Running a game in a real terminal adds Textual and Rich, and the online ..."
+    "d": "Python code our games share: a game loop, scenes, menus, drawing in text characters and high scores",
+    "b": "magma-py · magmacrunch media home › ware › developer tools › magma-py magma-py the Python our games share v0.3.3 Most of our Python games run in a terminal and draw everything with text characters. magma-py is the code underneath them: it draws the screen, keeps time, reads the keys and saves the high scores. magmacrunch , our terminal arcade, and texastoast , our Python role-playing engine, are both built on it. texastoast can also open a window of its own, and those games use the same loop, scenes and menus. The window, sound and controller code stays in texastoast. the technical version A p..."
   },
   {
     "t": "magmacrunch · magmacrunch media",
@@ -2181,7 +2181,7 @@
     "c": "tool",
     "u": "/ware/texastoast/",
     "d": "Python RPG engine with I2C hardware abstraction for magmacrunch game systems",
-    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.16.0 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
+    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.18.0 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
   },
   {
     "t": "tunacan · magmacrunch media",
