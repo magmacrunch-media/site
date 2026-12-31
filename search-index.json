@@ -2020,7 +2020,7 @@
     "c": "tool",
     "u": "/ware/gerridae/",
     "d": "draws the solid things in hologram's scenes, combined pixel by pixel",
-    "b": "gerridae · magmacrunch media home › ware › developer tools › gerridae gerridae draws the solid things in hologram's scenes, combined pixel by pixel v0.0.1 PolyForm Noncommercial C99 + HLSL early: m1 The other half of hologram. hologram draws the things light has to be exactly right on, like glass and mirrors; gerridae draws everything else, like rooms and furniture, and the two pictures are combined pixel by pixel. the technical version Meshes rasterized beside hologram ’s ray tracer and composited by depth. hologram traces what light has to be right on, glass, mirrors, gratings, polarizers an..."
+    "b": "gerridae · magmacrunch media home › ware › developer tools › gerridae gerridae draws the solid things in hologram's scenes, combined pixel by pixel v0.0.1 PolyForm Noncommercial C99 + HLSL/GLSL/MSL early: m3 The other half of hologram. hologram draws the things light has to be exactly right on, like glass and mirrors; gerridae draws everything else, like rooms and furniture, and the two pictures are combined pixel by pixel. the technical version Meshes rasterized beside hologram ’s ray tracer and composited by depth. hologram traces what light has to be right on, glass, mirrors, gratings, pola..."
   },
   {
     "t": "gratinglab · magmacrunch media",
@@ -2034,7 +2034,7 @@
     "c": "tool",
     "u": "/ware/hologram/",
     "d": "optics-first 3D game engine: a spectral ray tracer where light obeys physics",
-    "b": "hologram · magmacrunch media home › ware › developer tools › hologram hologram an optics-first 3D game engine: a spectral ray tracer where light obeys physics v0.1.0 PolyForm Noncommercial C99 + HLSL/GLSL/MSL A game engine for worlds made of glass, mirrors and lenses. It works out what light really does, bending, reflecting and splitting into colours, instead of faking it, and draws the result in real time. the technical version An optics-first 3D game engine: a real-time spectral ray tracer in C99, built for games made of glass, mirrors and lenses. The public C API is documented module by mod..."
+    "b": "hologram · magmacrunch media home › ware › developer tools › hologram hologram an optics-first 3D game engine: a spectral ray tracer where light obeys physics v0.2.0 PolyForm Noncommercial C99 + HLSL/GLSL/MSL A game engine for worlds made of glass, mirrors and lenses. It works out what light really does, bending, reflecting and splitting into colours, instead of faking it, and draws the result in real time. the technical version An optics-first 3D game engine: a real-time spectral ray tracer in C99, built for games made of glass, mirrors and lenses. The public C API is documented module by mod..."
   },
   {
     "t": "homebrew tap · magmacrunch media",
@@ -2048,7 +2048,7 @@
     "c": "tool",
     "u": "/ware/hypnopompia/",
     "d": "the iOS and Android shell for magmacrunch arcade games: Game Center plugin, bundle pipeline, store tooling",
-    "b": "hypnopompia · magmacrunch media home › ware › developer tools › hypnopompia hypnopompia the iOS and Android shell for magmacrunch arcade games The shared parts that turn a magmacrunch web game into an App Store app, and into an Android one: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own. the technical version Everything an App Store build of a magmacrunch game needs that has nothing to do with the game: the Capacitor and Xcode project, a native Game Center plugin, the ..."
+    "b": "hypnopompia · magmacrunch media home › ware › developer tools › hypnopompia hypnopompia the iOS and Android shell for magmacrunch arcade games v0.1.0 The shared parts that turn a magmacrunch web game into an App Store app, and into an Android one: the app itself, Game Center leaderboards and achievements, and the tools for testing and for the store listing. None of any game's rules are in here; each game keeps its own. the technical version Everything an App Store build of a magmacrunch game needs that has nothing to do with the game: the Capacitor and Xcode project, a native Game Center plugi..."
   },
   {
     "t": "the jovian humanitarian conflict · magmacrunch media",
@@ -2062,49 +2062,49 @@
     "c": "tool",
     "u": "/ware/lithosphere/",
     "d": "a typesetting engine for game text: Knuth-Plass line breaking on a pixel grid, live on the web, the desktop and the Wii",
-    "b": "lithosphere · magmacrunch media home › ware › developer tools › lithosphere lithosphere a typesetting engine for game text Line breaking for the words inside a game: dialogue boxes, signs, item descriptions. Instead of filling one line at a time, it looks at the whole paragraph before deciding where each line ends, so the spaces between words come out more even. It is made for pixel fonts, and it is quick enough to re-flow the text whenever a box changes size. Very early: it started on 2026-10-22. Its first user is the dialogue box in tunacan, our game engine, which the Grocery Harrison game i..."
+    "b": "lithosphere · magmacrunch media home › ware › developer tools › lithosphere lithosphere a typesetting engine for game text v0.0.1 Line breaking for the words inside a game: dialogue boxes, signs, item descriptions. Instead of filling one line at a time, it looks at the whole paragraph before deciding where each line ends, so the spaces between words come out more even. It is made for pixel fonts, and it is quick enough to re-flow the text whenever a box changes size. Very early: it started on 2026-10-22. Its first user is the dialogue box in tunacan, our game engine, which the Grocery Harrison..."
   },
   {
     "t": "magma-c · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-c/",
     "d": "C code our game engines share: readers for sound, music, picture and model files, and two music players, one of which you can hear on this page",
-    "b": "magma-c · magmacrunch media home › ware › developer tools › magma-c magma-c the C our game engines share Our game engines that are written in C often need to read the same kinds of file: sounds, music, pictures, 3D models. magma-c is where that code is kept, so it is written once. Five engines use it so far. It can also play music. Press play below, and the same C our Wii engine plays songs with makes the sound in your browser. the technical version Six C99 headers with no library to build, no memory allocation and no file access. Each engine keeps an identical copy of the ones it uses, and it..."
+    "b": "magma-c · magmacrunch media home › ware › developer tools › magma-c magma-c the C our game engines share v0.10.0 Our game engines that are written in C often need to read the same kinds of file: sounds, music, pictures, 3D models. magma-c is where that code is kept, so it is written once. Five engines use it so far. It can also play music. Press play below, and the same C our Wii engine plays songs with makes the sound in your browser. the technical version Six C99 headers with no library to build, no memory allocation and no file access. Each engine keeps an identical copy of the ones it uses..."
   },
   {
     "t": "magma-kit · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-kit/",
     "d": "the shared half of the magmacrunch desktop apps: runtime modules, a Tauri crate, a project template and the tooling that keeps nine apps in step",
-    "b": "magma-kit · magmacrunch media home › ware › developer tools › magma-kit magma-kit the shared half of the magmacrunch desktop apps The shared parts of magmacrunch's desktop apps, like SPRITE//FORGE and DECK//PRESS: what every app needs that has nothing to do with what it's for, such as menus, undo, settings, keyboard shortcuts, colour themes and crash logs. Every app gets an identical copy, so they all behave the same way. the technical version Everything a magmacrunch desktop app needs that has nothing to do with what the app is for: crash logging, the bridge to the native side, keyboard short..."
+    "b": "magma-kit · magmacrunch media home › ware › developer tools › magma-kit magma-kit the shared half of the magmacrunch desktop apps v0.13.1 The shared parts of magmacrunch's desktop apps, like SPRITE//FORGE and DECK//PRESS: what every app needs that has nothing to do with what it's for, such as menus, undo, settings, keyboard shortcuts, colour themes and crash logs. Every app gets an identical copy, so they all behave the same way. the technical version Everything a magmacrunch desktop app needs that has nothing to do with what the app is for: crash logging, the bridge to the native side, keyboa..."
   },
   {
     "t": "magma-py · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-py/",
     "d": "Python code our terminal games and texastoast share: drawing in text characters, scenes, a game loop, menus and high scores",
-    "b": "magma-py · magmacrunch media home › ware › developer tools › magma-py magma-py the Python our terminal games share Our Python games run in a terminal window and draw everything with text characters. magma-py is the code underneath them: it draws the screen, keeps time, reads the keys and saves the high scores. magmacrunch , our terminal arcade, and texastoast , our Python role-playing engine, are both built on it. the technical version A pure-Python package for 3.10 and up. The core needs only the standard library. Running a game in a real terminal adds Textual and Rich, and the online parts a..."
+    "b": "magma-py · magmacrunch media home › ware › developer tools › magma-py magma-py the Python our terminal games share v0.3.3 Our Python games run in a terminal window and draw everything with text characters. magma-py is the code underneath them: it draws the screen, keeps time, reads the keys and saves the high scores. magmacrunch , our terminal arcade, and texastoast , our Python role-playing engine, are both built on it. the technical version A pure-Python package for 3.10 and up. The core needs only the standard library. Running a game in a real terminal adds Textual and Rich, and the online ..."
   },
   {
     "t": "magmacrunch · magmacrunch media",
     "c": "tool",
     "u": "/ware/magmacrunch/",
     "d": "the terminal arcade, and the Python engine its cabinets run on",
-    "b": "magmacrunch · magmacrunch media home › ware › developer tools › magmacrunch magmacrunch the terminal arcade, and the Python engine its cabinets run on v0.14.0 PolyForm Noncommercial Python 3.10+ 16 cabinets An arcade that runs in a terminal window. Type one command and choose from a menu of games drawn in text characters. Each game is its own package, and installing one adds it to the menu. the technical version A terminal arcade by magmacrunch media: one command, a menu of every cabinet installed on the machine, and the Python engine those cabinets run on. The arcade and each cabinet are pure..."
+    "b": "magmacrunch · magmacrunch media home › ware › developer tools › magmacrunch magmacrunch the terminal arcade, and the Python engine its cabinets run on v1.1.0 PolyForm Noncommercial Python 3.10+ 18 cabinets An arcade that runs in a terminal window. Type one command and choose from a menu of games drawn in text characters. Each game is its own package, and installing one adds it to the menu. the technical version A terminal arcade by magmacrunch media: one command, a menu of every cabinet installed on the machine, and the Python engine those cabinets run on. The arcade and each cabinet are pure-..."
   },
   {
     "t": "magmascript · magmacrunch media",
     "c": "tool",
     "u": "/ware/magmascript/",
     "d": "a Python-inspired mini language for magmacrunch infrastructure",
-    "b": "magmascript · magmacrunch media home › ware › developer tools › magmascript magmascript a Python-inspired mini language for magmacrunch infrastructure A small programming language, similar to Python, for short scripts that also control things: servers, GitHub, the arcade's high scores. Try it in your browser in the playground, which has fourteen examples, or install it. the technical version A Python-inspired mini scripting language by magmacrunch media. Write .mgs scripts that combine general-purpose programming with infrastructure automation via the domain bridge. Tree-walk interpreter, no c..."
+    "b": "magmascript · magmacrunch media home › ware › developer tools › magmascript magmascript a Python-inspired mini language for magmacrunch infrastructure v4.4.0 A small programming language, similar to Python, for short scripts that also control things: servers, GitHub, the arcade's high scores. Try it in your browser in the playground, which has fourteen examples, or install it. the technical version A Python-inspired mini scripting language by magmacrunch media. Write .mgs scripts that combine general-purpose programming with infrastructure automation via the domain bridge. Tree-walk interprete..."
   },
   {
     "t": "magnolia · magmacrunch media",
     "c": "tool",
     "u": "/ware/magnolia/",
     "d": "lightweight C engine for Wii homebrew score-attack games",
-    "b": "magnolia · magmacrunch media home › ware › developer tools › magnolia magnolia lightweight C engine for Wii homebrew games The engine behind the Wii versions of magmacrunch's games, which run as homebrew, the Wii's unofficial software. It does everything a game needs apart from the game itself: starting up, reading the Wii remotes, drawing, sound, high scores and the menus, so each game only has to say how it plays. the technical version A lightweight C engine for Wii homebrew by magmacrunch media. It handles initialization, input, rendering, scoring, audio, and the game state shell, so you on..."
+    "b": "magnolia · magmacrunch media home › ware › developer tools › magnolia magnolia lightweight C engine for Wii homebrew games v0.3.0 The engine behind the Wii versions of magmacrunch's games, which run as homebrew, the Wii's unofficial software. It does everything a game needs apart from the game itself: starting up, reading the Wii remotes, drawing, sound, high scores and the menus, so each game only has to say how it plays. the technical version A lightweight C engine for Wii homebrew by magmacrunch media. It handles initialization, input, rendering, scoring, audio, and the game state shell, so..."
   },
   {
     "t": "makemecookies! · magmacrunch media",
@@ -2181,7 +2181,7 @@
     "c": "tool",
     "u": "/ware/texastoast/",
     "d": "Python RPG engine with I2C hardware abstraction for magmacrunch game systems",
-    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.15.2 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
+    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.16.0 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
   },
   {
     "t": "tunacan · magmacrunch media",
