@@ -2181,7 +2181,7 @@
     "c": "tool",
     "u": "/ware/texastoast/",
     "d": "Python RPG engine with I2C hardware abstraction for magmacrunch game systems",
-    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.18.0 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. the technical version A 2D game engine by magmacrunch media, inspired by adenosine a..."
+    "b": "texastoast · magmacrunch media home › ware › developer tools › texastoast texastoast Python RPG engine with I2C hardware abstraction for magmacrunch game systems v0.18.0 PolyForm Noncommercial 1.0.0 Python 3.10+ A Python engine for small role-playing games, the same kind adenosine makes for the web. You can play four examples in your browser in the playground. It still gets small additions, but it is not where new games start: magmacrunch's newer games are built on its C engines, such as magnolia and daffodil. Its games run in a window or a terminal. Either way, the loop, scenes, menus and hig..."
   },
   {
     "t": "tunacan · magmacrunch media",
