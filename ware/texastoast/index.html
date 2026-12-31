@@ -41,7 +41,7 @@
     <h1>texastoast</h1>
     <p class="tagline">Python RPG engine with I2C hardware abstraction for magmacrunch game systems</p>
     <div class="badges">
-      <span class="badge">v0.15.2</span>
+      <span class="badge">v0.16.0</span>
       <span class="badge">PolyForm Noncommercial 1.0.0</span>
       <span class="badge">Python 3.10+</span>
     </div>
@@ -108,7 +108,7 @@
       </div>
       <div class="feat-item">
         <strong>terminal host</strong>
-        <span>The same game code runs in a terminal with no display, over SSH or on a Pi with no desktop</span>
+        <span>The same game code runs in a terminal with no display, over SSH or on a Pi with no desktop; it repaints only the rows that changed</span>
       </div>
       <div class="feat-item">
         <strong>camera</strong>
@@ -161,7 +161,8 @@
     <pre><code>pip install texastoast</code></pre>
     <p class="about-note">
       optional extras: <code>[sprites]</code> for Pillow sprite sheets, <code>[hardware]</code> for I2C,
-      <code>[audio]</code> for a real sound mixer, <code>[tui]</code> for the terminal host
+      <code>[audio]</code> for a real sound mixer, <code>[tui]</code> for the terminal host,
+      <code>[online]</code> for the WebSocket client
     </p>
 
     <h3>quick start</h3>
