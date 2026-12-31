@@ -92,7 +92,7 @@
     <div class="feat-grid">
       <div class="feat-item">
         <strong>game loop</strong>
-        <span>Frame-rate independent, dt-clamped, gives up on a broken frame instead of spinning; an optional readout prints frame rate and where each frame's time went</span>
+        <span>Frame-rate independent, dt-clamped, gives up on a broken frame instead of spinning; a game can skip drawing a frame where nothing changed; an optional readout prints frame rate and where each frame's time went</span>
       </div>
       <div class="feat-item">
         <strong>tile maps</strong>
@@ -108,7 +108,7 @@
       </div>
       <div class="feat-item">
         <strong>terminal host</strong>
-        <span>The same game code runs in a terminal with no display, over SSH or on a Pi with no desktop; it repaints only the rows that changed</span>
+        <span>The same game code runs in a terminal with no display, over SSH or on a Pi with no desktop; it repaints only the rows that changed, and draws characters the terminal cannot show as plain ones</span>
       </div>
       <div class="feat-item">
         <strong>camera</strong>
@@ -131,6 +131,14 @@
         <span>Join by button press, hotplug handling, and a returning controller reclaims its own seat</span>
       </div>
       <div class="feat-item">
+        <strong>high scores</strong>
+        <span>A table per game kept on disk, highest first, or lowest first for games scored in moves or seconds</span>
+      </div>
+      <div class="feat-item">
+        <strong>online play</strong>
+        <span>A WebSocket client the frame loop polls, so waiting on the network never holds up a frame</span>
+      </div>
+      <div class="feat-item">
         <strong>audio</strong>
         <span>Degrades from a real mixer to the platform player to silence; a machine with no audio runs the same game</span>
       </div>
@@ -148,7 +156,7 @@
       </div>
       <div class="feat-item">
         <strong>tools</strong>
-        <span>A tkinter map editor ships with the repo; the controller bench installs as texastoast-bench</span>
+        <span>A tkinter map editor ships with the repo; the controller bench installs as texastoast-bench; a test helper plays a terminal game from a test and reads the screen back</span>
       </div>
     </div>
   </div>
