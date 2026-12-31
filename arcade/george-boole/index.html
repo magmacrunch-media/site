@@ -39,8 +39,8 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
     <link rel="stylesheet" href="css/container.css?v=7f2d75b1">
     <link rel="stylesheet" href="css/game.css?v=7cd69286">
     <link rel="stylesheet" href="css/modal-title.css?v=f57077c3">
-    <link rel="stylesheet" href="css/modal-lore.css?v=fc90e896">
-    <link rel="stylesheet" href="css/modal-difficulty.css?v=3d2a750d">
+    <link rel="stylesheet" href="css/modal-lore.css?v=c529383c">
+    <link rel="stylesheet" href="css/modal-difficulty.css?v=46ce8245">
     <link rel="stylesheet" href="css/modal-scoreboard.css?v=211e4241">
     <link rel="stylesheet" href="css/modal-settings.css?v=d17dc9ed">
     <link rel="stylesheet" href="css/modal-rules.css?v=cca8506f">
@@ -135,7 +135,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             </div>
             
             <div class="controls">
-                <button id="toggleMenu">menu</button>
+                <button id="toggleMenu"><span class="ui-arrow">&larr;</span> modes</button>
                 <button id="toggleScoreboard">scores</button>
                 <button id="newGame">new game</button>
                 <button id="toggleSettings">settings</button>
@@ -236,13 +236,38 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
         <div class="lore-content">
             <div class="menu-primary is-solo">
                 <button class="menu-btn menu-play" id="loreContinue" type="button">
-                    <span class="menu-btn-label">PLAY</span>
-                    <span class="menu-btn-sub">pick a mode</span>
+                    <span class="menu-btn-label"><span class="ui-arrow">&larr;</span> <span id="loreContinueLabel">BACK TO GAME</span></span>
                 </button>
             </div>
 
+            <div class="menu-modes" id="menuModes">
+                <h3 class="menu-title">SELECT YOUR MODE</h3>
+
+                <button class="menu-mode classic-mode" id="modeClassic" type="button">
+                    <span class="menu-mode-art" aria-hidden="true"><b>5</b><b class="art-gate">&oplus;</b><b>3</b></span>
+                    <span class="menu-mode-text">
+                        <span class="menu-mode-label">CLASSIC</span>
+                        <span class="menu-mode-sub">pick your bits</span>
+                    </span>
+                    <span class="ui-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+
+
+                <button class="menu-mode gauntlet-mode" id="modeGauntlet" type="button" data-difficulty="endless" data-target="999999" data-theme="matrix">
+                    <span class="menu-mode-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                    <span class="menu-mode-text">
+                        <span class="menu-mode-label">GAUNTLET</span>
+                        <span class="menu-mode-sub">progressive</span>
+                    </span>
+                    <span class="ui-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+
+            </div>
 
             <div class="lore-quick-actions">
+                <button class="lore-action-btn" id="modeHowTo" type="button">
+                    <span>HOW TO PLAY</span>
+                </button>
                 <button class="lore-action-btn" id="quickHighScores">
                     <span>HIGH SCORES</span>
                 </button>
@@ -263,10 +288,9 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
 
     <div class="difficulty-modal" id="difficultyModal">
         <div class="difficulty-content">
-            <h3>SELECT YOUR MODE</h3>
-            <button class="lore-rules-link mode-howto-link" id="modeHowTo" type="button">how to play <span class="ui-arrow">&rarr;</span></button>
-            
-            <p class="mode-rail">CLASSIC<em>how many bits?</em></p>
+            <h3>CLASSIC</h3>
+
+            <p class="mode-rail">HOW MANY BITS?<em>spin the wheel</em></p>
             <div class="mode-reel-wrap">
                 <div class="mode-reel" id="modeReel" role="listbox"
                      aria-label="how many bits" tabindex="0">
@@ -296,15 +320,6 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             </div>
 
             <button class="mode-start" id="modeStart" type="button">START 4-BIT</button>
-
-            <div class="mode-others">
-
-            <button class="difficulty-btn endless" data-difficulty="endless" data-target="999999" data-theme="matrix">
-                <span class="diff-label">GAUNTLET</span>
-                <span class="diff-subtitle">progressive</span>
-            </button>
-            </div>
-
 
             <div class="mode-howto" id="modeHowToPage">
                 <h3>HOW TO PLAY</h3>
@@ -358,10 +373,10 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
                     <span class="howto-dots" id="howtoDots"></span>
                     <button class="howto-arrow" id="howtoNext" type="button" aria-label="next card">&rsaquo;</button>
                 </div>
-                <button class="difficulty-back-btn" id="modeHowToBack" type="button"><span class="ui-arrow">&larr;</span> MODES</button>
+                <button class="difficulty-back-btn" id="modeHowToBack" type="button"><span class="ui-arrow">&larr;</span> <span id="modeHowToBackLabel">MODES</span></button>
             </div>
 
-            <button class="difficulty-back-btn" id="difficultyBack" type="button"><span class="ui-arrow">&larr;</span> BACK</button>
+            <button class="difficulty-back-btn" id="difficultyBack" type="button"><span class="ui-arrow">&larr;</span> MODES</button>
         </div>
     </div>
     
@@ -392,7 +407,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             <div class="modal-btn-row" style="display: flex; gap: 10px;">
                 <button id="restartGame">play again</button>
                 <button id="shareCard" type="button" hidden>share</button>
-                <button id="gameOverMenu">menu</button>
+                <button id="gameOverMenu"><span class="ui-arrow">&larr;</span> modes</button>
             </div>
         </div>
     </div>
@@ -624,7 +639,7 @@ document.documentElement.classList.add("font-loading");document.fonts.ready.then
             <h4 data-tone="and">SCORING</h4>
             <ul>
                 <li>A gate or a merge scores the value it produces.</li>
-                <li>The first time you build a value large enough to count, it also pays a height bonus of twice that value.</li>
+                <li>Building a value higher than any you have built before also pays a height bonus of twice that value, once it is large enough to count.</li>
                 <li>An overflow scores three times the ceiling.</li>
             </ul>
             <div class="rules-box is-key">
@@ -753,8 +768,8 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/arrow-label.js?v=8f6e64ed"></script>
     <script src="js/config.js?v=fdc4d4d3"></script>
     <script src="js/scoring.js?v=98bc94d9"></script>
-    <script src="js/game.js?v=e61825da"></script>
-    <script src="js/game-rules.js?v=1454fd82"></script>
+    <script src="js/game.js?v=c734f854"></script>
+    <script src="js/game-rules.js?v=4d2c0f0e"></script>
     <script src="js/game-motion.js?v=4bc917b0"></script>
     <script src="js/game-screens.js?v=a2f5dcf6"></script>
     <script src="js/math-overlay.js?v=fef4ae45"></script>
@@ -762,7 +777,7 @@ const scoreClient=new AdScore.ScoreClient().auto(MC_SCORE_OPTS);
     <script src="js/gate-shapes.js?v=d63e0dfb"></script>
     <script src="js/rules-pages.js?v=e4eef81d"></script>
     <script src="js/looks.js?v=f2d88d37"></script>
-    <script src="js/main.js?v=370767c6"></script>
+    <script src="js/main.js?v=422c8481"></script>
 <script>
 if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js")}
 </script>
