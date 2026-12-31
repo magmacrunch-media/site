@@ -43,7 +43,7 @@
     <div class="badges">
       <span class="badge">v0.0.1</span>
       <span class="badge">PolyForm Noncommercial</span>
-      <span class="badge">C99 + HLSL</span>
+      <span class="badge">C99 + HLSL/GLSL/MSL</span>
       <span class="badge">early: m3</span>
     </div>
   </div>
@@ -83,6 +83,27 @@
             the glass has bent has left the eye's line, and the raster has no image along it.</p>
         </div>
       </div>
+      <div class="shot">
+        <img src="img/m2-props.png" width="640" height="480" loading="lazy"
+             alt="Benches, a chair, a whelk shell, a torch and a spyglass, all rasterized, in a traced room with a glass ball, a pane and a polarizer">
+        <div class="shot-body">
+          <h3>m2: models made in Blender</h3>
+          <p>Five props from Block Island Simulator, read from the same files that game ships.
+            One bench sits half inside the glass ball, the whelk is behind a pane and a chair is
+            behind a polarizer. The torch and the spyglass rest on a traced table top.</p>
+        </div>
+      </div>
+      <div class="shot">
+        <img src="img/m3-mirrors.png" width="640" height="480" loading="lazy"
+             alt="Rasterized benches, a chair, a shell and a spyglass in a room with four flat mirrors; the bench and chair appear again in the mirrors, and a chrome ball shows the room without them">
+        <div class="shot-body">
+          <h3>m3: the models show in flat mirrors</h3>
+          <p>Four flat mirrors: a metal one at the back, a partial one on the left wall, a small
+            tilted one and an angled pane of glass. The props appear in each of them, one
+            reflection deep. The chrome ball is a curved mirror, so it shows the room and none
+            of the props.</p>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -101,6 +122,11 @@
     <p>That is why the cube behind the glass pane shows through slightly dimmer, and the cube behind
       the polarizer at half brightness, with no special case for either.</p>
 
+    <p>A flat mirror gets one more step. gerridae paints its objects a second time, flipped to the
+      far side of the mirror, and hologram uses that picture wherever a ray bounces off that
+      mirror. It does this for up to four mirrors and for one bounce. A ray that has bounced twice,
+      or bounced off a curved mirror, sees the room and none of gerridae's objects.</p>
+
     <p><strong>How we know it's right.</strong> hologram keeps a second, slow, careful copy of
       itself on the computer's main processor, and that copy is held to textbook physics. Every
       frame is compared with it pixel by pixel. This one matches to within about a tenth of one
@@ -118,13 +144,26 @@
       through a polarizer, a waveplate or a thin glass pane. So a mesh behind a pane shows through
       it by Fresnel, and behind a polarizer it obeys Malus, with no extra pass.</p>
 
+    <p>A ray that reflects, refracts through a volume or leaves a grating in an order never sees
+      the raster, except off a flat mirror. For each of up to four, the raster draws its meshes
+      again, reflected across that mirror's plane, into an image of its own, and the tracer reads
+      it wherever the eye's ray reflects off that mirror, at the unfolded path: eye to mirror to
+      mesh. One bounce only.</p>
+
     <h3>the oracle still holds</h3>
     <p>hologram's oracle reads the raster target back, hands it to the CPU tracer as per-pixel caps,
       and compares the whole presented frame at hologram's usual bars. That checks every traced
       pixel, every pixel the raster won, and the pane and polarizer arithmetic on the way. An oracle
       that ignores the caps fails the same frame, which is what makes the pass mean something.</p>
-    <pre><code>m1_composite --diff              DIFF OK, mean 0.1042/255, 0.067% off
-m1_composite --diff --spectral   DIFF OK, mean 0.0351/255, 0.139% off</code></pre>
+    <pre><code>D3D11  m1_composite --diff              DIFF OK, mean 0.1042/255, 0.067% off
+D3D11  m1_composite --diff --spectral   DIFF OK, mean 0.0351/255, 0.139% off
+D3D11  m2_props --diff                  DIFF OK, mean 0.0186/255, 0.038% off
+D3D11  m2_props --diff --spectral       DIFF OK, mean 0.0352/255, 0.071% off
+D3D11  m3_mirrors --diff                DIFF OK, mean 0.0151/255, 0.010% off
+D3D11  m3_mirrors --diff --spectral     DIFF OK, mean 0.0305/255, 0.010% off
+GL     m1_composite --diff              DIFF OK, mean 0.0089/255, 0.051% off
+GL     m2_props --diff                  DIFF OK, mean 0.0098/255, 0.041% off
+GL     m3_mirrors --diff                DIFF OK, mean 0.0016/255, 0.007% off</code></pre>
     </details>
   </div>
 
@@ -132,14 +171,16 @@ m1_composite --diff --spectral   DIFF OK, mean 0.0351/255, 0.139% off</code></pr
 
   <div class="examples">
     <h2>milestones</h2>
-    <p>It is at the first. The rest are planned.</p>
+    <p>It is at the third. The rest are planned.</p>
 
     <div class="ex-table">
       <div class="ex-row ex-header"><span>Milestone</span><span>What it adds</span></div>
-      <div class="ex-row slice"><span class="ex-name">m1</span><span>The composite proof: one shape, a unit cube, on D3D11, held to the oracle.</span></div>
-      <div class="ex-row"><span class="ex-name">m2</span><span>Blender meshes, read from daffodil's prop format.</span></div>
-      <div class="ex-row"><span class="ex-name">m3, m4</span><span>Meshes in mirrors, starting with flat ones.</span></div>
-      <div class="ex-row"><span class="ex-name">m5, m6</span><span>Animation.</span></div>
+      <div class="ex-row"><span class="ex-name">m1</span><span>Done. The composite proof: one shape, a unit cube, held to the oracle.</span></div>
+      <div class="ex-row"><span class="ex-name">m2</span><span>Done. Blender meshes, read from daffodil's prop format.</span></div>
+      <div class="ex-row slice"><span class="ex-name">m3</span><span>Done. Meshes in flat mirrors, up to four of them, one bounce deep.</span></div>
+      <div class="ex-row"><span class="ex-name">m4</span><span>Mirrors that compound: a reflection of a reflection.</span></div>
+      <div class="ex-row"><span class="ex-name">m5</span><span>Animation of rigid parts, such as doors.</span></div>
+      <div class="ex-row"><span class="ex-name">m6</span><span>Animation of characters.</span></div>
     </div>
   </div>
 
@@ -147,12 +188,12 @@ m1_composite --diff --spectral   DIFF OK, mean 0.0351/255, 0.139% off</code></pr
 
   <div class="features">
     <h2>built on it</h2>
-    <p class="section-blurb">Nothing uses it yet. These two games are planned to move onto it.</p>
+    <p class="section-blurb">One game draws part of its room with it. A second is planned to move onto it.</p>
     <ul class="apps">
       <li><strong>nanofab simulator</strong> a first-person game set in a cleanroom, where you make
-        tiny optical parts by the real recipe.</li>
+        tiny optical parts by the real recipe. Its walls and bench fronts are drawn by gerridae.</li>
       <li><strong>crystal mirror maze</strong> a first-person maze of mirrors and glass, where the
-        light itself is the puzzle.</li>
+        light itself is the puzzle. Planned.</li>
     </ul>
   </div>
 
@@ -161,8 +202,8 @@ m1_composite --diff --spectral   DIFF OK, mean 0.0351/255, 0.139% off</code></pr
     <p>A mesh rasterizer for <a href="../hologram/">hologram</a> by
       magmacrunch media. C99 on
       <a href="https://github.com/floooh/sokol" target="_blank" rel="noopener">sokol</a>, compiled
-      from source into a game the way hologram is. It runs on D3D11 today; GLSL and Metal wait on
-      hologram's tracers in those dialects learning caps.</p>
+      from source into a game the way hologram is. It runs on D3D11 and on GL. The Metal version
+      has been type-checked and has not yet run on a Mac.</p>
 
     <h3>the name</h3>
     <p>Gerridae are the water striders, which stand on a surface without breaking it. Also the
