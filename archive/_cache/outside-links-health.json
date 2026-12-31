@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T03:17:22.736Z",
+  "checkedAt": "2026-12-31T19:21:28.785Z",
   "sites": {
     "https://beehiveskirace.bandcamp.com/": {
       "state": "ok",
@@ -188,9 +188,10 @@
       "wayback": "20261220231614"
     },
     "https://coffeeroastersnh.com/": {
-      "state": "error",
-      "status": null,
-      "why": "UND_ERR_SOCKET",
+      "state": "ok",
+      "status": 200,
+      "final": "https://coffeeroastersnh.com/",
+      "why": "answers only a request that does not name this checker",
       "wayback": "20261006232859"
     },
     "https://musicbrainz.org/place/98cb63d8-6e2a-44f5-971e-a2a19253aa11": {
@@ -275,7 +276,7 @@
       "state": "ok",
       "status": 200,
       "final": "https://musicbrainz.org/",
-      "wayback": "20261229133739"
+      "wayback": "20261231135622"
     },
     "https://www.instagram.com/skycomet32/": {
       "state": "ok",
