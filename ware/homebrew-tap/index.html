@@ -96,6 +96,6 @@ brew install magmacrunch-media/tap/magmacrunch</code></pre>
   <script>
 (function(){var row=document.getElementById("tap-row"),out=document.getElementById("tap-out");if(!row||!out)return;var taps=row.querySelectorAll(".tap-btn");row.hidden=false;out.hidden=false;row.addEventListener("click",function(e){var tap=e.target.closest(".tap-btn");if(!tap)return;taps.forEach(function(t){t.setAttribute("aria-pressed",t===tap?"true":"false");t.classList.remove("pouring")});void tap.offsetWidth;tap.classList.add("pouring");var p=document.createElement("p"),a=document.createElement("a"),pre=document.createElement("pre"),code=document.createElement("code");a.href=tap.dataset.page;a.textContent=tap.dataset.tool;p.appendChild(a);p.appendChild(document.createTextNode(": "+tap.dataset.desc));code.textContent="brew install magmacrunch-media/tap/"+tap.dataset.tool;pre.appendChild(code);out.replaceChildren(p,pre)})})();
 </script>
-  <script src="../../nav.js?v=88ccdf5b"></script>
+  <script src="../../nav.js?v=48b827d9"></script>
 </body>
 </html>

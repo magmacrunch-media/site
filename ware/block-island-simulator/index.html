@@ -145,6 +145,6 @@ body{--mt-bg: #08141c;--mt-surface: #142c38;--mt-text: #eef2ec;--mt-muted: #9bb3
 <script>
 (function(){var dot=document.getElementById("bisServerDot");var text=document.getElementById("bisServerText");if(!dot||!text)return;function show(online){dot.className="server-dot "+(online?"online":"offline");text.textContent=online?"MULTIPLAYER SERVER ONLINE":"MULTIPLAYER SERVER OFFLINE"}function check(){if(!document.body.contains(dot)){clearInterval(timer);return}var stop=new AbortController;var giveUp=setTimeout(function(){stop.abort()},6e3);fetch("https://island.magmacrunch.com/status",{cache:"no-store",signal:stop.signal}).then(function(r){clearTimeout(giveUp);if(r.status===429)return;show(r.ok)}).catch(function(){clearTimeout(giveUp);show(false)})}var timer=setInterval(check,6e4);check()})();
 </script>
-<script src="../../nav.js?v=88ccdf5b"></script>
+<script src="../../nav.js?v=48b827d9"></script>
 </body>
 </html>
