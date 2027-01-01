@@ -323,10 +323,10 @@
     &copy; 2026 <span>magmacrunch media</span>
 </footer>
 
-<script src="../nav.js?v=b4c0b7d1"></script>
+<script src="../nav.js?v=2ba48014"></script>
 <script src="../animations/server.js?v=7557c1d2"></script>
 <script src="catalogue.js?v=da8a6858"></script>
-<script src="shared/mp-server.js?v=6198fbb0"></script>
+<script src="shared/mp-server.js?v=5d2df251"></script>
 <script>
 (function(){const statusDot=document.getElementById("mpServerStatus");const statusText=document.getElementById("mpServerStatusText");function checkStatus(){try{let settle2=function(online){if(settled)return;settled=true;clearTimeout(timeout);statusDot.className="mp-status-dot "+(online?"online":"offline");statusText.textContent=online?"MULTIPLAYER ONLINE":"SERVERS OFFLINE";try{ws.close()}catch(e){}};var settle=settle2;var scheme=window.location.protocol==="https:"?"wss://":"ws://";var ws=new WebSocket(scheme+mpServerFor("chess",8769));var settled=false;var timeout=setTimeout(function(){settle2(false)},5e3);ws.onopen=function(){settle2(true)};ws.onerror=function(){settle2(false)};ws.onclose=function(){settle2(false)}}catch(e){statusDot.className="mp-status-dot offline";statusText.textContent="SERVERS OFFLINE"}}checkStatus();setInterval(checkStatus,3e4)})();
 </script>
