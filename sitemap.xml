@@ -333,6 +333,8 @@
   <url><loc>https://magmacrunch.com/ware/lithosphere/debug/</loc></url>
   <url><loc>https://magmacrunch.com/ware/magma-c/</loc></url>
   <url><loc>https://magmacrunch.com/ware/magma-kit/</loc></url>
+  <url><loc>https://magmacrunch.com/ware/magma-pixel/</loc></url>
+  <url><loc>https://magmacrunch.com/ware/magma-pixel/app/</loc></url>
   <url><loc>https://magmacrunch.com/ware/magma-py/</loc></url>
   <url><loc>https://magmacrunch.com/ware/magmacrunch/</loc></url>
   <url><loc>https://magmacrunch.com/ware/magmascript/</loc></url>
@@ -349,8 +351,6 @@
   <url><loc>https://magmacrunch.com/ware/punch-roll/app/</loc></url>
   <url><loc>https://magmacrunch.com/ware/puzzles/</loc></url>
   <url><loc>https://magmacrunch.com/ware/roderick-tron/</loc></url>
-  <url><loc>https://magmacrunch.com/ware/sprite-forge/</loc></url>
-  <url><loc>https://magmacrunch.com/ware/sprite-forge/app/</loc></url>
   <url><loc>https://magmacrunch.com/ware/texas-holdem-lava-dome/</loc></url>
   <url><loc>https://magmacrunch.com/ware/texastoast/</loc></url>
   <url><loc>https://magmacrunch.com/ware/texastoast/playground.html</loc></url>

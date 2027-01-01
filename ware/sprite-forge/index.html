@@ -1,101 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MAGMA//PIXEL · magmacrunch media</title>
-  <link rel="canonical" href="https://magmacrunch.com/ware/sprite-forge/">
-  <meta property="og:title" content="MAGMA//PIXEL · magmacrunch media">
-  <meta name="description" content="a pixel-art sprite and animation editor, for the sprites in our games">
-  <meta property="og:description" content="a pixel-art sprite and animation editor, for the sprites in our games">
-  <meta property="og:image" content="https://magmacrunch.com/og/ware.png?v=1">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:site_name" content="magmacrunch media">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Courier+Prime:wght@400;700&display=swap">
-  <link rel="stylesheet" href="../../style.css?v=06c26bbf">
-  <link rel="stylesheet" href="../crumbs.css?v=e00af2c5">
-  <style>
-:root{color-scheme:dark;--pr-accent: #ff3d6e;--pr-dim: #9a9db5;--pr-line: #34304a}*{box-sizing:border-box;margin:0;padding:0}body{font:15px/1.7 "Courier Prime",ui-monospace,SFMono-Regular,Menlo,monospace;background:#13141b;background-image:none;color:#e6e8f0;min-height:100vh;display:flex;flex-direction:column}body>*{width:100%}a{color:var(--pr-accent)}.tool-nav{margin-top:48px;padding:8px 24px;border-bottom:1px solid var(--pr-line);background:#13141b;flex-shrink:0}.tool-nav .breadcrumb{--crumb-accent: var(--pr-accent)}.hero h1{font-family:"Press Start 2P",monospace;font-weight:400;color:var(--pr-accent);text-shadow:3px 3px 0 #4a1020,6px 6px 0 #1f070d;letter-spacing:0.04em;margin-bottom:.9rem}.hero .tagline{font-size:15px;color:var(--pr-dim);margin-bottom:1.5rem}.open{display:inline-block;font-family:"Press Start 2P",monospace;font-size:11px;color:#13141b;background:var(--pr-accent);border:1px solid var(--pr-accent);padding:.8rem 1.1rem;text-decoration:none}.open:hover,.open:focus-visible{background:#ffd0e0;outline:none}.open-note{font-size:13px;color:var(--pr-dim);margin-top:.75rem}.sec h2{font-family:"Press Start 2P",monospace;font-size:12px;font-weight:400;color:var(--pr-accent);margin-bottom:1rem}.sec p+p,.sec p+ul,.sec ul+p{margin-top:.75rem}.sec ul{padding-left:1.25rem}.sec li+li{margin-top:.35rem}.sec li::marker{color:var(--pr-accent)}.about-links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.25rem}.about-links a{text-decoration:none;font-family:"Press Start 2P",monospace;font-size:9px;padding:.55rem .8rem;border:1px solid var(--pr-line)}.about-links a:hover{border-color:var(--pr-accent)}footer{margin-top:auto;padding:1.5rem;text-align:center;font-size:12px;color:var(--pr-dim);border-top:1px solid var(--pr-line)}footer span{color:var(--pr-accent)}@media(max-width:480px){.about-links a{min-height:44px;display:inline-flex;align-items:center}}
-</style>
-  <link rel="stylesheet" href="../ware-page.css?v=f822e303">
-  <style>
-body.ware-page:not(:has(>.section)) .hero h1{font-size:clamp(22px,6vw,72px)}@media(max-width:600px){body.ware-page:not(:has(>.section)) .hero h1{font-size:min(26px,6.2vw)}}
-</style>
+<meta charset="UTF-8">
+<title>moved · magmacrunch media</title>
+<link rel="canonical" href="https://magmacrunch.com/ware/magma-pixel/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=../magma-pixel/">
 </head>
-<body class="ware-accent ware-page" style="--ware-accent:#ff3d6e">
-
-<nav id="auto-nav" data-depth="../../"></nav>
-
-<div class="tool-nav">
-  <div class="breadcrumb">
-    <a href="../../">home</a> <span class="sep">›</span>
-    <a href="../">ware</a> <span class="sep">›</span>
-    <a href="../utilities/">creative utilities</a> <span class="sep">›</span>
-    <span class="current">magma//pixel</span>
-  </div>
-</div>
-
-<main>
-
-  <div class="hero">
-    <h1>MAGMA//PIXEL</h1>
-    <p class="tagline">a pixel-art sprite and animation editor, for the sprites in our games</p>
-    <a href="app/" class="open">&#9654; Open MAGMA//PIXEL lite</a>
-    <p class="open-note">Runs in your browser. Nothing to install.</p>
-  </div>
-
-  <section class="sec">
-    <h2>What it does</h2>
-    <p>Draw a sprite a frame at a time and watch it move. Onion skin shows up
-      to four frames either side, a frame can hold for several beats, and the
-      surface preview wraps the frame round a sphere, a cylinder or a
-      billboard to see how it sits in a 3D scene. A character's views sit
-      side by side, and a mirrored view follows its source until you draw on
-      it.</p>
-    <p>Colours have names. A character template marks its parts as slots, so
-      you recolour the jacket or the hair by name instead of hunting for the
-      right hex, and you can make a slot out of any swatch on any sprite.
-      Several sprites can share one palette in one project.</p>
-    <p>It exports a PNG sheet on a plain grid, which adenosine, magnolia,
-      texastoast and GameMaker all read, and saves the whole project as a
-      .forge file you can open again.</p>
-  </section>
-
-  <section class="sec">
-    <h2>Lite</h2>
-    <p>The browser version has all of the drawing, the animation and the
-      .forge files. In Chrome, Edge and other Chromium browsers it can also
-      save back over the file you opened; anywhere else every save downloads
-      a new file.</p>
-    <p>The desktop version adds targets: export goes straight into a game's
-      repo, in the form that game wants, from a magnolia sprite sheet to C#
-      source for Godot. It also has the menu bar.</p>
-  </section>
-
-  <section class="sec">
-    <h2>Built on</h2>
-    <p><a href="../magma-kit/">magma-kit</a>. The desktop version isn't out
-      yet.</p>
-    <div class="about-links">
-      <a href="app/">open lite</a>
-      <a href="../utilities/">more utilities</a>
-      <a href="mailto:info@magmacrunch.com?subject=MAGMA%2F%2FPIXEL">contact</a>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  &copy; 2026 <span>magmacrunch media</span>
-</footer>
-
-<script src="../../nav.js?v=2ba48014"></script>
-</body>
+<body><p>this page moved to <a href="../magma-pixel/">/ware/magma-pixel/</a></p></body>
 </html>

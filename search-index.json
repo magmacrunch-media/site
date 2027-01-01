@@ -2079,6 +2079,13 @@
     "b": "magma-kit · magmacrunch media home › ware › developer tools › magma-kit magma-kit the shared half of the magmacrunch desktop apps v0.13.1 The shared parts of magmacrunch's desktop apps, like MAGMA//PIXEL and DECK//PRESS: what every app needs that has nothing to do with what it's for, such as menus, undo, settings, keyboard shortcuts, colour themes and crash logs. Every app gets an identical copy, so they all behave the same way. the technical version Everything a magmacrunch desktop app needs that has nothing to do with what the app is for: crash logging, the bridge to the native side, keyboar..."
   },
   {
+    "t": "MAGMA//PIXEL · magmacrunch media",
+    "c": "tool",
+    "u": "/ware/magma-pixel/",
+    "d": "a pixel-art sprite and animation editor, for the sprites in our games",
+    "b": "MAGMA//PIXEL · magmacrunch media home › ware › creative utilities › magma//pixel MAGMA//PIXEL a pixel-art sprite and animation editor, for the sprites in our games ▶ Open MAGMA//PIXEL lite Runs in your browser. Nothing to install. What it does Draw a sprite a frame at a time and watch it move. Onion skin shows up to four frames either side, a frame can hold for several beats, and the surface preview wraps the frame round a sphere, a cylinder or a billboard to see how it sits in a 3D scene. A character's views sit side by side, and a mirrored view follows its source until you draw on it. Colour..."
+  },
+  {
     "t": "magma-py · magmacrunch media",
     "c": "tool",
     "u": "/ware/magma-py/",
@@ -2161,13 +2168,6 @@
     "u": "/ware/roderick-tron/",
     "d": "a platformer about a robot composer, for the browser and the terminal",
     "b": "roderick tron · magmacrunch media home › ware › video games › roderick tron RODERICK TRON in development A side-scrolling platformer about a robot composer on the rooftops of an 1810s Dutch city. Run, roll, stomp and fire musical notes, find the letters T-R-O-N, and reach the lit door. The levels are built by hand, with chimney draughts, bell cannons and coal trolleys in the way. // in a terminal // the title screen // where to play // BROWSER in a web browser, not public right now while it is being worked on. IN DEVELOPMENT TERMINAL A text-only version that runs in a terminal window. Install ..."
-  },
-  {
-    "t": "MAGMA//PIXEL · magmacrunch media",
-    "c": "tool",
-    "u": "/ware/sprite-forge/",
-    "d": "a pixel-art sprite and animation editor, for the sprites in our games",
-    "b": "MAGMA//PIXEL · magmacrunch media home › ware › creative utilities › magma//pixel MAGMA//PIXEL a pixel-art sprite and animation editor, for the sprites in our games ▶ Open MAGMA//PIXEL lite Runs in your browser. Nothing to install. What it does Draw a sprite a frame at a time and watch it move. Onion skin shows up to four frames either side, a frame can hold for several beats, and the surface preview wraps the frame round a sphere, a cylinder or a billboard to see how it sits in a 3D scene. A character's views sit side by side, and a mirrored view follows its source until you draw on it. Colour..."
   },
   {
     "t": "texas hold'em lava dome · magmacrunch media",
