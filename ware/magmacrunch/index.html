@@ -6,8 +6,8 @@
   <title>magmacrunch · magmacrunch media</title>
   <link rel="canonical" href="https://magmacrunch.com/ware/magmacrunch/">
   <meta property="og:title" content="magmacrunch · magmacrunch media">
-  <meta name="description" content="the terminal arcade, and the Python engine its cabinets run on">
-  <meta property="og:description" content="the terminal arcade, and the Python engine its cabinets run on">
+  <meta name="description" content="the terminal arcade: one command and a menu of games">
+  <meta property="og:description" content="the terminal arcade: one command and a menu of games">
   <meta property="og:image" content="https://magmacrunch.com/og/ware.png?v=1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -39,7 +39,7 @@
   <div class="hero">
     <img class="mark" src="img/cabinet.png" alt="" width="96" height="96">
     <h1>magmacrunch</h1>
-    <p class="tagline">the terminal arcade, and the Python engine its cabinets run on</p>
+    <p class="tagline">the terminal arcade: one command and a menu of games</p>
     <div class="badges">
       <span class="badge">v1.1.0</span>
       <span class="badge">PolyForm Noncommercial</span>
@@ -50,11 +50,12 @@
 
   <div class="lead">
     <p>An arcade that runs in a terminal window. Type one command and choose from a menu of games drawn in text characters. Each game is its own package, and installing one adds it to the menu.</p>
+    <p>The arcade and its games run on <a href="../magma-py/">magma-py</a>, the Python our games share. The menu, the cards and the kiosk screen are magmacrunch's own.</p>
 
     <details class="tech">
     <summary>the technical version</summary>
     <p>A terminal arcade by magmacrunch media: one command, a menu of every cabinet installed on
-      the machine, and the Python engine those cabinets run on. The arcade and each cabinet are
+      the machine, and a way into each one. The arcade and each cabinet are
       pure-Python wheels on PyPI, with nothing to compile anywhere.</p>
     </details>
 
@@ -134,8 +135,9 @@ george-boole = "boole.arcade:GAME"</code></pre>
       <div class="feat-item"><strong>high scores that last</strong><span>a file per game, written atomically, shaped like the web arcade's scoreboard</span></div>
       <div class="feat-item"><strong>colour optional</strong><span><code>NO_COLOR</code> is honoured, and nothing is readable only in colour</span></div>
     </div>
-    <p style="margin-top:1rem">It came out of <a href="../texastoast/">texastoast</a>'s
-      terminal backend, with no tkinter and no GUI.</p>
+    <p style="margin-top:1rem">The engine is <a href="../magma-py/">magma-py</a>. It began as
+      <a href="../texastoast/">texastoast</a>'s terminal code, was copied into the arcade, and moved
+      into a package of its own in December 2026, so both now run on the same code.</p>
   </div>
 
   <hr class="rule">

@@ -2089,8 +2089,8 @@
     "t": "magmacrunch · magmacrunch media",
     "c": "tool",
     "u": "/ware/magmacrunch/",
-    "d": "the terminal arcade, and the Python engine its cabinets run on",
-    "b": "magmacrunch · magmacrunch media home › ware › developer tools › magmacrunch magmacrunch the terminal arcade, and the Python engine its cabinets run on v1.1.0 PolyForm Noncommercial Python 3.10+ 18 cabinets An arcade that runs in a terminal window. Type one command and choose from a menu of games drawn in text characters. Each game is its own package, and installing one adds it to the menu. the technical version A terminal arcade by magmacrunch media: one command, a menu of every cabinet installed on the machine, and the Python engine those cabinets run on. The arcade and each cabinet are pure-..."
+    "d": "the terminal arcade: one command and a menu of games",
+    "b": "magmacrunch · magmacrunch media home › ware › developer tools › magmacrunch magmacrunch the terminal arcade: one command and a menu of games v1.1.0 PolyForm Noncommercial Python 3.10+ 18 cabinets An arcade that runs in a terminal window. Type one command and choose from a menu of games drawn in text characters. Each game is its own package, and installing one adds it to the menu. The arcade and its games run on magma-py , the Python our games share. The menu, the cards and the kiosk screen are magmacrunch's own. the technical version A terminal arcade by magmacrunch media: one command, a menu ..."
   },
   {
     "t": "magmascript · magmacrunch media",
