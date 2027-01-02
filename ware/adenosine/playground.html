@@ -38,6 +38,7 @@
         <option value="spectrum">spectrum</option>
         <option value="synth">synth</option>
         <option value="scope">scope</option>
+        <option value="opening">opening</option>
       </select>
       <select id="example-select"></select>
       <button id="run" class="primary" title="Ctrl+Enter">&#9654; Run</button>
@@ -67,7 +68,7 @@
     <span id="status-ready"><span class="dot ok"></span>ready</span>
   </footer>
 
-  <script type="module" src="playground.js?v=94cbebae"></script>
+  <script type="module" src="playground.js?v=fd338be7"></script>
   <script type="module">
 const want=new URLSearchParams(location.search).get("pkg");const picker=document.getElementById("pkg-select");const line=document.getElementById("status-pkg");if(want&&want!=="rpg"&&[...picker.options].some(o=>o.value===want)){const seen=new MutationObserver(()=>{seen.disconnect();picker.value=want;picker.dispatchEvent(new Event("change"))});seen.observe(line,{childList:true,characterData:true,subtree:true})}
 </script>
